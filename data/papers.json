@@ -50,6 +50,51 @@
     "code_commit": "cd0a8ee12dd9e4616d8804ef5ffed537d4f5d63d"
   },
   {
+    "id": "home",
+    "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+    "date": "2026-11-25",
+    "submitted_at": "2026-11-25T16:11:53Z",
+    "arxiv": "2611.34624",
+    "revision": "v1",
+    "authors": [
+      "Yifei Xu",
+      "Li Yu",
+      "Zhaoyang Liu",
+      "Ce Wang",
+      "Sen Huang",
+      "Yanyan Shen",
+      "Yun Lin",
+      "Linpeng Huang",
+      "Hong Mei"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Alibaba Group",
+      "Peking University"
+    ],
+    "taxonomy": "Memory-harness optimization / replay",
+    "evidence_boundary": "Asymmetric transfer; reuse fidelity and exact paper-run artifacts not verified",
+    "source_sections": [
+      "Sections 3–5; Tables 1–5 and 12–13; Appendices A.1, A.4, A.7–A.9; v1 PDF title page"
+    ],
+    "code_url": "https://github.com/agentscope-ai/ReMe",
+    "code_status": "Author-linked HoMe plugin and drivers inspected; exact paper-run parity not verified",
+    "primary_class": "cs.AI",
+    "doi_status": "arXiv-issued DOI; registry pending per source",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.34624",
+    "doi": "10.48550/arXiv.2611.34624",
+    "reviewed_version_url": "https://arxiv.org/html/2611.34624v1",
+    "note_filename": "home.md",
+    "note_path": "papers/2026/home.md",
+    "status": "primary-full-text-reviewed",
+    "venue": "arXiv preprint; no peer-reviewed venue verified",
+    "review_date": "2026-11-29",
+    "reproduction_status": "Not run",
+    "independent_replication": false,
+    "code_commit": "e3d602cc9d24e69348d4f243bafa7159c79bfc0e"
+  },
+  {
     "id": "evolink-bench",
     "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
     "date": "2026-11-25",

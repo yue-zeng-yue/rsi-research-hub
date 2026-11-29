@@ -1,0 +1,27 @@
+{
+  "review_date": "2026-11-29",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "7f6fea47799301da5bc54df697656b2920420ee0",
+  "discovery_window": "2026-11-25 through 2026-11-29, with selected earlier backlog",
+  "search_scope": [
+    "Date-qualified discovery across foundations, harness optimization, model updates, meta-improvement, and model–harness co-evolution",
+    "arXiv source and version history, exact-title venue discovery including OpenReview, and author-linked GitHub artifact inspection"
+  ],
+  "prior_reviewed_count": 44,
+  "reviewed_count": 45,
+  "admitted": [
+    {"arxiv": "2611.34624", "revision": "v1", "code_commit": "e3d602cc9d24e69348d4f243bafa7159c79bfc0e", "code_status": "Substantive author-linked implementation; published experiment parity not verified"}
+  ],
+  "discovery_only": [
+    {"arxiv": "2609.24974", "title": "Harness-Zero", "decision": "First submitted September 21; v2 November 18. Full comparison of v2 evidence, code, and cost deferred."},
+    {"arxiv": "2611.31117", "title": "Self-Upgrading Embodied Agents", "decision": "Split and cross-round evidence audit deferred."},
+    {"arxiv": "2611.34612", "title": "FWSP", "decision": "Direct editing comparator; full match to RSI mechanism and admission criteria not established in this pass."},
+    {"arxiv": "2611.24578", "title": "BaseRSI", "decision": "Previously queued; not included in this increment."}
+  ],
+  "limits": "Selective screening; no independent run or peer-reviewed venue verified. The arXiv DOI is listed as pending. The pinned ReMe defaults do not establish the paper's effective BEAM evaluation configuration.",
+  "validation_scope": [
+    "Pinned npm install with lifecycle scripts disabled and Markdown lint",
+    "Catalog, BibTeX, template headings, staged links, English and sensitive-content checks",
+    "Staged whitespace and focused scope inspection"
+  ]
+}

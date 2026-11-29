@@ -1,6 +1,6 @@
 # Paper Review Guide
 
-The [paper index](paper-index.md) links **44 primary-full-text-reviewed papers** and canonical sources. The [machine-readable catalog](../data/papers.json) preserves metadata and inspected sections; the [bibliography](../references.bib) supports manuscript preparation. The latest incremental review is dated 2026-11-28; earlier records retain their own inspection dates. This is a selective update, not exhaustive coverage through that date.
+The [paper index](paper-index.md) links **45 primary-full-text-reviewed papers** and canonical sources. The [machine-readable catalog](../data/papers.json) preserves metadata and inspected sections; the [bibliography](../references.bib) supports manuscript preparation. The latest incremental review is dated 2026-11-29; earlier records retain their own inspection dates. This is a selective update, not exhaustive coverage through that date.
 
 Each admitted paper has 15 fields: full title; authors/affiliations; publication date; venue; paper URL/DOI; official code; problem; method; contributions; setup; benchmarks/baselines; quantitative results; limitations; reproducibility; and open questions. Reviews summarize original sources in independent academic prose and add clearly identified critical analysis.
 
@@ -47,3 +47,5 @@ The initial search used the supplied candidates, the follow-rsi discovery reposi
 The [November 28 review](../docs/updates/2026-11-28.md) adds [TransHarness](2026/transharness.md) and [EvoLink-Bench](2026/evolink-bench.md). Read them together to distinguish transferring a frozen policy from benefiting causally from persistent state.
 
 The [November 27 review](../docs/updates/2026-11-27.md) adds [RoboEvo²](2026/roboevo2.md) and [Language Models Can Rewrite Their Own Weights](2026/self-rewriting.md). Compare the unit of improvement: a motor policy, a harness, an edited language model, or the editor itself.
+
+The [November 29 review](../docs/updates/2026-11-29.md) adds [HoMe](2026/home.md), a memory-harness search method that separates construction from query-time evaluation. Its reuse mechanism makes fresh-rebuild ranking a concrete control.
