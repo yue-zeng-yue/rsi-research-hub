@@ -1,0 +1,28 @@
+{
+  "review_date": "2026-11-30",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "c0bbdb7c85cfd19764702c0762ae4aa41a1a29e9",
+  "discovery_window": "2026-11-27 through 2026-11-30, with selected earlier backlog",
+  "search_scope": [
+    "Date-qualified arXiv and OpenReview discovery across foundations, harness evolution, model updates, meta-improvement, and co-evolution",
+    "Versioned arXiv full text, first-author project inspection, and exact-title venue and implementation searches"
+  ],
+  "prior_reviewed_count": 45,
+  "reviewed_count": 47,
+  "admitted": [
+    {"arxiv": "2611.31117", "revision": "v1", "title": "Self-Upgrading Embodied Agents", "code_status": "Not verified"},
+    {"arxiv": "2611.36706", "revision": "v1", "title": "MemRSI", "code_status": "Not verified"}
+  ],
+  "discovery_only": [
+    {"arxiv": "2611.36377", "title": "Harness Tax for GUI Agents", "decision": "Relevant compatibility and reliability paper; full admission audit deferred."},
+    {"arxiv": "2609.24974", "title": "Harness-Zero", "decision": "Version-comparison and reproduction-scope audit remains incomplete."},
+    {"arxiv": "2611.34612", "title": "FWSP", "decision": "Direct editing comparator; no new admission in this pass."},
+    {"arxiv": "2611.24578", "title": "BaseRSI", "decision": "Queued model–harness linkage; not reviewed in this increment."}
+  ],
+  "limits": "Selective screening. No independent run or peer-reviewed venue verified. The author project does not establish executable experiment provenance.",
+  "validation_scope": [
+    "Pinned npm install with lifecycle scripts disabled and Markdown lint",
+    "Catalog, BibTeX, template headings, staged links, English and sensitive-content checks",
+    "Staged whitespace and focused scope inspection"
+  ]
+}

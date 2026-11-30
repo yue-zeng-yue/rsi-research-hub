@@ -16,7 +16,7 @@
 
 | Reviewed papers | Research areas | Algorithm proposals | Benchmark guides |
 | :---: | :---: | :---: | :---: |
-| **[45](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
+| **[47](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
 
 This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
 
@@ -24,7 +24,7 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
 >
 > Literature and protocol development. Scientific results remain author-reported; **no independent reproductions have been run**. The four algorithm proposals are unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
 
-**Latest update:** [November 29 source review](docs/updates/2026-11-29.md) — HoMe separates query-token savings, search cost, and the evidence needed to trust cached memory during harness selection.
+**Latest update:** [November 30 source review](docs/updates/2026-11-30.md) — Two studies distinguish inherited weight edits from measured gains in training-harness co-evolution.
 
 ## Start exploring
 
@@ -37,7 +37,7 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
     </td>
     <td width="50%" valign="top">
       <h3>02 / Read the literature</h3>
-      <p>Explore 45 structured reviews with source locators, limitations, and reproduction status.</p>
+      <p>Explore 47 structured reviews with source locators, limitations, and reproduction status.</p>
       <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md">Reading routes →</a>
     </td>
   </tr>
@@ -92,12 +92,12 @@ Recent papers in the reviewed collection, ordered by **first public date**. This
 
 | Published | Paper | What to examine |
 | --- | --- | --- |
+| Nov 26, 2026 | **[MemRSI](papers/2026/memrsi.md)** | Memory-policy training; distinguish credit revision, frozen evaluation, and source selection |
 | Nov 25, 2026 | **[RoboEvo²](papers/2026/roboevo2.md)** | Reciprocal robot adaptation; policy-only success versus harness-assisted recovery |
 | Nov 25, 2026 | **[HoMe](papers/2026/home.md)** | Memory-harness evolution; compare rebuilt and reused state before ranking candidates |
 | Nov 25, 2026 | **[EvoLink-Bench](papers/2026/evolink-bench.md)** | Reset, Frozen and Evolving conditions; retained artifacts are not necessarily learning |
-| Nov 25, 2026 | **[TransHarness](papers/2026/transharness.md)** | Cross-benchmark intervention transfer; track recovered failures and disrupted successes |
 
-**[Browse all 45 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
+**[Browse all 47 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
 
 <details>
 <summary><strong>Eight anchor papers for a deeper reading path</strong></summary>

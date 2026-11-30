@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-11-29; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-11-30; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -27,6 +27,14 @@ On the 34-task held-out Terminal-Bench 2.1 split in Rethinking Evaluation, mean 
 ### Product improvements do not establish improved improvers
 
 The October 2026 census in Auditing the Product examines 114 eligible studies. Among 26 claiming better improvement procedures, only four satisfy its strict same-start, matched-budget comparison criterion. This is a property of that search frame and codebook. HMED already uses restored discovery states and revision-effect comparisons, so simply proposing same-start replay is not an original algorithm. [Auditing the Product, Sections 5–6](https://arxiv.org/html/2610.27610v1), [HMED, Sections 3–5](https://arxiv.org/html/2610.07979v1).
+
+### Checkpoint succession need not yield a sequence of gains
+
+[Self-Upgrading Embodied Agents](../papers/2026/self-upgrading-embodied-agents.md) adds an interactive-policy example distinct from independent weight-editing restarts. The edited checkpoint becomes the next editor and persists through subsequent rejected changes, but only one edit is accepted. Because the measurement protocol changes between sessions, the lineage cannot establish improved editor quality. Keep separate records for inherited state, accepted interventions, and same-start editor outcomes.
+
+### Training-harness gains depend on which feedback changes
+
+[MemRSI](../papers/2026/memrsi.md) reports that its retained credit-assignment revisions outperform fixed continuation on the source development panel, whereas modifying training-time retrieval raises local reward without improving formal scoring. With the source-trained policy held fixed, the incremental revisions improve five of seven target settings over SC-GRPO, not all seven. Comparisons should freeze the formal read path and separate transfer of policy training from transfer of the revisions.
 
 ## What has been solved, and in what sense?
 

@@ -44,13 +44,17 @@ The synthesis preserves the following distinctions: search versus held-out perfo
 
 ## Repository validation
 
-The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-11-29.json](../data/incremental-review-2026-11-29.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
+The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-11-30.json](../data/incremental-review-2026-11-30.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
 
 Initialization checked 189 public source links: 186 were reachable and three OpenReview PDF endpoints returned HTTP 403 to the automated checker. Primary metadata and alternative full-text sources were used where available; the access limitation remains in the audit. All 76 initialization files were verified against the initial remote tree by blob hash. At the November 19 inspection, hosted documentation jobs could not start because of an account-level restriction; local Markdown validation passed. The historical validation record links that inspection's hosted attempt without presenting it as a passing check.
 
 The homepage refresh preserved the subsequent literature addition, checked 180 local Markdown, HTML, image, and heading links, and passed Markdown validation across 63 files. Both self-contained SVG illustrations were parsed and visually inspected; the published homepage's images, research-map navigation, and expandable section were checked in GitHub's renderer. These presentation checks do not expand the scientific review scope.
 
 These are documentation and provenance checks. They must never be cited as experimental confirmation of any algorithm in this repository.
+
+## Incremental review: 2026-11-30
+
+The [dated update](updates/2026-11-30.md) admits MemRSI v1 and Self-Upgrading Embodied Agents v1, bringing the count to 47. For MemRSI, Table 1 trains on each benchmark, while Tables 3 and 6 transfer one source-trained policy. The reused source development gate is not an independent audit. The author project provides affiliation mappings but does not identify a runnable implementation or edited checkpoint. The review distinguishes the search and confirmation pools from the paired ALFWorld validation panel, and inheritance of a single accepted edit from repeated positive updates. No earlier paper changed version.
 
 ## Incremental review: 2026-11-29
 
