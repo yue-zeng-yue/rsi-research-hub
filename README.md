@@ -20,11 +20,11 @@
 
 This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
 
-> **Research snapshot · November 25, 2026**
+> **Research snapshot · December 1, 2026**
 >
-> Literature and protocol development. Scientific results remain author-reported; **no independent reproductions have been run**. The four algorithm proposals are unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
+> Latest literature increment: November 30. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
 
-**Latest update:** [November 30 source review](docs/updates/2026-11-30.md) — Two studies distinguish inherited weight edits from measured gains in training-harness co-evolution.
+**Latest update:** [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) — compare RL, SFT, and direct weight edits, then inspect a real LLM-generated patch and its acceptance record. The [November 30 source review](docs/updates/2026-11-30.md) remains the latest paper-admission increment.
 
 ## Start exploring
 
@@ -139,9 +139,10 @@ These are **research hypotheses**, not original results. HMED, SIM, TRUST, and r
 | Find | Resources |
 | --- | --- |
 | Implementations and data | [Frameworks](resources/frameworks.md) · [Datasets](resources/datasets.md) · [Open-source projects](resources/open-source-projects.md) |
+| Weight-update mechanisms | [RL, SFT, and direct editing](docs/parameter-update-routes.md) · [Executed teaching case](experiments/reports/2026-11-27-llm-weight-editing.md) |
 | Review and experiment formats | [Paper review template](templates/paper-review.md) · [Experiment report template](templates/experiment-report.md) |
 | Provenance and citations | [Source audit](docs/source-audit.md) · [Paper metadata](data/papers.json) · [Bibliography](references.bib) · [CITATION.cff](CITATION.cff) |
-| Maintenance | [Contribution guidelines](CONTRIBUTING.md) · [Latest validation](data/incremental-review-2026-11-29.json) · [Initial validation](data/repository-validation.json) · [Roadmap](ROADMAP.md) |
+| Maintenance | [Contribution guidelines](CONTRIBUTING.md) · [Companion audit](data/companion-audit-2026-12-01.json) · [Latest literature ledger](data/incremental-review-2026-11-30.json) · [Roadmap](ROADMAP.md) |
 
 ## Contribute
 
@@ -158,7 +159,7 @@ npm run lint
 git diff --check
 ```
 
-These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [latest validation record](data/incremental-review-2026-11-29.json) for the scope of current local checks; publication and hosted execution are recorded in Git history and Actions.
+These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [current companion audit](data/companion-audit-2026-12-01.json) and [latest literature ledger](data/incremental-review-2026-11-30.json) for their respective scopes; publication and hosted execution are recorded in Git history and Actions.
 
 </details>
 

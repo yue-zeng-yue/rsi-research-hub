@@ -62,6 +62,8 @@ A direct parameter edit can be expensive despite using no backpropagation. Measu
 
 Inspected Sections 3–6, Algorithm 1, Table 2, and Appendices A–B. No execution was attempted. Public runnable artifacts, raw candidate outcomes, complete GPU-hours, and uncertainty across full runs are **Not verified**.
 
+**Companion note, 2026-12-01:** the hub now links an [executed teaching case](../../experiments/reports/2026-11-27-llm-weight-editing.md) with real LLM-generated numerical edits. It uses a fixed external editor and a tiny linear classifier, not an LLM editing its own weights. It is not official paper code and does not change this review's independent-reproduction status. The [route comparison](../../docs/parameter-update-routes.md) distinguishes direct editing from RL and SFT updates.
+
 ## Open Research Questions
 
 From a common checkpoint and history, does the later editor propose better edits than the original editor? Cross editor identity with target weights and archive access to separate those effects. Audit an unrelated capability suite after every retained edit. These tests would distinguish better answers from a better improvement process.

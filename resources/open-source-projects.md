@@ -29,8 +29,14 @@ Verified **2026-11-19** from official repositories and paper links. â€œOfficialâ
 | [huggingface/trl](https://github.com/huggingface/trl) | SFT, preference and RL training library | Apache-2.0 | Unarchived; last push 2026-11-19 |
 | [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Minimal software-agent baseline | MIT | Unarchived; last push 2026-11-16; current README is v2 |
 
+## Repository-authored teaching companion: 2026-12-01
+
+[selfwrite-weight-editing-lab at `8c0f214`](https://github.com/yue-zeng-yue/selfwrite-weight-editing-lab/tree/8c0f21469f6305fceef3d5d1e63b07a1f033beae) is this hub author's teaching companion. It is not an author-linked SelfWrite implementation. A fixed external LLM generates constrained JSON weight edits for a tiny numerical classifier; a trusted interpreter validates and applies them. The repository contains original responses, rejected and interrupted attempts, tests, and a deterministic replay path.
+
+The [case study](../experiments/reports/2026-11-27-llm-weight-editing.md) records the executed scope and December 1 replay check. This companion has a stronger execution record than the source-inspection status of the historical tables above, but it does not reproduce a paper result or recursively edit an LLM.
+
 ## How to use this list
 
-For replication, start from the paper-specific artifact and its exact configurations. For a new research system, a maintained library can be preferable, but state that it is a new implementation. Preserve a readable source snapshot, dependency lockfile, generated candidates, and evaluation receipts. Distinguish four statuses in reports: source inspected, environment smoke-tested, partial experiment reproduced, and full claimed result reproduced. This catalog establishes **source inspected** only.
+For replication, start from the paper-specific artifact and its exact configurations. For a new research system, a maintained library can be preferable, but state that it is a new implementation. Preserve a readable source snapshot, dependency lockfile, generated candidates, and evaluation receipts. Distinguish four statuses in reports: source inspected, environment smoke-tested, partial experiment reproduced, and full claimed result reproduced. The November 19 tables establish **source inspected** only; the separately dated teaching companion has its own evidence boundary.
 
 A repository-level license is not a blanket license for downloaded model checkpoints, browser data, task fixtures, or third-party packages. No license conclusion is made where the relevant artifact terms were not verified. No executable project or paper here was automatically judged correct from stars, recent activity, or the presence of a README.

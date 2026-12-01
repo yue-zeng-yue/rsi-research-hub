@@ -1,0 +1,89 @@
+{
+  "audit_date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "hub_baseline_commit": "810fd06445c56714a234e64a21689a129ed698d0",
+  "scope": "Synthesis of existing paper reviews and local verification of a separately published teaching companion",
+  "new_papers_admitted": 0,
+  "reviewed_paper_count_before": 47,
+  "reviewed_paper_count_after": 47,
+  "new_live_model_requests": 0,
+  "paper_result_independently_reproduced": false,
+  "primary_source_rechecks": [
+    {
+      "url": "https://arxiv.org/html/2611.15268v1",
+      "locator": "Sections 4.1-4.4",
+      "purpose": "Rule revision followed by GRPO LoRA updates; fixed base-model editor"
+    },
+    {
+      "url": "https://arxiv.org/html/2611.26510v2",
+      "locator": "Section 3",
+      "purpose": "Skill-guided teacher demonstrations and SFT; student rounds restart from the same checkpoint"
+    },
+    {
+      "url": "https://arxiv.org/html/2611.29513v1",
+      "locator": "Section 3",
+      "purpose": "Direct low-rank edit programs; accepted weights become the next editor"
+    }
+  ],
+  "companion": {
+    "repository": "https://github.com/yue-zeng-yue/selfwrite-weight-editing-lab",
+    "commit": "8c0f21469f6305fceef3d5d1e63b07a1f033beae",
+    "experiment_date": "2026-11-27",
+    "archive_path": "results/live-2026-11-27/run.json",
+    "archive_sha256": "fa29a2f8a7b75e7eee0cfa486a503eb5c2ddef39dfb4161c787bdf416b544087",
+    "editor": "Fixed external LLM, requested identifier gpt-6-astra with low reasoning effort",
+    "provider_attested_revision": "Not verified",
+    "target": "Two-layer linear binary classifier",
+    "official_selfwrite_artifact": false,
+    "recursive_llm_self_editing": false,
+    "seed": 17,
+    "screen_examples": 96,
+    "gate_examples": 128,
+    "test_examples": 256,
+    "historical_final_run_requests": 3,
+    "accepted_proposals": 2,
+    "invalid_proposals": 1,
+    "initial_test_correct": 175,
+    "final_test_correct": 237,
+    "test_usage": "Initial and final evaluation after all selection rounds; no test rows in proposal prompts",
+    "complete_search_cost": "Not verified; final-run token totals exclude preliminary, interrupted, and connectivity requests"
+  },
+  "local_companion_verification": {
+    "python_version": "3.13.3",
+    "test_command": "python3 -m unittest discover -s tests -q",
+    "tests_passed": 26,
+    "test_exit_code": 0,
+    "replay_check": "replay_archive(run.json) exactly equals results/replay-2026-11-27/replay.json",
+    "replay_result": "exact_match",
+    "working_tree_after_checks": "clean",
+    "limit": "Replays archived proposals; does not rerun inference, establish generation determinism, or reproduce SelfWrite"
+  },
+  "hub_documentation_validation": {
+    "status": "passed",
+    "dependency_install": "npm ci --ignore-scripts; pinned lockfile unchanged",
+    "markdown_lint": {
+      "command": "npm run lint",
+      "exit_code": 0,
+      "files": 82,
+      "issues": 0
+    },
+    "git_diff_check": "passed",
+    "local_links": {
+      "checked": 297,
+      "heading_links": 5,
+      "broken": 0,
+      "scope": "Markdown links, images, and HTML href/src attributes; local destinations and Markdown fragments"
+    },
+    "paper_reviews": {
+      "count": 47,
+      "required_fields_each": 15,
+      "note": "Existing numbered and unnumbered headings normalized for field comparison"
+    },
+    "protected_files_unchanged_from_baseline": 14,
+    "protected_scope": "Catalog, bibliography, paper index, all historical data ledgers, npm manifests, and documentation workflow",
+    "changed_files_scanned": 11,
+    "sensitive_content_scan": "No matches for machine-specific paths, common credential patterns, private-key headers, or Han-script text in changed files",
+    "external_links": "Three primary paper texts and companion repository head inspected; no repository-wide external-link reachability audit"
+  },
+  "publication_verification": "Recorded by the publishing commit and its exact-commit GitHub Actions run; not predeclared as passing here"
+}

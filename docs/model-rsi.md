@@ -1,5 +1,7 @@
 # Model RSI: Training the Policy and the Training Process
 
+For a compact comparison of who proposes changes, how numerical weights are updated, and what state persists, read [Parameter Updates in RSI](parameter-update-routes.md). The [executed teaching case](../experiments/reports/2026-11-27-llm-weight-editing.md) supplies a versioned example of an external LLM writing low-rank factors for a tiny classifier; it is not a language-model training or SelfWrite reproduction result.
+
 ## Self-training and synthetic supervision
 
 Self-training alternates generating examples, scoring or filtering them, and updating model weights. [STaR](https://arxiv.org/abs/2203.14465) is an early language-model example: generate rationales, retain successful reasoning, and use answer-conditioned rationalization when initial reasoning fails. A successful trajectory is evidence of an output satisfying a verifier, not evidence that every intermediate explanation is faithful.

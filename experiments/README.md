@@ -1,8 +1,14 @@
 # Experiments and Reproducibility
 
-No large training, benchmark, or API-agent experiment was run during initialization. This directory contains executable-study specifications in prose, not completed experimental results or installed benchmark environments.
+No large training, benchmark, or API-agent experiment was run during initialization. The benchmark studies below remain planned. A separately executed teaching experiment is now linked with its precise scope and artifact provenance.
 
 Start with the [benchmark catalog](benchmarks.md), adopt the [evaluation protocol](evaluation-protocol.md), and select an [experiment idea](experiment-ideas.md). The four research proposals specify algorithms and nearest baselines. Before launching, pin concrete model checkpoints, dataset revisions, a dependency lockfile, hardware, and a resource budget. No generic launch command is supplied because those choices materially change what an experiment measures.
+
+## Executed teaching case
+
+The [LLM-authored weight-editing case](reports/2026-11-27-llm-weight-editing.md) links a separately published experiment in which a real external LLM supplied numerical edits to a tiny linear classifier. It includes accepted and rejected proposals, screen/gate/test boundaries, token-accounting limits, and a pinned replay command. Its final test accuracy changed from 175/256 to 237/256.
+
+The December 1 audit passed 26 software tests and exactly replayed the archived computation without new model calls. This is an executed teaching example, not an independent SelfWrite reproduction, an LLM target, or completion of the benchmark stages below. See the [audit ledger](../data/companion-audit-2026-12-01.json).
 
 ## Planned sequence
 

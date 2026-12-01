@@ -1,6 +1,6 @@
 # Source Audit and Verification Boundaries
 
-**Initial inspection:** 2026-11-19, Asia/Shanghai. **Latest incremental review:** 2026-11-29. Per-paper records retain their inspected versions and dates; older sources were not all re-audited. This curated collection does not claim exhaustive retrieval through either date. First-submission dates follow source records, separately from revisions and review dates.
+**Initial inspection:** 2026-11-19, Asia/Shanghai. **Latest literature increment:** 2026-11-30. **Companion audit and synthesis:** 2026-12-01. Per-paper records retain their inspected versions and dates; older sources were not all re-audited. This curated collection does not claim exhaustive retrieval through these dates. First-submission dates follow source records, separately from revisions and review dates.
 
 ## Discovery and admission
 
@@ -50,7 +50,13 @@ Initialization checked 189 public source links: 186 were reachable and three Ope
 
 The homepage refresh preserved the subsequent literature addition, checked 180 local Markdown, HTML, image, and heading links, and passed Markdown validation across 63 files. Both self-contained SVG illustrations were parsed and visually inspected; the published homepage's images, research-map navigation, and expandable section were checked in GitHub's renderer. These presentation checks do not expand the scientific review scope.
 
-These are documentation and provenance checks. They must never be cited as experimental confirmation of any algorithm in this repository.
+These repository checks validate documentation and provenance. They must never be cited as experimental confirmation of a paper's algorithm.
+
+## Companion audit and synthesis: 2026-12-01
+
+The [dated update](updates/2026-12-01.md) adds an [update-route comparison](parameter-update-routes.md) and an [executed teaching case](../experiments/reports/2026-11-27-llm-weight-editing.md). Three already reviewed primary sources were rechecked for mechanism distinctions; no new paper was admitted and the count remains 47. The catalog, bibliography, paper index, and historical audit records are unchanged.
+
+The companion is pinned to commit `8c0f21469f6305fceef3d5d1e63b07a1f033beae`. Its 26 software tests passed locally, and replay reproduced the archived proposals' decisions, final weights, and metrics exactly. No new model call was made. The [companion audit ledger](../data/companion-audit-2026-12-01.json) records the archive hash and validation scope. The experiment is a repository-authored demonstration of an external LLM editing a small classifier; it is not an independent SelfWrite reproduction or evidence that an LLM recursively improved its own weights.
 
 ## Incremental review: 2026-11-30
 
