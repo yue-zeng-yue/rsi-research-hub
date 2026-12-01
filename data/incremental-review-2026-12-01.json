@@ -1,0 +1,50 @@
+{
+  "review_date": "2026-12-01",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "14b2bad2bd4433f1924a16aaa2e98a4719edad04",
+  "discovery_window": "2026-11-27 through 2026-12-01, with selected earlier backlog",
+  "search_scope": [
+    "Date-qualified queries and arXiv listings across RSI foundations, harness, model, meta-improvement, and model–harness co-evolution",
+    "OpenReview and proceedings discovery, versioned arXiv full text, and an author-linked Git repository inspected at a pinned commit"
+  ],
+  "prior_reviewed_count": 47,
+  "reviewed_count": 48,
+  "admitted": [
+    {
+      "arxiv": "2611.38998",
+      "revision": "v1",
+      "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+      "code_status": "Core implementation verified; paper-run integrations and artifacts Not verified",
+      "code_commit": "b730852b55ccb5a84115b38ea6dcb158a5a158a7"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2611.37168",
+      "title": "What Improves, Who Drives It",
+      "decision": "Full taxonomy and evidence audit deferred."
+    },
+    {
+      "arxiv": "2611.36377",
+      "title": "Harness Tax for GUI Agents",
+      "decision": "Compatibility and reproducibility audit deferred."
+    },
+    {
+      "arxiv": "2609.24974",
+      "title": "Harness-Zero",
+      "decision": "Version-comparison and reproduction-scope audit deferred."
+    },
+    {
+      "arxiv": "2611.41417",
+      "title": "No Reset",
+      "decision": "Adjacent persistent-agent evaluation; not admitted as evidence of recursive improver improvement."
+    }
+  ],
+  "limits": "Selective screening, not exhaustive retrieval. Reported benchmark effects are author-reported. Exact paper-run integrations and independent replication were not verified.",
+  "validation_scope": [
+    "Pinned npm install with lifecycle scripts disabled and Markdown lint",
+    "Catalog, bibliography, review fields, relative links, and sensitive-content checks",
+    "Staged whitespace and scope inspection"
+  ]
+}

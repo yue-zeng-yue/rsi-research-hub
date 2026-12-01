@@ -2,7 +2,7 @@
 
 This roadmap tracks evidence milestones rather than promising positive findings or publication dates. The initial literature cutoff is 2026-11-19. Each experimental phase specifies its execution environment and resource budget before launch.
 
-**Status on 2026-12-01:** the [November 30 literature increment](docs/updates/2026-11-30.md) brings the library to 47 papers. The [December 1 update](docs/updates/2026-12-01.md) adds a comparison of RL, SFT, and direct editing, plus a replay-checked teaching case from the separately published weight-editing lab. Phase 2 remains planned: that tiny classifier experiment does not establish a benchmark-level harness benefit or independently reproduce a paper. CoEvoBench remains a candidate comparison protocol, subject to implementation and evaluator validation.
+**Status on 2026-12-01:** the [December 1 literature increment](docs/updates/2026-12-01-literature.md) brings the library to 48 papers. The separate [December 1 synthesis](docs/updates/2026-12-01.md) adds a comparison of RL, SFT, and direct editing, plus a replay-checked teaching case from the separately published weight-editing lab. Phase 2 remains planned: that tiny classifier experiment does not establish a benchmark-level harness benefit or independently reproduce a paper. CoEvoBench remains a candidate comparison protocol, subject to implementation and evaluator validation.
 
 ## Phase 1: Establish the research base
 

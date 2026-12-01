@@ -1,6 +1,6 @@
 # Source Audit and Verification Boundaries
 
-**Initial inspection:** 2026-11-19, Asia/Shanghai. **Latest literature increment:** 2026-11-30. **Companion audit and synthesis:** 2026-12-01. Per-paper records retain their inspected versions and dates; older sources were not all re-audited. This curated collection does not claim exhaustive retrieval through these dates. First-submission dates follow source records, separately from revisions and review dates.
+**Initial inspection:** 2026-11-19, Asia/Shanghai. **Latest literature increment:** 2026-12-01. **Companion audit and synthesis:** 2026-12-01. Per-paper records retain their inspected versions and dates; older sources were not all re-audited. This curated collection does not claim exhaustive retrieval through these dates. First-submission dates follow source records, separately from revisions and review dates.
 
 ## Discovery and admission
 
@@ -44,7 +44,7 @@ The synthesis preserves the following distinctions: search versus held-out perfo
 
 ## Repository validation
 
-The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-11-30.json](../data/incremental-review-2026-11-30.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
+The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-12-01.json](../data/incremental-review-2026-12-01.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
 
 Initialization checked 189 public source links: 186 were reachable and three OpenReview PDF endpoints returned HTTP 403 to the automated checker. Primary metadata and alternative full-text sources were used where available; the access limitation remains in the audit. All 76 initialization files were verified against the initial remote tree by blob hash. At the November 19 inspection, hosted documentation jobs could not start because of an account-level restriction; local Markdown validation passed. The historical validation record links that inspection's hosted attempt without presenting it as a passing check.
 
@@ -52,9 +52,13 @@ The homepage refresh preserved the subsequent literature addition, checked 180 l
 
 These repository checks validate documentation and provenance. They must never be cited as experimental confirmation of a paper's algorithm.
 
+## Incremental literature review: 2026-12-01
+
+The [dated literature update](updates/2026-12-01-literature.md) admits MASH v1, bringing the count to 48; no earlier paper changed version. The full-text inspection covered the algorithm, shared experiment setup, optimization repetitions, cost accounting, transfer, and Section 6 future work. Appendix 8.1 reports filtering-threshold selection using test scores. The released core and Finance example were inspected at a pinned commit, but the example's exact-match evaluator is not the paper's rubric grader. No independent run was performed. Screening across the five RSI categories was selective; adjacent and deferred papers are listed separately in the dated update.
+
 ## Companion audit and synthesis: 2026-12-01
 
-The [dated update](updates/2026-12-01.md) adds an [update-route comparison](parameter-update-routes.md) and an [executed teaching case](../experiments/reports/2026-11-27-llm-weight-editing.md). Three already reviewed primary sources were rechecked for mechanism distinctions; no new paper was admitted and the count remains 47. The catalog, bibliography, paper index, and historical audit records are unchanged.
+The [dated update](updates/2026-12-01.md) adds an [update-route comparison](parameter-update-routes.md) and an [executed teaching case](../experiments/reports/2026-11-27-llm-weight-editing.md). Three already reviewed primary sources were rechecked for mechanism distinctions; no new paper was admitted by that increment, which preserved the then-current count of 47 and left the catalog, bibliography, paper index, and historical audit records unchanged.
 
 The companion is pinned to commit `8c0f21469f6305fceef3d5d1e63b07a1f033beae`. Its 26 software tests passed locally, and replay reproduced the archived proposals' decisions, final weights, and metrics exactly. No new model call was made. The [companion audit ledger](../data/companion-audit-2026-12-01.json) records the archive hash and validation scope. The experiment is a repository-authored demonstration of an external LLM editing a small classifier; it is not an independent SelfWrite reproduction or evidence that an LLM recursively improved its own weights.
 

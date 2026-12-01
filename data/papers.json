@@ -1,5 +1,49 @@
 [
   {
+    "id": "mash",
+    "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+    "date": "2026-11-28",
+    "submitted_at": "2026-11-28T17:35:46Z",
+    "arxiv": "2611.38998",
+    "revision": "v1",
+    "authors": [
+      "Xinyu Lin",
+      "Yufan Liu",
+      "Chen Xu",
+      "Denghong Luan",
+      "Yongqi Li",
+      "Fuli Feng",
+      "Wenjie Wang"
+    ],
+    "affiliations": [
+      "National University of Singapore",
+      "University of Science and Technology of China",
+      "Carnegie Mellon University",
+      "The Hong Kong Polytechnic University"
+    ],
+    "taxonomy": "Multi-agent harness optimization",
+    "evidence_boundary": "Test-score threshold selection; unequal realized cost; fixed improver",
+    "source_sections": [
+      "Sections 3–6; Algorithm 1; Appendices 7–9 and 11–12"
+    ],
+    "code_url": "https://github.com/GeniusNew/MASH_code_public",
+    "code_commit": "b730852b55ccb5a84115b38ea6dcb158a5a158a7",
+    "code_status": "Core implementation verified; paper-run integrations and artifacts Not verified",
+    "primary_class": "cs.CL",
+    "doi_status": "arXiv lists registration pending; not a venue DOI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.38998",
+    "doi": "10.48550/arXiv.2611.38998",
+    "reviewed_version_url": "https://arxiv.org/pdf/2611.38998v1",
+    "note_filename": "mash.md",
+    "note_path": "papers/2026/mash.md",
+    "status": "primary-full-text-reviewed",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "review_date": "2026-12-01",
+    "reproduction_status": "Not run",
+    "independent_replication": false
+  },
+  {
     "id": "memrsi",
     "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
     "date": "2026-11-26",

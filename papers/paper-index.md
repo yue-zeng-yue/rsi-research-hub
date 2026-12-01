@@ -1,6 +1,6 @@
 # Paper Index
 
-**47 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-11-30**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**48 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-01**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -12,6 +12,7 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
+| 2026-11-28 | [Multi-Agent Harness Optimization Across Node, Edge, and Graph](2026/mash.md) | Multi-agent harness optimization | [Paper](https://arxiv.org/abs/2611.38998) | Test-score threshold selection; unequal realized cost; fixed improver |
 | 2026-11-26 | [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](2026/memrsi.md) | Memory-policy and training-harness co-evolution | [Paper](https://arxiv.org/abs/2611.36706) | Development-set selection; mixed marginal transfer; cost excludes rejected search |
 | 2026-11-25 | [RoboEvo²: Recursive Robot Self-Improvement via Harness–Policy Co-Evolution](2026/roboevo2.md) | Harness–policy co-evolution | [Paper](https://arxiv.org/abs/2611.34675) | Episode-seed transfer; external coding agent and incomplete total-cost accounting |
 | 2026-11-25 | [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](2026/home.md) | Memory-harness optimization / replay | [Paper](https://arxiv.org/abs/2611.34624) | Asymmetric transfer; reuse fidelity and exact paper-run artifacts not verified |

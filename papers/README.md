@@ -1,6 +1,6 @@
 # Paper Review Guide
 
-The [paper index](paper-index.md) links **47 primary-full-text-reviewed papers** and canonical sources. The [machine-readable catalog](../data/papers.json) preserves metadata and inspected sections; the [bibliography](../references.bib) supports manuscript preparation. The latest incremental review is dated 2026-11-30; earlier records retain their own inspection dates. This is a selective update, not exhaustive coverage through that date.
+The [paper index](paper-index.md) links **48 primary-full-text-reviewed papers** and canonical sources. The [machine-readable catalog](../data/papers.json) preserves metadata and inspected sections; the [bibliography](../references.bib) supports manuscript preparation. The latest incremental review is dated 2026-12-01; earlier records retain their own inspection dates. This is a selective update, not exhaustive coverage through that date.
 
 Each admitted paper has 15 fields: full title; authors/affiliations; publication date; venue; paper URL/DOI; official code; problem; method; contributions; setup; benchmarks/baselines; quantitative results; limitations; reproducibility; and open questions. Reviews summarize original sources in independent academic prose and add clearly identified critical analysis.
 
@@ -22,7 +22,7 @@ Distinguish formal self-rewriting, self-training, persistent code modification, 
 
 ### Harness methods
 
-[GEPA](2025/gepa.md) → [Meta-Harness](2026/meta-harness.md) → [AHE](2026/ahe.md) → [Harness²](2026/harness2.md) → [RRSI](2026/rrsi.md) → [SoL-Pi](2026/sol-pi.md).
+[GEPA](2025/gepa.md) → [Meta-Harness](2026/meta-harness.md) → [AHE](2026/ahe.md) → [Harness²](2026/harness2.md) → [RRSI](2026/rrsi.md) → [SoL-Pi](2026/sol-pi.md) → [MASH](2026/mash.md).
 
 Compare edit surfaces, evidence supplied to the proposer, acceptance rules, and total cost.
 

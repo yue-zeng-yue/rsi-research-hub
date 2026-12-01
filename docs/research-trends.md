@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-11-30; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-01; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -73,6 +73,8 @@ The November 18 [AHE-Beta](https://arxiv.org/abs/2611.24924) extends this direct
 **Transfer gates and persistent-state controls now have closer baselines.** [TransHarness](../papers/2026/transharness.md) replays archived source contrasts to screen trigger timing before a frozen cross-benchmark evaluation. Its positive point estimates coexist with paired intervals that include zero and negative transfer with smaller archives; preserving existing successes is an explicit design objective, not a demonstrated universal guarantee. [EvoLink-Bench](../papers/2026/evolink-bench.md) separates Reset, Frozen and Evolving on interdependent tasks. Selected cohorts and unequal recorded usage prevent causal attribution. The combination narrows the research gap to matched-cost prospective selection and causal update value rather than the existence of transfer or the retention of state.
 
 **Memory construction reuse changes the evaluation control.** [HoMe](../papers/2026/home.md) conditionally reuses session-versioned memory during search; it reports cheaper query evaluation and a partially accounted search ledger, with asymmetric frozen transfer. For methods evaluated against persisted state, add a separate clean-rebuild comparison before treating a selected candidate as better under its own construction process. This is a methodological implication, not evidence that reuse changes rankings.
+
+**Multi-agent repair requires level-specific attribution.** [MASH](../papers/2026/mash.md) limits edits to node, handoff, and coordination hooks and tests cross-level repairs under a fixed topology. Its comparison distinguishes evaluations filtered out before launch from the actual search ledger; neither measure alone demonstrates an equal-cost advantage. Its use of test scores for threshold selection illustrates a second evaluation boundary: an individually frozen harness is not an untouched audit of the entire search protocol. This strengthens the case for pre-registered thresholds and task-family-level outer audits in multi-agent methods.
 
 ## Open Problems
 
