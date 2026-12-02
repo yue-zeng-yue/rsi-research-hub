@@ -1,0 +1,37 @@
+{
+  "review_date": "2026-12-02",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "051155dd2bb9ef1a1aec3cf7bbdbb5d6bc7b5a4c",
+  "discovery_window": "2026-12-01 to 2026-12-02, with previously deferred November leads",
+  "search_scope": [
+    "Date-qualified arXiv queries and listings across five RSI categories; exact-title OpenReview and proceedings discovery",
+    "Versioned arXiv full texts and title page; author-linked benchmark repository at a pinned commit"
+  ],
+  "prior_reviewed_count": 48,
+  "reviewed_count": 49,
+  "admitted": [
+    {
+      "arxiv": "2611.36377",
+      "revision": "v3",
+      "title": "Harness Tax for GUI Agents",
+      "code_status": "Main benchmark runner, bundled task suite and metric implementation verified; exact paper-run assets and feedback parity Not verified",
+      "code_commit": "e819323cab6d9a3c9383da34546bacf558de3763"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2611.37168",
+      "decision": "Taxonomy and evidence audit deferred."
+    },
+    {
+      "arxiv": "2609.24974",
+      "decision": "Revision and reproduction-scope audit deferred."
+    }
+  ],
+  "limits": "Selective, index-limited discovery; no independent benchmarks or training. Exact historical endpoint and mitigation artifacts Not verified.",
+  "validation_scope": [
+    "Pinned npm install with lifecycle scripts disabled and Markdown lint",
+    "Catalog, bibliography, fifteen review fields, local links, staged whitespace and sensitive-content inspection"
+  ]
+}

@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-12-01; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-02; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -19,6 +19,8 @@ SICA, DGM, Meta-Harness, and AHE demonstrate useful changes to executable scaffo
 ### Harness benefit depends on the executor and task
 
 The ability to write an update and the ability to benefit from it are distinct. Update quality cannot be inferred solely from the updater's model size; utilization can be non-monotonic across executors. In a separate enterprise-task study, complete expert imitation under an evolved harness reduced Qwen's mean success from 78.0% to 63.1%, while local on-policy correction reached 79.7%. This is evidence of a consequential interaction in that setup, not proof that all expert imitation fails. [Updating versus benefit, v2](https://arxiv.org/html/2605.30621v2), [Co-evolution, Table 1](https://arxiv.org/html/2609.09134v1).
+
+[Harness Tax for GUI Agents](../papers/2026/harness-tax-gui.md) gives a matched negative control for ranking-based selection: changing the interface can reverse frozen-executor rankings on the same task panel. Report a matched executor-by-harness matrix, not just a best paired score. The observed robustness gain after a single supervised fine-tune still does not establish transfer to an unseen interface or better harness-improvement ability.
 
 ### Search-set improvement is an unreliable proxy for transfer
 
