@@ -20,9 +20,11 @@
 
 This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
 
-> **Research snapshot · December 1, 2026**
+> **Research snapshot · December 2, 2026**
 >
 > Latest literature increment: December 1. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
+
+**December 2 experiment.** Which edit helped more on a small classifier? The representation step alone corrected more errors than the readout step alone in both accepted rounds, and the two steps together corrected the most. [Paired results, per-seed counts, and reproduction instructions](experiments/reports/2026-12-02-weight-edit-ablation.md).
 
 **Latest literature update:** [December 1 source review](docs/updates/2026-12-01-literature.md) covers multi-agent harness optimization and test-set threshold selection. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
 

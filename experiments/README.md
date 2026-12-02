@@ -10,6 +10,8 @@ The [LLM-authored weight-editing case](reports/2026-11-27-llm-weight-editing.md)
 
 The December 1 audit passed 26 software tests and exactly replayed the archived computation without new model calls. This is an executed teaching example, not an independent SelfWrite reproduction, an LLM target, or completion of the benchmark stages below. See the [audit ledger](../data/companion-audit-2026-12-01.json).
 
+A December 2 follow-up isolates each accepted representation and readout edit on the original test panel and ten fresh panels. [Results and reproduction instructions](reports/2026-12-02-weight-edit-ablation.md).
+
 ## Planned sequence
 
 | Stage | Work | Exit evidence |
