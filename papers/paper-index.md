@@ -1,6 +1,6 @@
 # Paper Index
 
-**49 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-02**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**51 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-03**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -12,6 +12,8 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](2026/sc2se.md) | Frozen-weight skill-library evolution | [Paper](https://arxiv.org/abs/2612.03069) | Main same-pool comparison; positive later-year fixed-library transfer under the same corrector; non-equivalent token budgets |
+| 2026-11-30 | [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](2026/frontiersd.md) | Model RSI / localized on-policy self-distillation | [Paper](https://arxiv.org/abs/2611.40408) | Imported WebShop and ALFWorld main-table baselines; within-environment held-out behavior; no independent improver test |
 | 2026-11-28 | [Multi-Agent Harness Optimization Across Node, Edge, and Graph](2026/mash.md) | Multi-agent harness optimization | [Paper](https://arxiv.org/abs/2611.38998) | Test-score threshold selection; unequal realized cost; fixed improver |
 | 2026-11-26 | [Harness Tax for GUI Agents](2026/harness-tax-gui.md) | Model–harness compatibility and evaluation | [Paper](https://arxiv.org/abs/2611.36377) | Fixed GUI task panel; descriptive interface contrast; no unseen-interface transfer or improver evaluation |
 | 2026-11-26 | [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](2026/memrsi.md) | Memory-policy and training-harness co-evolution | [Paper](https://arxiv.org/abs/2611.36706) | Development-set selection; mixed marginal transfer; cost excludes rejected search |

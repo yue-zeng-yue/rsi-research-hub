@@ -1,5 +1,90 @@
 [
   {
+    "id": "sc2se",
+    "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+    "date": "2026-12-02",
+    "submitted_at": "2026-12-02T03:27:36Z",
+    "arxiv": "2612.03069",
+    "revision": "v1",
+    "authors": [
+      "Rui Zou",
+      "Yutao Zhu",
+      "Mengqi Wei",
+      "Ji-Rong Wen"
+    ],
+    "affiliations": [
+      "Gaoling School of Artificial Intelligence, Renmin University of China",
+      "National Engineering Research Center of Educational Big Data, Central China Normal University"
+    ],
+    "taxonomy": "Frozen-weight skill-library evolution",
+    "evidence_boundary": "Main same-pool comparison; positive later-year fixed-library transfer under the same corrector; non-equivalent token budgets",
+    "source_sections": [
+      "Sections 3–5; Table 1; Appendices B.2, C, E and F"
+    ],
+    "code_url": "https://github.com/TicusFFF/SC2SE",
+    "code_commit": "ee13c955d62d6f3a5b934b5df2e237f9b344ffe7",
+    "code_status": "Source, evaluation and demo inspected; exact paper-run artifacts Not verified",
+    "doi": "10.5281/zenodo.24736226",
+    "doi_status": "Author-linked Zenodo preprint DOI; arXiv-issued DOI registration pending",
+    "first_public_record_url": "https://zenodo.org/records/24736226",
+    "venue": "arXiv and Zenodo preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.03069",
+    "reviewed_version_url": "https://arxiv.org/pdf/2612.03069v1",
+    "note_filename": "sc2se.md",
+    "note_path": "papers/2026/sc2se.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-03",
+    "reproduction_status": "Not run",
+    "independent_replication": false
+  },
+  {
+    "id": "frontiersd",
+    "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+    "date": "2026-11-30",
+    "submitted_at": "2026-11-30T04:23:32Z",
+    "arxiv": "2611.40408",
+    "revision": "v2",
+    "revision_submitted_at": "2026-12-02T03:59:47Z",
+    "authors": [
+      "Yuyang Hu",
+      "Yashu Liu",
+      "Tong Zhao",
+      "Xuanyu Zhou",
+      "Hongjin Qian",
+      "Jiajie Jin",
+      "Ling Huang",
+      "Zhicheng Dou"
+    ],
+    "affiliations": [
+      "Gaoling School of Artificial Intelligence, Renmin University of China",
+      "Bairong AI Inc.",
+      "Independent Researcher"
+    ],
+    "taxonomy": "Model RSI / localized on-policy self-distillation",
+    "evidence_boundary": "Imported WebShop and ALFWorld main-table baselines; within-environment held-out behavior; no independent improver test",
+    "source_sections": [
+      "Sections 4–6; Table 1; Figure 4; Appendices A–C"
+    ],
+    "code_url": "https://github.com/namespace-ERI/FrontierSD",
+    "code_commit": "dd131f4b0e3c184945de3cfaafbb8997e5ae6987",
+    "code_status": "Staged training and inference release inspected; historical task manifests and full run artifacts Not verified",
+    "doi": "10.48550/arXiv.2611.40408",
+    "doi_status": "arXiv-issued DataCite DOI; not a venue DOI",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2611.40408",
+    "reviewed_version_url": "https://arxiv.org/pdf/2611.40408v2",
+    "note_filename": "frontiersd.md",
+    "note_path": "papers/2026/frontiersd.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-03",
+    "reproduction_status": "Not run",
+    "independent_replication": false
+  },
+  {
     "id": "mash",
     "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
     "date": "2026-11-28",

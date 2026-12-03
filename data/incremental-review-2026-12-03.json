@@ -1,0 +1,53 @@
+{
+  "review_date": "2026-12-03",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "29fe9313703d84cbb8c6aa95bf027ab936c7862b",
+  "discovery_window": "2026-12-02 to 2026-12-03; recent version changes and deferred late-November leads",
+  "search_scope": [
+    "Date-qualified arXiv search and listings across five RSI areas; OpenReview and proceedings discovery",
+    "Versioned arXiv PDF, submission histories, and the SC2SE Zenodo record",
+    "Author-linked Git repositories pinned to inspected commits"
+  ],
+  "prior_reviewed_count": 49,
+  "reviewed_count": 51,
+  "admitted": [
+    {
+      "arxiv": "2612.03069",
+      "revision": "v1",
+      "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+      "code_status": "Source, evaluation and demo inspected; exact paper-run artifacts Not verified",
+      "code_commit": "ee13c955d62d6f3a5b934b5df2e237f9b344ffe7"
+    },
+    {
+      "arxiv": "2611.40408",
+      "revision": "v2",
+      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "code_status": "Staged training and inference release inspected; historical task manifests and full run artifacts Not verified",
+      "code_commit": "dd131f4b0e3c184945de3cfaafbb8997e5ae6987"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.00733",
+      "decision": "MESH remains a candidate for a full audit of its optimizer budget and held-out protocols."
+    },
+    {
+      "arxiv": "2611.39595",
+      "decision": "Robot-harness lead; full review of paired safety and transfer evidence remains pending."
+    },
+    {
+      "arxiv": "2611.37168",
+      "decision": "Taxonomy and evidence-audit lead remains deferred."
+    },
+    {
+      "arxiv": "2609.24974",
+      "decision": "Revision and reproduction-scope audit remains deferred."
+    }
+  ],
+  "limits": "Selective and index-limited; no independent runs or paid experiments. Benchmark and API state could not be independently reconstructed.",
+  "validation_scope": [
+    "Pinned npm install with lifecycle scripts disabled; Markdown lint",
+    "Catalog, bibliography, all fifteen review fields, local links, staged whitespace and sensitive-content inspection"
+  ]
+}

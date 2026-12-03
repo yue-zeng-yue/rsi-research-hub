@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-12-02; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-03; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -33,6 +33,10 @@ The October 2026 census in Auditing the Product examines 114 eligible studies. A
 ### Checkpoint succession need not yield a sequence of gains
 
 [Self-Upgrading Embodied Agents](../papers/2026/self-upgrading-embodied-agents.md) adds an interactive-policy example distinct from independent weight-editing restarts. The edited checkpoint becomes the next editor and persists through subsequent rejected changes, but only one edit is accepted. Because the measurement protocol changes between sessions, the lineage cannot establish improved editor quality. Keep separate records for inherited state, accepted interventions, and same-start editor outcomes.
+
+### Internalized guidance and external skill reuse call for different controls
+
+[FrontierSD](../papers/2026/frontiersd.md) removes its hindsight rules at deployment and evaluates the resulting policy on held-out tasks within an environment. [SC2SE](../papers/2026/sc2se.md) instead freezes the model and the learned library before applying the library to later-year problems with the same corrector. Neither measures a better updater at matched cost. The distinction matters experimentally: ablate training-only guidance for policy internalization, and ablate the deployed library while keeping correction fixed for external reuse. SC2SE’s retrospective budget analysis reverses the ranking at the lowest reported model-call cap, which makes the evaluation budget an explicit part of the result.
 
 ### Training-harness gains depend on which feedback changes
 
