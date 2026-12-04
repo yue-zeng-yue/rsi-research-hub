@@ -1,0 +1,71 @@
+{
+  "review_date": "2026-12-04",
+  "review_timezone": "Asia/Shanghai",
+  "review_completed_at_utc": "2026-12-04T10:39:03Z",
+  "baseline_commit": "7eb812d789c77e32eb7778f52f32e4e2fd8020b9",
+  "discovery_window": "December 2–4 initial submissions and selected revisions; historical comparators considered separately",
+  "search_scope": [
+    "Date-qualified title and topic searches across RSI fundamentals, Harness RSI, Model RSI, Meta-RSI and model–harness co-evolution",
+    "Selected December 4 and December 3 arXiv listing panels for cs.AI, cs.CL, cs.CV and cs.LG, plus recent cross-listings; listing dates differ from first submission",
+    "Exact-title venue and code discovery; versioned arXiv HTML, submission histories, DOI resolution and author project checks"
+  ],
+  "prior_reviewed_count": 51,
+  "reviewed_count": 53,
+  "admitted": [
+    {
+      "arxiv": "2612.06167",
+      "revision": "v1",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "code_status": "No study-specific runnable release verified; Hyperagents link is a baseline upstream"
+    },
+    {
+      "arxiv": "2612.04338",
+      "revision": "v1",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "code_status": "Author project and example artifacts inspected; no runnable study-specific repository verified"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.04773",
+      "lead": "Self-applying algorithm improvers",
+      "decision": "Audit equivalence estimands, completion deviations, and the archived evidence package."
+    },
+    {
+      "arxiv": "2612.05657",
+      "lead": "HarnessTax for coding agents",
+      "decision": "Resolve method and benchmark contrasts separately from the existing GUI Harness Tax review."
+    },
+    {
+      "arxiv": "2612.05647",
+      "lead": "Seg-RSI",
+      "decision": "Audit harness/tool inheritance and frozen transfer before classification."
+    },
+    {
+      "arxiv": "2612.00577",
+      "lead": "Zero-Data On-Policy Self-Evolution",
+      "decision": "Verify feedback provenance and whether later improvers are actually evaluated."
+    },
+    {
+      "arxiv": "2612.04596",
+      "lead": "Generalized Residual Closure",
+      "decision": "Check assumptions and evidence linking the formal account to empirical RSI."
+    },
+    {
+      "arxiv": "2611.39662",
+      "lead": "LifecycleSkillBench / CoordinateClosure",
+      "decision": "Audit development-only retention results and author ancillary artifacts."
+    },
+    {
+      "arxiv": "2605.09998",
+      "lead": "Continual Harness",
+      "decision": "Historical comparator; audit same-game bootstrap versus independent family transfer."
+    }
+  ],
+  "limits": "Selective and index-limited; no independent runs, paid experiments, reopened prior reviews, or publicly verified paper-specific runnable release for the admitted papers.",
+  "validation_scope": [
+    "Catalog identifiers, first dates, bibliography, 15-field template, relative links, staged whitespace and sensitive-content screening",
+    "Pinned npm install with lifecycle scripts disabled and Markdown lint"
+  ]
+}

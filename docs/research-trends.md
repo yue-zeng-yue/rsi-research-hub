@@ -82,6 +82,8 @@ The November 18 [AHE-Beta](https://arxiv.org/abs/2611.24924) extends this direct
 
 **Multi-agent repair requires level-specific attribution.** [MASH](../papers/2026/mash.md) limits edits to node, handoff, and coordination hooks and tests cross-level repairs under a fixed topology. Its comparison distinguishes evaluations filtered out before launch from the actual search ledger; neither measure alone demonstrates an equal-cost advantage. Its use of test scores for threshold selection illustrates a second evaluation boundary: an individually frozen harness is not an untouched audit of the entire search protocol. This strengthens the case for pre-registered thresholds and task-family-level outer audits in multi-agent methods.
 
+**Portable artifacts and better editors require different controls.** [SpatialDarwin](../papers/2026/spatialdarwin.md) adds source-disjoint spatial evaluation, distinct cross-policy and cross-benchmark swaps, and separate search accounting; its artifact transfer does not change its editor. [Waiting for Gödel](../papers/2026/waiting-for-godel.md) holds targets fixed and finds limited editor advantages; its Hyperagents ablation shows that making existing evidence explicit can narrow the gap to a fixed editor. For prospective editor comparisons, include an evidence-aware fixed baseline and independent target lineages, and record edit quality and full resource cost separately. These are evaluation implications, not established improvements in recursion.
+
 ## Open Problems
 
 1. **Predict actual benefit.** How can an update's utility be estimated for an executor before extensive evaluation, without confusing invocation with a causal outcome effect?

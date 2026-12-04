@@ -1,6 +1,6 @@
 # Source Audit and Verification Boundaries
 
-**Initial inspection:** 2026-11-19, Asia/Shanghai. **Latest literature increment:** 2026-12-01. **Companion audit and synthesis:** 2026-12-01. Per-paper records retain their inspected versions and dates; older sources were not all re-audited. This curated collection does not claim exhaustive retrieval through these dates. First-submission dates follow source records, separately from revisions and review dates.
+**Initial inspection:** 2026-11-19, Asia/Shanghai. **Latest literature increment:** 2026-12-04. **Companion audit and synthesis:** 2026-12-01. Per-paper records retain their inspected versions and dates; older sources were not all re-audited. This curated collection does not claim exhaustive retrieval through these dates. First-submission dates follow source records, separately from revisions and review dates.
 
 ## Discovery and admission
 
@@ -44,7 +44,7 @@ The synthesis preserves the following distinctions: search versus held-out perfo
 
 ## Repository validation
 
-The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-12-03.json](../data/incremental-review-2026-12-03.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
+The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-12-04.json](../data/incremental-review-2026-12-04.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
 
 Initialization checked 189 public source links: 186 were reachable and three OpenReview PDF endpoints returned HTTP 403 to the automated checker. Primary metadata and alternative full-text sources were used where available; the access limitation remains in the audit. All 76 initialization files were verified against the initial remote tree by blob hash. At the November 19 inspection, hosted documentation jobs could not start because of an account-level restriction; local Markdown validation passed. The historical validation record links that inspection's hosted attempt without presenting it as a passing check.
 
@@ -103,3 +103,7 @@ The initialization records in `data/repository-validation.json` and `data/link-a
 ## Incremental literature review: 2026-12-03
 
 The [dated update](updates/2026-12-03-literature.md) admits [FrontierSD v2](../papers/2026/frontiersd.md) and [SC2SE v1](../papers/2026/sc2se.md). It records a comparator correction between FrontierSD versions and distinguishes SC2SE’s same-pool headline from its fixed-library transfer and retrospective capped-budget comparisons. Versioned PDFs and author repositories were inspected; neither experiment was independently executed. The catalog now contains 51 reviews.
+
+## Incremental literature review: 2026-12-04
+
+The [dated update](updates/2026-12-04-literature.md) adds two arXiv v1 reviews, bringing the reviewed count to 53. [SpatialDarwin](../papers/2026/spatialdarwin.md) uses source-grouped held-out questions and separate cross-benchmark and cross-policy tests of a frozen artifact. [Waiting for Gödel](../papers/2026/waiting-for-godel.md) compares evolved and initial editors on matched targets, but the targets come from the same archive and aggregate validation affects selection. Versioned full texts, arXiv histories, DOI resolution and the SpatialDarwin author page were inspected; no standalone runnable implementation or independent execution was verified.

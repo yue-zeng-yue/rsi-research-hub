@@ -1,5 +1,80 @@
 [
   {
+    "id": "waiting-for-godel",
+    "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+    "date": "2026-12-03",
+    "submitted_at": "2026-12-03T17:55:15Z",
+    "arxiv": "2612.06167",
+    "revision": "v1",
+    "authors": [
+      "Anja Surina",
+      "Thomas Foster",
+      "Louis Kirsch",
+      "Edward Hughes"
+    ],
+    "affiliations": [
+      "Inherent Laboratories",
+      "EPFL"
+    ],
+    "taxonomy": "Meta-RSI / fixed-target editor evaluation",
+    "evidence_boundary": "Task gains do not imply better editing; archive-derived targets and reused aggregate validation",
+    "source_sections": [
+      "Sections 2–6; Figures 3–6; Appendices A.5–A.8, B and C"
+    ],
+    "code_url": null,
+    "code_status": "No study-specific runnable release verified; Hyperagents link is a baseline upstream",
+    "doi": "10.48550/arXiv.2612.06167",
+    "doi_status": "arXiv-issued DOI resolved to the preprint; source record labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.06167",
+    "reviewed_version_url": "https://arxiv.org/html/2612.06167v1",
+    "note_filename": "waiting-for-godel.md",
+    "note_path": "papers/2026/waiting-for-godel.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-04",
+    "reproduction_status": "Not run",
+    "independent_replication": false
+  },
+  {
+    "id": "spatialdarwin",
+    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "date": "2026-12-02",
+    "submitted_at": "2026-12-02T18:55:16Z",
+    "arxiv": "2612.04338",
+    "revision": "v1",
+    "authors": [
+      "Shwetha Ram",
+      "Fabian Caba Heilbron",
+      "Pankaj Nathani"
+    ],
+    "affiliations": [
+      "Adobe"
+    ],
+    "taxonomy": "Harness RSI / frozen artifact transfer",
+    "evidence_boundary": "Source-grouped holdouts and frozen transfer; no evolved editor; separate search cost",
+    "source_sections": [
+      "Sections 3–5; Algorithm 1; Tables 1–5 and 10; Appendices A, B, G and H"
+    ],
+    "code_url": null,
+    "code_status": "Author project and example artifacts inspected; no runnable study-specific repository verified",
+    "doi": "10.48550/arXiv.2612.04338",
+    "doi_status": "arXiv-issued DOI resolved to the preprint; source record labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.CV",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.04338",
+    "reviewed_version_url": "https://arxiv.org/html/2612.04338v1",
+    "note_filename": "spatialdarwin.md",
+    "note_path": "papers/2026/spatialdarwin.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-04",
+    "reproduction_status": "Not run",
+    "independent_replication": false,
+    "project_url": "https://spatialdarwin.github.io/"
+  },
+  {
     "id": "sc2se",
     "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
     "date": "2026-12-02",

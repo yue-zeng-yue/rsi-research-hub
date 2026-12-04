@@ -16,17 +16,17 @@
 
 | Reviewed papers | Research areas | Algorithm proposals | Benchmark guides |
 | :---: | :---: | :---: | :---: |
-| **[51](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
+| **[53](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
 
 This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
 
-> **Research snapshot · December 3, 2026**
+> **Research snapshot · December 4, 2026**
 >
-> Latest literature increment: December 3. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
+> Latest literature increment: December 4. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
 
 **December 2 experiment.** Which edit helped more on a small classifier? The representation step alone corrected more errors than the readout step alone in both accepted rounds, and the two steps together corrected the most. [Paired results, per-seed counts, and reproduction instructions](experiments/reports/2026-12-02-weight-edit-ablation.md).
 
-**Latest literature update:** [December 3 source review](docs/updates/2026-12-03-literature.md) compares local policy distillation with frozen-weight skill learning. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
+**Latest literature update:** [December 4 source review](docs/updates/2026-12-04-literature.md) separates frozen harness transfer from improvement of the editor itself. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
 
 ## Start exploring
 
@@ -39,7 +39,7 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
     </td>
     <td width="50%" valign="top">
       <h3>02 / Read the literature</h3>
-      <p>Explore 51 structured reviews with source locators, limitations, and reproduction status.</p>
+      <p>Explore 53 structured reviews with source locators, limitations, and reproduction status.</p>
       <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md">Reading routes →</a>
     </td>
   </tr>
@@ -94,12 +94,12 @@ Recent papers in the reviewed collection, ordered by **first public date**. This
 
 | Published | Paper | What to examine |
 | --- | --- | --- |
+| Dec 3, 2026 | **[Waiting for Gödel](papers/2026/waiting-for-godel.md)** | Fixed-target editor swaps and prompt-sensitive Hyperagents controls |
+| Dec 2, 2026 | **[SpatialDarwin](papers/2026/spatialdarwin.md)** | Frozen cross-benchmark and cross-policy transfer; separate evolution cost |
 | Dec 2, 2026 | **[SC2SE](papers/2026/sc2se.md)** | Frozen skill libraries, later-year transfer, and budget-sensitive rankings |
 | Nov 30, 2026 | **[FrontierSD](papers/2026/frontiersd.md)** | Guidance-free deployment after local self-distillation; imported comparators |
-| Nov 28, 2026 | **[MASH](papers/2026/mash.md)** | Multi-agent hooks; trace-based diagnosis, search cost, and test-score threshold selection |
-| Nov 26, 2026 | **[Harness Tax for GUI Agents](papers/2026/harness-tax-gui.md)** | Matched interface swaps, executor-specific effects, and mixed-harness fine-tuning limits |
 
-**[Browse all 51 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
+**[Browse all 53 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
 
 <details>
 <summary><strong>Eight anchor papers for a deeper reading path</strong></summary>

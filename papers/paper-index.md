@@ -1,6 +1,6 @@
 # Paper Index
 
-**51 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-03**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**53 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-04**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -12,6 +12,8 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](2026/waiting-for-godel.md) | Meta-RSI / fixed-target editor evaluation | [Paper](https://arxiv.org/abs/2612.06167) | Task gains do not imply better editing; archive-derived targets and reused aggregate validation |
+| 2026-12-02 | [SpatialDarwin: Harness Evolution for Spatial Reasoning](2026/spatialdarwin.md) | Harness RSI / frozen artifact transfer | [Paper](https://arxiv.org/abs/2612.04338) | Source-grouped holdouts and frozen transfer; no evolved editor; separate search cost |
 | 2026-12-02 | [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](2026/sc2se.md) | Frozen-weight skill-library evolution | [Paper](https://arxiv.org/abs/2612.03069) | Main same-pool comparison; positive later-year fixed-library transfer under the same corrector; non-equivalent token budgets |
 | 2026-11-30 | [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](2026/frontiersd.md) | Model RSI / localized on-policy self-distillation | [Paper](https://arxiv.org/abs/2611.40408) | Imported WebShop and ALFWorld main-table baselines; within-environment held-out behavior; no independent improver test |
 | 2026-11-28 | [Multi-Agent Harness Optimization Across Node, Edge, and Graph](2026/mash.md) | Multi-agent harness optimization | [Paper](https://arxiv.org/abs/2611.38998) | Test-score threshold selection; unequal realized cost; fixed improver |
