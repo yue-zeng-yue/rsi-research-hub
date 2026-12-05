@@ -38,6 +38,42 @@
     "independent_replication": false
   },
   {
+    "id": "self-modification-matched-budgets",
+    "title": "Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design",
+    "date": "2026-12-03",
+    "submitted_at": "2026-12-03T00:45:14Z",
+    "arxiv": "2612.04773",
+    "revision": "v1",
+    "authors": [
+      "Yin Ching Zhao",
+      "Harrison Ou"
+    ],
+    "affiliations": [
+      "Independent Researcher, China"
+    ],
+    "taxonomy": "Meta-RSI / matched-cap policy comparisons",
+    "evidence_boundary": "Sealed endpoint equivalence under a shared cap; realized spend and driver-reset capability not matched",
+    "source_sections": [
+      "Sections 3–7 and 9–10; Tables 2–5; Appendices A, D, G, H, J, K and L"
+    ],
+    "code_url": null,
+    "code_status": "Author-deposited partial Zenodo package with study exports and offline analysis code; complete public runtime not verified",
+    "artifact_url": "https://doi.org/10.5281/zenodo.24764825",
+    "doi": "10.48550/arXiv.2612.04773",
+    "doi_status": "arXiv-issued DOI resolved; source labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.NE",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.04773",
+    "reviewed_version_url": "https://arxiv.org/html/2612.04773v1",
+    "note_filename": "self-modification-matched-budgets.md",
+    "note_path": "papers/2026/self-modification-matched-budgets.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-05",
+    "reproduction_status": "Block-export arithmetic checked; independent experiment not run",
+    "independent_replication": false
+  },
+  {
     "id": "spatialdarwin",
     "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
     "date": "2026-12-02",

@@ -84,6 +84,8 @@ The November 18 [AHE-Beta](https://arxiv.org/abs/2611.24924) extends this direct
 
 **Portable artifacts and better editors require different controls.** [SpatialDarwin](../papers/2026/spatialdarwin.md) adds source-disjoint spatial evaluation, distinct cross-policy and cross-benchmark swaps, and separate search accounting; its artifact transfer does not change its editor. [Waiting for Gödel](../papers/2026/waiting-for-godel.md) holds targets fixed and finds limited editor advantages; its Hyperagents ablation shows that making existing evidence explicit can narrow the gap to a fixed editor. For prospective editor comparisons, include an evidence-aware fixed baseline and independent target lineages, and record edit quality and full resource cost separately. These are evaluation implications, not established improvements in recursion.
 
+**A shared cap does not isolate editor ability or match realized costs.** [Self-Modification Without Self-Improvement?](../papers/2026/self-modification-matched-budgets.md) adds a stateful fixed-driver control and a prespecified bounded-equivalence test on sealed endpoints. The reported margin exceeds the fixed driver's measured gain over the seed, and actual call usage diverges under the wider cap. In prospective studies, distinguish whole-policy comparisons from common-reset editor swaps, report realized costs, and justify the margin independently of the observed result.
+
 ## Open Problems
 
 1. **Predict actual benefit.** How can an update's utility be estimated for an executor before extensive evaluation, without confusing invocation with a causal outcome effect?
