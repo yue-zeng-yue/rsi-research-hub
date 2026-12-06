@@ -1,0 +1,44 @@
+{
+  "review_date": "2026-12-06",
+  "review_timezone": "Asia/Shanghai",
+  "review_completed_at_utc": "2026-12-06T11:11:45Z",
+  "baseline_commit": "f80d620c7d92fa1951473d22c91d943058c90f76",
+  "discovery_window": "December 3–6 submissions and recently visible listings; earlier leads separately",
+  "search_scope": [
+    "Selective arXiv cs.AI, cs.CL, cs.LG and related listings; topical screening across the five research areas",
+    "Version-resolved arXiv source, method, experiments, appendices, exact-title venue and author artifact searches"
+  ],
+  "prior_reviewed_count": 54,
+  "reviewed_count": 55,
+  "admitted": [
+    {
+      "arxiv": "2612.05647",
+      "revision": "v1",
+      "title": "Seg-RSI: Harness–Tool Co-Evolution for Reasoning Segmentation"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.06319",
+      "lead": "NoteTaker: learned memory updater"
+    },
+    {
+      "arxiv": "2612.05657",
+      "lead": "Coding-agent HarnessTax: fixed comparator"
+    },
+    {
+      "arxiv": "2612.05890",
+      "lead": "Weight-edit inference configuration audit"
+    },
+    {
+      "arxiv": "2612.00577",
+      "lead": "Zero-data model adaptation feedback audit pending"
+    }
+  ],
+  "limits": "Selective search. No independent run, runnable paper-specific implementation, exact API snapshot, or matched realized-cost ledger verified.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, review structure, relative links and staged content inspection"
+  ]
+}

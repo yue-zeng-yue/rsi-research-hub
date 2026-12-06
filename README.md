@@ -16,17 +16,17 @@
 
 | Reviewed papers | Research areas | Algorithm proposals | Benchmark guides |
 | :---: | :---: | :---: | :---: |
-| **[54](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
+| **[55](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
 
 This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
 
-> **Research snapshot · December 5, 2026**
+> **Research snapshot · December 6, 2026**
 >
-> Latest literature increment: December 5. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
+> Latest literature increment: December 6. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
 
 **December 2 experiment.** Which edit helped more on a small classifier? The representation step alone corrected more errors than the readout step alone in both accepted rounds, and the two steps together corrected the most. [Paired results, per-seed counts, and reproduction instructions](experiments/reports/2026-12-02-weight-edit-ablation.md).
 
-**Latest literature update:** [December 5 source review](docs/updates/2026-12-05-literature.md) audits bounded equivalence for a self-applying improver against a stateful fixed driver. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
+**Latest literature update:** [December 6 source review](docs/updates/2026-12-06-literature.md) separates harness–tool co-adaptation from evidence of an improved editor. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
 
 ## Start exploring
 
@@ -39,7 +39,7 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
     </td>
     <td width="50%" valign="top">
       <h3>02 / Read the literature</h3>
-      <p>Explore 54 structured reviews with source locators, limitations, and reproduction status.</p>
+      <p>Explore 55 structured reviews with source locators, limitations, and reproduction status.</p>
       <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md">Reading routes →</a>
     </td>
   </tr>
@@ -95,11 +95,11 @@ Recent papers in the reviewed collection, ordered by **first public date**. This
 | Published | Paper | What to examine |
 | --- | --- | --- |
 | Dec 3, 2026 | **[Waiting for Gödel](papers/2026/waiting-for-godel.md)** | Fixed-target editor swaps and prompt-sensitive Hyperagents controls |
+| Dec 3, 2026 | **[Seg-RSI](papers/2026/seg-rsi.md)** | Frozen executor, supervised tool updates, and frozen benchmark transfer |
 | Dec 3, 2026 | **[Self-Modification Without Self-Improvement?](papers/2026/self-modification-matched-budgets.md)** | Sealed endpoint equivalence under shared caps, not matched realized costs |
 | Dec 2, 2026 | **[SpatialDarwin](papers/2026/spatialdarwin.md)** | Frozen cross-benchmark and cross-policy transfer; separate evolution cost |
-| Dec 2, 2026 | **[SC2SE](papers/2026/sc2se.md)** | Frozen skill libraries, later-year transfer, and budget-sensitive rankings |
 
-**[Browse all 54 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
+**[Browse all 55 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
 
 <details>
 <summary><strong>Eight anchor papers for a deeper reading path</strong></summary>

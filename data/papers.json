@@ -38,6 +38,48 @@
     "independent_replication": false
   },
   {
+    "id": "seg-rsi",
+    "title": "Seg-RSI: Harness–Tool Co-Evolution for Reasoning Segmentation",
+    "date": "2026-12-03",
+    "submitted_at": "2026-12-03T13:09:17Z",
+    "arxiv": "2612.05647",
+    "revision": "v1",
+    "authors": [
+      "Xingyu Qian",
+      "Jiayang Xu",
+      "Yuelin Zhang",
+      "Songyou Li",
+      "Yufei Li",
+      "Jiacheng Cen",
+      "Dan Shen",
+      "Wenbing Huang"
+    ],
+    "affiliations": [
+      "Renmin University of China",
+      "Chinese People’s Liberation Army General Hospital"
+    ],
+    "taxonomy": "Harness–tool co-evolution / frozen VLM",
+    "evidence_boundary": "Supervised decoder and harness updates; selected on ReasonSeg Dev; no improved-editor or matched realized-cost evidence",
+    "source_sections": [
+      "Sections 3–4; Tables 1–3; Appendices A–D"
+    ],
+    "code_url": null,
+    "code_status": "No author-linked paper-specific runnable implementation verified",
+    "doi": "10.48550/arXiv.2612.05647",
+    "doi_status": "arXiv-issued DOI; source record labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.CV",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.05647",
+    "reviewed_version_url": "https://arxiv.org/html/2612.05647v1",
+    "note_filename": "seg-rsi.md",
+    "note_path": "papers/2026/seg-rsi.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-06",
+    "reproduction_status": "Not run",
+    "independent_replication": false
+  },
+  {
     "id": "self-modification-matched-budgets",
     "title": "Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design",
     "date": "2026-12-03",

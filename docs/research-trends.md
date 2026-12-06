@@ -22,6 +22,8 @@ The ability to write an update and the ability to benefit from it are distinct. 
 
 [Harness Tax for GUI Agents](../papers/2026/harness-tax-gui.md) gives a matched negative control for ranking-based selection: changing the interface can reverse frozen-executor rankings on the same task panel. Report a matched executor-by-harness matrix, not just a best paired score. The observed robustness gain after a single supervised fine-tune still does not establish transfer to an unseen interface or better harness-improvement ability.
 
+[Seg-RSI](../papers/2026/seg-rsi.md) extends this distinction to a supervised segmentation tool: decoder quality under the same spatial prompts is a screening result, not evidence of end-to-end utility under changed agent decisions. The paper applies both tests with its VLM frozen. A crossed harness-by-decoder evaluation is needed to isolate partner compatibility; it is not implied by the final system gain.
+
 ### Search-set improvement is an unreliable proxy for transfer
 
 On the 34-task held-out Terminal-Bench 2.1 split in Rethinking Evaluation, mean pass@1 across three models remains 63.2% before and after evolution. The same paper finds harness adaptation useful in long-horizon games with richer feedback. Domain, feedback, and comparison budget therefore matter more than a blanket verdict that harness evolution works or fails. HDA attributes substantial portions of search gains to detected artifacts and extra inference, while explicitly interpreting its residual as an upper bound rather than measured generalization. [Rethinking Evaluation, Tables 3–5](https://arxiv.org/html/2607.12227v4), [HDA, Sections 3–5](https://arxiv.org/html/2610.22466v1).
