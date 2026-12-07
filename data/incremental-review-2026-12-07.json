@@ -1,0 +1,43 @@
+{
+  "review_date": "2026-12-07",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "10af1d18a3a27c6ec1a82d555054be538da8a894",
+  "discovery_window": "December 4 submissions and December 7 arXiv listings; earlier records where relevant to public provenance",
+  "search_scope": [
+    "Selective arXiv cs.AI, cs.LG, cs.CL, cs.DC listings and topical queries across all five RSI areas",
+    "Version-resolved full text, exact-title venue searches, title-page metadata and author-linked artifacts"
+  ],
+  "prior_reviewed_count": 55,
+  "reviewed_count": 56,
+  "admitted": [
+    {
+      "arxiv": "2612.07676",
+      "revision": "v1",
+      "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.06756",
+      "lead": "Co-evolution: initial public version and official forum verification pending"
+    },
+    {
+      "arxiv": "2612.07712",
+      "lead": "Action-level self-distillation comparator"
+    },
+    {
+      "arxiv": "2612.07926",
+      "lead": "Budget-bounded harness comparator"
+    },
+    {
+      "arxiv": "2612.06319",
+      "lead": "Learned memory updater"
+    }
+  ],
+  "limits": "Selective search. Author endpoint arithmetic verified; no independent model run, equal-FLOPs result or exact training replay.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, review structure, relative link paths and staged content review"
+  ]
+}

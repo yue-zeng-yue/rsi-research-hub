@@ -1,6 +1,6 @@
 # Paper Index
 
-**55 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-06**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**56 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-07**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -12,6 +12,7 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
+| 2026-12-04 | [Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits](2026/minrsi.md) | Model RSI / outcome-verified checkpoint succession | [Paper](https://arxiv.org/abs/2612.07676) | Fixed trainer and verifier; non-equivalent training budgets; one-lineage late tool regression |
 | 2026-12-03 | [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](2026/waiting-for-godel.md) | Meta-RSI / fixed-target editor evaluation | [Paper](https://arxiv.org/abs/2612.06167) | Task gains do not imply better editing; archive-derived targets and reused aggregate validation |
 | 2026-12-03 | [Seg-RSI: Harness–Tool Co-Evolution for Reasoning Segmentation](2026/seg-rsi.md) | Harness–tool co-evolution / frozen VLM | [Paper](https://arxiv.org/abs/2612.05647) | Supervised decoder and harness updates; selected on ReasonSeg Dev; no improved-editor or matched realized-cost evidence |
 | 2026-12-03 | [Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design](2026/self-modification-matched-budgets.md) | Meta-RSI / matched-cap policy comparisons | [Paper](https://arxiv.org/abs/2612.04773) | Sealed endpoint equivalence under a shared cap; realized spend and driver-reset capability not matched |

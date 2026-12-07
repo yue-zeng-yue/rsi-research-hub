@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-12-03; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-07; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -43,6 +43,10 @@ The October 2026 census in Auditing the Product examines 114 eligible studies. A
 ### Training-harness gains depend on which feedback changes
 
 [MemRSI](../papers/2026/memrsi.md) reports that its retained credit-assignment revisions outperform fixed continuation on the source development panel, whereas modifying training-time retrieval raises local reward without improving formal scoring. With the source-trained policy held fixed, the incremental revisions improve five of seven target settings over SC-GRPO, not all seven. Comparisons should freeze the formal read path and separate transfer of policy training from transfer of the revisions.
+
+### More tool use is not an improvement criterion
+
+[MinRSI](../papers/2026/minrsi.md) supplies a within-lineage counterexample: from R16 to R17 in one online-tool run, tool invocation increased while accuracy fell both with and without tools. A stability audit should track task scores and whether the policy acts correctly on verified tool outputs, not call frequency alone. This does not establish causal harm from tool use or prove the regression generalizes across seeds.
 
 ## What has been solved, and in what sense?
 
