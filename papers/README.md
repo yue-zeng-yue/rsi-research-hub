@@ -1,6 +1,6 @@
 # Paper Review Guide
 
-The [paper index](paper-index.md) links **56 primary-full-text-reviewed papers** and canonical sources. The [machine-readable catalog](../data/papers.json) preserves metadata and inspected sections; the [bibliography](../references.bib) supports manuscript preparation. The latest incremental review is dated 2026-12-07; earlier records retain their own inspection dates. This is a selective update, not exhaustive coverage through that date.
+The [paper index](paper-index.md) links **57 primary-full-text-reviewed papers** and canonical sources. The [machine-readable catalog](../data/papers.json) preserves metadata and inspected sections; the [bibliography](../references.bib) supports manuscript preparation. The latest incremental review is dated 2026-12-08; earlier records retain their own inspection dates. This is a selective update, not exhaustive coverage through that date.
 
 Each admitted paper has 15 fields: full title; authors/affiliations; publication date; venue; paper URL/DOI; official code; problem; method; contributions; setup; benchmarks/baselines; quantitative results; limitations; reproducibility; and open questions. Reviews summarize original sources in independent academic prose and add clearly identified critical analysis.
 

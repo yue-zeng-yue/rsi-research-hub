@@ -1,6 +1,6 @@
 # Source Audit and Verification Boundaries
 
-**Initial inspection:** 2026-11-19, Asia/Shanghai. **Latest literature increment:** 2026-12-07. **Companion audit and synthesis:** 2026-12-01. Per-paper records retain their inspected versions and dates; older sources were not all re-audited. This curated collection does not claim exhaustive retrieval through these dates. First-submission dates follow source records, separately from revisions and review dates.
+**Initial inspection:** 2026-11-19, Asia/Shanghai. **Latest literature increment:** 2026-12-08. **Companion audit and synthesis:** 2026-12-01. Per-paper records retain their inspected versions and dates; older sources were not all re-audited. This curated collection does not claim exhaustive retrieval through these dates. First-submission dates follow source records, separately from revisions and review dates.
 
 ## Discovery and admission
 
@@ -44,7 +44,7 @@ The synthesis preserves the following distinctions: search versus held-out perfo
 
 ## Repository validation
 
-The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-12-07.json](../data/incremental-review-2026-12-07.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
+The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-12-08.json](../data/incremental-review-2026-12-08.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
 
 Initialization checked 189 public source links: 186 were reachable and three OpenReview PDF endpoints returned HTTP 403 to the automated checker. Primary metadata and alternative full-text sources were used where available; the access limitation remains in the audit. All 76 initialization files were verified against the initial remote tree by blob hash. At the November 19 inspection, hosted documentation jobs could not start because of an account-level restriction; local Markdown validation passed. The historical validation record links that inspection's hosted attempt without presenting it as a passing check.
 
@@ -119,3 +119,7 @@ The [dated update](updates/2026-12-06-literature.md) adds [Seg-RSI v1](../papers
 ## Incremental literature review: 2026-12-07
 
 The [dated update](updates/2026-12-07-literature.md) admits [MinRSI v1](../papers/2026/minrsi.md), bringing the catalog to 56. Four endpoint means and sample deviations were recomputed from the author ledger. No independent training or inference was performed. The earlier venue-version history of a separate co-evolution lead remains unresolved.
+
+## Incremental literature review: 2026-12-08
+
+The [dated update](updates/2026-12-08-literature.md) admits [HER-Bench v1](../papers/2026/her-bench.md), bringing the catalog to 57. The review distinguishes source-paper transfer from builder improvement, separates the longer-run plateaus from the development-only CLI comparison, and records the absent public artifact verification. No independent benchmark run was performed.

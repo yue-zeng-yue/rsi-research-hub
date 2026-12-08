@@ -1,0 +1,43 @@
+{
+  "review_date": "2026-12-08",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "fb1101589b1d38b0881fa244ab65eeab9bf48886",
+  "discovery_window": "December 7 and 8 arXiv listings and selected earlier records for primary-source provenance",
+  "search_scope": [
+    "arXiv cs.AI, cs.LG, cs.CL, cs.SE and cs.MA listings, screened across all five RSI categories",
+    "Exact-title venue and public artifact searches; primary arXiv full text and submission history"
+  ],
+  "prior_reviewed_count": 56,
+  "reviewed_count": 57,
+  "admitted": [
+    {
+      "arxiv": "2612.09903",
+      "revision": "v1",
+      "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.09570",
+      "lead": "Cross-task generalization rewards for proposer–solver self-play"
+    },
+    {
+      "arxiv": "2612.08379",
+      "lead": "Matched continuation and budgeted embodied improver attribution"
+    },
+    {
+      "arxiv": "2612.10785",
+      "lead": "Scientific cross-task transfer and self-modification benchmark"
+    },
+    {
+      "arxiv": "2612.06756",
+      "lead": "Co-evolution; possible earlier OpenReview version not verified"
+    }
+  ],
+  "limits": "Selective search; public HER-Bench repository and venue not verified. The CoEvo-RSI OpenReview API returned HTTP 403. No model calls, training, or benchmark execution.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, review structure, relative links, rounded author-table arithmetic, and staged content review"
+  ]
+}

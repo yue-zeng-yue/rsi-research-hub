@@ -1,5 +1,41 @@
 [
   {
+    "id": "her-bench",
+    "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+    "date": "2026-12-06",
+    "submitted_at": "2026-12-06T17:31:30Z",
+    "arxiv": "2612.09903",
+    "revision": "v1",
+    "authors": [
+      "Haolun Li",
+      "Peixuan Han",
+      "Jiaxuan You"
+    ],
+    "affiliations": [
+      "University of Illinois Urbana-Champaign"
+    ],
+    "taxonomy": "Harness RSI / research-agent builder evaluation",
+    "evidence_boundary": "Source-paper holdout; unequal realized costs; fixed builders and late plateaus",
+    "source_sections": [
+      "Sections 2–7; Tables 1–4 and 8; Figure 4; Appendices A–H"
+    ],
+    "code_url": null,
+    "code_status": "Not verified; v1 withholds the release link and public artifact searches did not locate a verified repository",
+    "doi": "10.48550/arXiv.2612.09903",
+    "doi_status": "arXiv-issued DOI; source record labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.CL",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.09903",
+    "reviewed_version_url": "https://arxiv.org/html/2612.09903v1",
+    "note_filename": "her-bench.md",
+    "note_path": "papers/2026/her-bench.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-08",
+    "reproduction_status": "Arithmetic checked against rounded author table; no model run",
+    "independent_replication": false
+  },
+  {
     "id": "minrsi",
     "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
     "date": "2026-12-04",
