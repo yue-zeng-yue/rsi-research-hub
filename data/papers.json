@@ -1,5 +1,45 @@
 [
   {
+    "id": "embrsi-bench",
+    "title": "What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents",
+    "date": "2026-12-04",
+    "submitted_at": "2026-12-04T22:34:09Z",
+    "arxiv": "2612.08379",
+    "revision": "v1",
+    "authors": [
+      "Hanbo Ma",
+      "Xuanlu Zhao",
+      "Zezhi Tang",
+      "Zhongguo Li",
+      "Zhengtao Ding"
+    ],
+    "affiliations": [
+      "The University of Manchester",
+      "University College London",
+      "Southeast University"
+    ],
+    "taxonomy": "Meta-RSI / embodied improver attribution",
+    "evidence_boundary": "Fixed-plan repair gains; identical early and late model improvers; scripted routing only",
+    "source_sections": [
+      "Sections 2–6; Tables 3–4; Appendices B and E–J; Table 19"
+    ],
+    "code_url": null,
+    "code_status": "Not verified; no implementation link located in v1 or exact-title and project-name searches",
+    "doi": "10.48550/arXiv.2612.08379",
+    "doi_status": "arXiv-issued DOI; source record labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.LG",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.08379",
+    "reviewed_version_url": "https://arxiv.org/html/2612.08379v1",
+    "note_filename": "embrsi-bench.md",
+    "note_path": "papers/2026/embrsi-bench.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-09",
+    "reproduction_status": "Pooled strict-success difference checked from counts; no plan or model run",
+    "independent_replication": false
+  },
+  {
     "id": "her-bench",
     "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
     "date": "2026-12-06",

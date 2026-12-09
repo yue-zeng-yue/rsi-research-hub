@@ -1,0 +1,47 @@
+{
+  "review_date": "2026-12-09",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "40ede6203c616a2244ec5a601fedc521d3e9610b",
+  "discovery_window": "December 9 arXiv first listing pages and selected earlier records",
+  "search_scope": [
+    "arXiv cs.AI, cs.LG, cs.CL, cs.SE and cs.MA first listing pages; focused title screening across five RSI categories",
+    "Exact-title venue and public artifact searches; primary arXiv submission history and full text"
+  ],
+  "prior_reviewed_count": 57,
+  "reviewed_count": 58,
+  "admitted": [
+    {
+      "arxiv": "2612.08379",
+      "revision": "v1",
+      "title": "What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.12838",
+      "lead": "Executable research benchmark"
+    },
+    {
+      "arxiv": "2612.12902",
+      "lead": "Solver and selector progress in self-evolving agents"
+    },
+    {
+      "arxiv": "2612.13587",
+      "lead": "Skill-based self-evolution"
+    },
+    {
+      "arxiv": "2612.13350",
+      "lead": "Epistemic self-improvement framing"
+    },
+    {
+      "arxiv": "2612.09570",
+      "lead": "Earlier proposer–solver generalization lead"
+    }
+  ],
+  "limits": "Selective listing pages and exact-title searches do not constitute exhaustive coverage. No public official EmbRSI artifacts or accepted venue verified. No model calls or benchmark execution.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, review structure, local links, arithmetic, and staged-content checks"
+  ]
+}

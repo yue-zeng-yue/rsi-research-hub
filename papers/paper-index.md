@@ -1,6 +1,6 @@
 # Paper Index
 
-**57 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-08**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**58 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-09**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -13,6 +13,7 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
 | 2026-12-06 | [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](2026/her-bench.md) | Harness RSI / research-agent builder evaluation | [Paper](https://arxiv.org/abs/2612.09903) | Source-paper holdout; unequal realized costs; fixed builders and late plateaus |
+| 2026-12-04 | [What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents](2026/embrsi-bench.md) | Meta-RSI / embodied improver attribution | [Paper](https://arxiv.org/abs/2612.08379) | Fixed-plan repair gains; identical early and late model improvers; scripted routing only |
 | 2026-12-04 | [Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits](2026/minrsi.md) | Model RSI / outcome-verified checkpoint succession | [Paper](https://arxiv.org/abs/2612.07676) | Fixed trainer and verifier; non-equivalent training budgets; one-lineage late tool regression |
 | 2026-12-03 | [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](2026/waiting-for-godel.md) | Meta-RSI / fixed-target editor evaluation | [Paper](https://arxiv.org/abs/2612.06167) | Task gains do not imply better editing; archive-derived targets and reused aggregate validation |
 | 2026-12-03 | [Seg-RSI: Harness–Tool Co-Evolution for Reasoning Segmentation](2026/seg-rsi.md) | Harness–tool co-evolution / frozen VLM | [Paper](https://arxiv.org/abs/2612.05647) | Supervised decoder and harness updates; selected on ReasonSeg Dev; no improved-editor or matched realized-cost evidence |
