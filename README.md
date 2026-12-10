@@ -16,17 +16,17 @@
 
 | Reviewed papers | Research areas | Algorithm proposals | Benchmark guides |
 | :---: | :---: | :---: | :---: |
-| **[58](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
+| **[59](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
 
 This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
 
-> **Research snapshot · December 8, 2026**
+> **Research snapshot · December 10, 2026**
 >
-> Latest literature increment: December 8. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
+> Latest literature increment: December 10. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
 
 **December 2 experiment.** Which edit helped more on a small classifier? The representation step alone corrected more errors than the readout step alone in both accepted rounds, and the two steps together corrected the most. [Paired results, per-seed counts, and reproduction instructions](experiments/reports/2026-12-02-weight-edit-ablation.md).
 
-**Latest literature update:** [December 9 source review](docs/updates/2026-12-09-literature.md) separates verified plan repair from acquisition of a different improver. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
+**Latest literature update:** [December 10 source review](docs/updates/2026-12-10-literature.md) separates solver coverage from verifier selection. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
 
 ## Start exploring
 
@@ -39,7 +39,7 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
     </td>
     <td width="50%" valign="top">
       <h3>02 / Read the literature</h3>
-      <p>Explore 58 structured reviews with source locators, limitations, and reproduction status.</p>
+      <p>Explore 59 structured reviews with source locators, limitations, and reproduction status.</p>
       <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md">Reading routes →</a>
     </td>
   </tr>
@@ -94,12 +94,12 @@ Recent papers in the reviewed collection, ordered by **first public date**. This
 
 | Published | Paper | What to examine |
 | --- | --- | --- |
+| Dec 8, 2026 | **[Retrospective Verifier Distillation](papers/2026/retrospective-verifier-distillation.md)** | Frozen-pool selection, post-commit supervision, and limits of iterative gains |
 | Dec 6, 2026 | **[HER-Bench](papers/2026/her-bench.md)** | Separate builder and executor harnesses, source-paper holdouts, and early plateaus |
 | Dec 4, 2026 | **[EmbRSI-Bench](papers/2026/embrsi-bench.md)** | Matched plan repair and a failure to acquire distinct late improvers |
 | Dec 4, 2026 | **[MinRSI](papers/2026/minrsi.md)** | Fixed-rule checkpoint succession and a late tool-use regression |
-| Dec 3, 2026 | **[Waiting for Gödel](papers/2026/waiting-for-godel.md)** | Fixed-target editor swaps and prompt-sensitive Hyperagents controls |
 
-**[Browse all 58 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
+**[Browse all 59 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
 
 <details>
 <summary><strong>Eight anchor papers for a deeper reading path</strong></summary>
@@ -144,7 +144,7 @@ These are **research hypotheses**, not original results. HMED, SIM, TRUST, and r
 | Weight-update mechanisms | [RL, SFT, and direct editing](docs/parameter-update-routes.md) · [Executed teaching case](experiments/reports/2026-11-27-llm-weight-editing.md) |
 | Review and experiment formats | [Paper review template](templates/paper-review.md) · [Experiment report template](templates/experiment-report.md) |
 | Provenance and citations | [Source audit](docs/source-audit.md) · [Paper metadata](data/papers.json) · [Bibliography](references.bib) · [CITATION.cff](CITATION.cff) |
-| Maintenance | [Contribution guidelines](CONTRIBUTING.md) · [Companion audit](data/companion-audit-2026-12-01.json) · [Latest literature ledger](data/incremental-review-2026-12-09.json) · [Roadmap](ROADMAP.md) |
+| Maintenance | [Contribution guidelines](CONTRIBUTING.md) · [Companion audit](data/companion-audit-2026-12-01.json) · [Latest literature ledger](data/incremental-review-2026-12-10.json) · [Roadmap](ROADMAP.md) |
 
 ## Contribute
 
@@ -161,7 +161,7 @@ npm run lint
 git diff --check
 ```
 
-These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [current companion audit](data/companion-audit-2026-12-01.json) and [latest literature ledger](data/incremental-review-2026-12-09.json) for their respective scopes; publication and hosted execution are recorded in Git history and Actions.
+These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [current companion audit](data/companion-audit-2026-12-01.json) and [latest literature ledger](data/incremental-review-2026-12-10.json) for their respective scopes; publication and hosted execution are recorded in Git history and Actions.
 
 </details>
 

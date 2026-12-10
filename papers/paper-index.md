@@ -1,6 +1,6 @@
 # Paper Index
 
-**58 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-09**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**59 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-10**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -12,6 +12,7 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
+| 2026-12-08 | [When Solver Progress Outruns Selection in Self-Evolving Agents](2026/retrospective-verifier-distillation.md) | Evaluator adaptation / solver–verifier attribution | [Paper](https://arxiv.org/abs/2612.12902) | Same-pool selection gains; limited evidence for iterative benefit; unequal route costs |
 | 2026-12-06 | [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](2026/her-bench.md) | Harness RSI / research-agent builder evaluation | [Paper](https://arxiv.org/abs/2612.09903) | Source-paper holdout; unequal realized costs; fixed builders and late plateaus |
 | 2026-12-04 | [What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents](2026/embrsi-bench.md) | Meta-RSI / embodied improver attribution | [Paper](https://arxiv.org/abs/2612.08379) | Fixed-plan repair gains; identical early and late model improvers; scripted routing only |
 | 2026-12-04 | [Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits](2026/minrsi.md) | Model RSI / outcome-verified checkpoint succession | [Paper](https://arxiv.org/abs/2612.07676) | Fixed trainer and verifier; non-equivalent training budgets; one-lineage late tool regression |

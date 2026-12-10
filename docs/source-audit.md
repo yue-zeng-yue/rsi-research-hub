@@ -127,3 +127,7 @@ The [dated update](updates/2026-12-08-literature.md) admits [HER-Bench v1](../pa
 ## Incremental literature review: 2026-12-09
 
 The [dated update](updates/2026-12-09-literature.md) admits [EmbRSI-Bench v1](../papers/2026/embrsi-bench.md), bringing the catalog to 58. The review separates fixed-plan repair, retained executor state, and acquisition of a distinct improver. Public code and a venue record were not verified; no independent run was performed.
+
+## Incremental literature review: 2026-12-10
+
+The [dated update](updates/2026-12-10-literature.md) adds [RVD v1](../papers/2026/retrospective-verifier-distillation.md), bringing the catalog to 59. The review separates same-pool verifier gains, one-shot controls, and unequal-cost adaptation routes. Author code, task manifests, a venue record, and independent reproduction were not verified.

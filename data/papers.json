@@ -1,5 +1,48 @@
 [
   {
+    "id": "retrospective-verifier-distillation",
+    "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+    "date": "2026-12-08",
+    "submitted_at": "2026-12-08T10:40:34Z",
+    "arxiv": "2612.12902",
+    "revision": "v1",
+    "authors": [
+      "ZhenDong Zhang",
+      "Ziqian Wang",
+      "Zhaorong Wang",
+      "Yu Jing",
+      "Zhen Shen",
+      "Gang Xiong"
+    ],
+    "affiliations": [
+      "Phancy Group",
+      "Beijing Institute of Technology, Zhuhai",
+      "Zhejiang University",
+      "Tianjin University",
+      "State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences"
+    ],
+    "taxonomy": "Evaluator adaptation / solver–verifier attribution",
+    "evidence_boundary": "Same-pool selection gains; limited evidence for iterative benefit; unequal route costs",
+    "source_sections": [
+      "Sections 3–7; Figures 2–5; Tables 1–4; Appendices A–G"
+    ],
+    "code_url": null,
+    "code_status": "Not verified; no implementation link located in v1 or focused title search",
+    "doi": "10.48550/arXiv.2612.12902",
+    "doi_status": "arXiv-issued DOI; source record labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.12902",
+    "reviewed_version_url": "https://arxiv.org/html/2612.12902v1",
+    "note_filename": "retrospective-verifier-distillation.md",
+    "note_path": "papers/2026/retrospective-verifier-distillation.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-10",
+    "reproduction_status": "Displayed selection differences and compute subtotal checked; no independent run",
+    "independent_replication": false
+  },
+  {
     "id": "embrsi-bench",
     "title": "What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents",
     "date": "2026-12-04",

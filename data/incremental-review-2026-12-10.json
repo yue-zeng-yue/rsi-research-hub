@@ -1,0 +1,47 @@
+{
+  "review_date": "2026-12-10",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "79bd5484fd863b714bb67accd243be1405564fe2",
+  "discovery_window": "December 10 arXiv first listing pages and selected prior-day records",
+  "search_scope": [
+    "arXiv cs.AI, cs.LG, cs.CL, cs.SE and cs.MA; title screening across five RSI categories",
+    "Focused exact-title searches for a venue or author implementation; arXiv submission record, versioned PDF title page and full text"
+  ],
+  "prior_reviewed_count": 58,
+  "reviewed_count": 59,
+  "admitted": [
+    {
+      "arxiv": "2612.12902",
+      "revision": "v1",
+      "title": "When Solver Progress Outruns Selection in Self-Evolving Agents"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.15249",
+      "lead": "Planning over harness edit sequences"
+    },
+    {
+      "arxiv": "2612.14010",
+      "lead": "Fixed-start tests of web search harness improvers"
+    },
+    {
+      "arxiv": "2612.15230",
+      "lead": "Search harness evolution and transfer"
+    },
+    {
+      "arxiv": "2612.15347",
+      "lead": "Learnable hint generator for harness search"
+    },
+    {
+      "arxiv": "2612.14864",
+      "lead": "Meta-analysis of reported self-improvement"
+    }
+  ],
+  "limits": "Selective discovery; no official implementation, task manifest or peer-reviewed record was verified for the admitted preprint. No model calls or independent benchmark execution.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, 15-field review headings, local links, arithmetic and staged-content inspection"
+  ]
+}
