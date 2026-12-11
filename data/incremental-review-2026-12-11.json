@@ -1,0 +1,47 @@
+{
+  "review_date": "2026-12-11",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "08da8d44da9cf4cfa35531d82d1c04a3ddf6634e",
+  "discovery_window": "December 11 arXiv new-list pages and selected prior-run leads",
+  "search_scope": [
+    "Title screening of cs.AI, cs.LG, cs.CL, cs.SE and cs.MA across the five RSI categories, including cross-lists and updated submissions",
+    "arXiv submission history and versioned full text; focused venue and author-release discovery"
+  ],
+  "prior_reviewed_count": 59,
+  "reviewed_count": 60,
+  "admitted": [
+    {
+      "arxiv": "2612.17171",
+      "revision": "v1",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails"
+    }
+  ],
+  "revised": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.16328",
+      "lead": "HarnessWeaver: frozen model routing and task-conditioned harness composition"
+    },
+    {
+      "arxiv": "2612.15697",
+      "lead": "Programmable latent context as architectural model–harness co-design"
+    },
+    {
+      "arxiv": "2612.16674",
+      "lead": "Error books for collateral regressions and separate improver evaluation"
+    },
+    {
+      "arxiv": "2612.17319",
+      "lead": "Negative results on reasoning behavior under on-policy self-distillation"
+    },
+    {
+      "arxiv": "2612.14010",
+      "lead": "Prior-run lead on fixed-start testing of harness improvers"
+    }
+  ],
+  "limits": "Selective discovery. No public ASSAY implementation, verified venue acceptance, complete task manifest or independent execution. Two endpoint evaluations per returned harness do not quantify full-search variance.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog and bibliography consistency, title and date verification, 15-field review structure, local links, arithmetic, scope and staged-content inspection"
+  ]
+}

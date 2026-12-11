@@ -1,5 +1,46 @@
 [
   {
+    "id": "assay",
+    "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+    "date": "2026-12-10",
+    "submitted_at": "2026-12-10T17:37:56Z",
+    "arxiv": "2612.17171",
+    "revision": "v1",
+    "authors": [
+      "Yang Meng",
+      "Jiachun Li",
+      "Qizheng Zhang",
+      "Zhenya Liu",
+      "Zhuokai Zhao",
+      "Yuxin Chen"
+    ],
+    "affiliations": [
+      "University of Chicago",
+      "Massachusetts Institute of Technology",
+      "Stanford University"
+    ],
+    "taxonomy": "Harness RSI / paired intervention and admission",
+    "evidence_boundary": "Activation-conditional edit tests; rollout-cap matching, not end-to-end cost parity; fixed proposer",
+    "source_sections": [
+      "Sections 3–5; Figures 5–7; Tables 1–3; Appendices A–C"
+    ],
+    "code_url": null,
+    "code_status": "Not verified; no author-linked ASSAY implementation located in v1 or exact-title search",
+    "doi": "10.48550/arXiv.2612.17171",
+    "doi_status": "arXiv-issued DOI; source record labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.LG",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.17171",
+    "reviewed_version_url": "https://arxiv.org/html/2612.17171v1",
+    "note_filename": "assay.md",
+    "note_path": "papers/2026/assay.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-11",
+    "reproduction_status": "Displayed score differences and rollout counts checked; no independent run",
+    "independent_replication": false
+  },
+  {
     "id": "retrospective-verifier-distillation",
     "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
     "date": "2026-12-08",

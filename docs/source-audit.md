@@ -131,3 +131,7 @@ The [dated update](updates/2026-12-09-literature.md) admits [EmbRSI-Bench v1](..
 ## Incremental literature review: 2026-12-10
 
 The [dated update](updates/2026-12-10-literature.md) adds [RVD v1](../papers/2026/retrospective-verifier-distillation.md), bringing the catalog to 59. The review separates same-pool verifier gains, one-shot controls, and unequal-cost adaptation routes. Author code, task manifests, a venue record, and independent reproduction were not verified.
+
+## Incremental literature review: 2026-12-11
+
+The [dated update](updates/2026-12-11-literature.md) admits [ASSAY v1](../papers/2026/assay.md), bringing the catalog to 60. It distinguishes activation-conditional estimates from final task performance, shared rollout caps from realized costs, and fixed-proposer harness improvement from improver acquisition. No author implementation, exact task manifest, peer-reviewed venue record, or independent run was verified.
