@@ -1,0 +1,51 @@
+{
+  "review_date": "2026-12-12",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "3970785bc7f529035b855a86489763c13f827fd2",
+  "discovery_window": "December 11 arXiv listings and prior leads screened on December 12",
+  "search_scope": [
+    "Selective title and cross-list screening across cs.AI, cs.LG, cs.CL, cs.SE and cs.MA; model, harness, fundamentals, improver, and co-evolution queries",
+    "Focused OpenReview and venue discovery, arXiv submission history, versioned full PDF and official project repositories"
+  ],
+  "prior_reviewed_count": 60,
+  "reviewed_count": 61,
+  "admitted": [
+    {
+      "arxiv": "2612.17333",
+      "revision": "v1",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [
+    {
+      "arxiv": "2612.17171",
+      "revision": "v1",
+      "field": "code_url and code_status",
+      "finding": "arXiv v1 links an author repository whose inspected tree contains only a README"
+    }
+  ],
+  "discovery_only": [
+    {
+      "arxiv": "2612.16328",
+      "lead": "Frozen executor routing and harness composition"
+    },
+    {
+      "arxiv": "2612.17319",
+      "lead": "Negative outcomes in on-policy self-distillation"
+    },
+    {
+      "arxiv": "2612.14010",
+      "lead": "Fixed-start web-search editor comparisons"
+    },
+    {
+      "arxiv": "2612.15697",
+      "lead": "Programmable latent context and architectural co-design"
+    }
+  ],
+  "limits": "Selective screening, not exhaustive. No independent run. Exact model and harness builds, complete historical run artifacts and peer-reviewed venue remain unverified; the meta-task lacks a matched no-framework control.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, 15-field structure, local links, arithmetic, English prose and staged-content inspection"
+  ]
+}

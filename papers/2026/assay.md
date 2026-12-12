@@ -24,7 +24,7 @@ arXiv preprint. Peer-reviewed venue: Not verified; neither the primary record no
 
 ## Official GitHub Repository
 
-Not verified. The paper describes its implementation and comparator packages, but the primary record and exact-title search did not identify an author-linked ASSAY implementation. Comparator packages are not an ASSAY release.
+The [arXiv v1 comments](https://arxiv.org/abs/2612.17171v1) link [ymeng3/assay](https://github.com/ymeng3/assay). The [repository snapshot](https://github.com/ymeng3/assay/tree/40679631bfad0e740c14ff6bfc6bb67387ab825a) checked on 2026-12-12 contains only an announcement README; it does not distribute code, a license file, or task manifests. This corrects the repository association, not the paper version or the absence of a verified implementation.
 
 ## Research Problem
 
@@ -62,7 +62,7 @@ The authors note that a reliable gate cannot recover edits the proposer never ge
 
 ## Reproducibility
 
-Inspected §§3–5, Tables 1–3, Figures 5–7 and Appendices A–C, including pseudocode, decision rules, comparative adapters, task sources, and cost-accounting caveats. Recomputed the displayed eight-cell mean and compared Table 3 rollout counts. Exact split manifests, full runner and replay implementation, candidate outcomes, and a pinned artifact release: Not verified from the available primary materials. No model calls or benchmark executions were made.
+Inspected §§3–5, Tables 1–3, Figures 5–7 and Appendices A–C, including pseudocode, decision rules, comparative adapters, task sources, and cost-accounting caveats. Recomputed the displayed eight-cell mean and compared Table 3 rollout counts. Exact split manifests, full runner and replay implementation, candidate outcomes, and a runnable artifact release: Not verified; the author-linked repository checked on 2026-12-12 is a placeholder. No model calls or benchmark executions were made.
 
 ## Open Research Questions
 
