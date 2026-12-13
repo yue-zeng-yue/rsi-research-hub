@@ -1,0 +1,48 @@
+{
+  "review_date": "2026-12-13",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "b6105e34f54c6abc8c5b7838948c5bf9591dad0d",
+  "discovery_window": "December 11 arXiv listings and prior leads screened on December 13",
+  "search_scope": [
+    "Selective screening across cs.AI, cs.CL, cs.LG and cs.SE, plus model, harness, improver, compatibility, reliability, and co-evolution queries",
+    "Focused exact-title venue and OpenReview discovery, arXiv v1 full text and submission history, pinned author-linked code inspection"
+  ],
+  "prior_reviewed_count": 61,
+  "reviewed_count": 62,
+  "admitted": [
+    {
+      "arxiv": "2612.16674",
+      "revision": "v1",
+      "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.17271",
+      "lead": "Inference-time partial replay; comparator only"
+    },
+    {
+      "arxiv": "2612.16603",
+      "lead": "Deterministic environment branch and replay; comparator only"
+    },
+    {
+      "arxiv": "2612.16328",
+      "lead": "Frozen model routing and task-conditioned harness composition"
+    },
+    {
+      "arxiv": "2612.15697",
+      "lead": "Programmable latent context and model–harness co-design"
+    },
+    {
+      "arxiv": "2612.17319",
+      "lead": "Model-level negative results for on-policy self-distillation"
+    }
+  ],
+  "limits": "Selective weekend screening; no peer-reviewed venue evidence, immutable provider snapshots, exact data and run artifacts, or independent run. Same nominal caps do not establish realized cost parity; the meta-transfer result uses one lineage per evolved arm.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, 15-field structure, local links, arithmetic, English prose, and staged-content inspection"
+  ]
+}

@@ -1,6 +1,6 @@
 # Paper Index
 
-**61 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-12**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**62 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-13**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -13,6 +13,7 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
 | 2026-12-10 | [ASSAY: Testing Harness Edits Where the Agent Fails](2026/assay.md) | Harness RSI / paired intervention and admission | [Paper](https://arxiv.org/abs/2612.17171) | Activation-conditional edit tests; rollout-cap matching, not end-to-end cost parity; fixed proposer |
+| 2026-12-10 | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](2026/errorbook-rsi.md) | Meta-RSI / same-start audit and two-ledger regression repair | [Paper](https://arxiv.org/abs/2612.16674) | Held-out Gain improves while Loss remains above replay noise; meta-transfer is a one-lineage-per-arm pilot |
 | 2026-12-08 | [When Solver Progress Outruns Selection in Self-Evolving Agents](2026/retrospective-verifier-distillation.md) | Evaluator adaptation / solver–verifier attribution | [Paper](https://arxiv.org/abs/2612.12902) | Same-pool selection gains; limited evidence for iterative benefit; unequal route costs |
 | 2026-12-06 | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](2026/mini-frontier-lab.md) | RSI Fundamentals / research-agent and pipeline benchmark | [Paper](https://arxiv.org/abs/2612.17333) | Artifact handoff is not improver succession; meta-task lacks a matched no-framework control |
 | 2026-12-06 | [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](2026/her-bench.md) | Harness RSI / research-agent builder evaluation | [Paper](https://arxiv.org/abs/2612.09903) | Source-paper holdout; unequal realized costs; fixed builders and late plateaus |

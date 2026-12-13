@@ -41,6 +41,49 @@
     "independent_replication": false
   },
   {
+    "id": "errorbook-rsi",
+    "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+    "date": "2026-12-10",
+    "submitted_at": "2026-12-10T12:46:28Z",
+    "arxiv": "2612.16674",
+    "revision": "v1",
+    "authors": [
+      "Yizhuo Li",
+      "Hongliang Sun",
+      "Bolin Zhang",
+      "Yao Zhu",
+      "Qingbin Liu",
+      "Dianhui Chu",
+      "Zhiying Tu",
+      "Dianbo Sui"
+    ],
+    "affiliations": [
+      "Harbin Institute of Technology",
+      "Harbin Institute of Technology Beijing Research Institute",
+      "Tencent"
+    ],
+    "taxonomy": "Meta-RSI / same-start audit and two-ledger regression repair",
+    "evidence_boundary": "Held-out Gain improves while Loss remains above replay noise; meta-transfer is a one-lineage-per-arm pilot",
+    "source_sections": [
+      "Sections 3–5; Limitations; Tables 1–6; Algorithm 1; Appendices A–E"
+    ],
+    "code_url": "https://github.com/zampttt/rsi-recursion-audit",
+    "code_status": "Author-linked partial implementation at d90efd26bbaa27fe97d58e01ce9d7a8afa548edd; generated agents, datasets, logs, and results are not included",
+    "doi": "10.48550/arXiv.2612.16674",
+    "doi_status": "arXiv-issued DOI; source record labels registration pending",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.CL",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.16674",
+    "reviewed_version_url": "https://arxiv.org/html/2612.16674v1",
+    "note_filename": "errorbook-rsi.md",
+    "note_path": "papers/2026/errorbook-rsi.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-13",
+    "reproduction_status": "Source and displayed comparisons checked; no independent run",
+    "independent_replication": false
+  },
+  {
     "id": "retrospective-verifier-distillation",
     "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
     "date": "2026-12-08",

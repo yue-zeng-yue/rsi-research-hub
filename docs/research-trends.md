@@ -32,6 +32,8 @@ On the 34-task held-out Terminal-Bench 2.1 split in Rethinking Evaluation, mean 
 
 The October 2026 census in Auditing the Product examines 114 eligible studies. Among 26 claiming better improvement procedures, only four satisfy its strict same-start, matched-budget comparison criterion. This is a property of that search frame and codebook. HMED already uses restored discovery states and revision-effect comparisons, so simply proposing same-start replay is not an original algorithm. [Auditing the Product, Sections 5–6](https://arxiv.org/html/2610.27610v1), [HMED, Sections 3–5](https://arxiv.org/html/2610.07979v1).
 
+[ErrorBook-RSI](../papers/2026/errorbook-rsi.md) adds a distinct diagnostic: at the same start, more newly solved items can coexist with net harm and regressions above the unedited parent's repeat-evaluation loss. A repair method should therefore report Gain, raw Loss, and excess Loss against repeat noise, not just a selected net score. Its locked-cap meta-evolution pilot has a positive mean across three cross-domain targets but does not dominate the evolved greedy control on the in-domain panel. Untouched parent lineages and realized cost accounting remain necessary.
+
 ### Checkpoint succession need not yield a sequence of gains
 
 [Self-Upgrading Embodied Agents](../papers/2026/self-upgrading-embodied-agents.md) adds an interactive-policy example distinct from independent weight-editing restarts. The edited checkpoint becomes the next editor and persists through subsequent rejected changes, but only one edit is accepted. Because the measurement protocol changes between sessions, the lineage cannot establish improved editor quality. Keep separate records for inherited state, accepted interventions, and same-start editor outcomes.
