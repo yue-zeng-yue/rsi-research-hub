@@ -1,0 +1,48 @@
+{
+  "review_date": "2026-12-14",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "0bb14337c163986328648821d98382b486bbf5a2",
+  "discovery_window": "December 14 arXiv lists, plus a December 11 discovery lead",
+  "search_scope": [
+    "Title and cross-list screening in arXiv cs.AI, cs.CL, cs.LG, cs.RO and cs.SE across the five research areas",
+    "Exact-title venue, OpenReview, and author-artifact discovery for the admitted paper; arXiv history and v1 PDF"
+  ],
+  "prior_reviewed_count": 62,
+  "reviewed_count": 63,
+  "admitted": [
+    {
+      "arxiv": "2612.17319",
+      "revision": "v1",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.18769",
+      "lead": "RSI-Compass: autonomous research and RSI evaluation framework"
+    },
+    {
+      "arxiv": "2612.18128",
+      "lead": "VEL: verifiable experiential learning for self-improving agents"
+    },
+    {
+      "arxiv": "2612.18323",
+      "lead": "ColorGUI: mobile GUI model–harness co-evolution"
+    },
+    {
+      "arxiv": "2612.18192",
+      "lead": "CoGrow: agentic co-evolution on long-horizon tasks"
+    },
+    {
+      "arxiv": "2612.18215",
+      "lead": "RedRSI-RL: post-training infrastructure and runtime co-design"
+    }
+  ],
+  "limits": "Selective search; no independent training or evaluation, matched realized cost, exact training manifest, dedicated code release, or verified peer-reviewed venue. Primary AIME contrasts condition on completed shared support.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, 15-field structure, local links, English prose, and staged-content inspection"
+  ]
+}

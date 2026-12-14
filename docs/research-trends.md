@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-12-07; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-14; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -27,6 +27,10 @@ The ability to write an update and the ability to benefit from it are distinct. 
 ### Search-set improvement is an unreliable proxy for transfer
 
 On the 34-task held-out Terminal-Bench 2.1 split in Rethinking Evaluation, mean pass@1 across three models remains 63.2% before and after evolution. The same paper finds harness adaptation useful in long-horizon games with richer feedback. Domain, feedback, and comparison budget therefore matter more than a blanket verdict that harness evolution works or fails. HDA attributes substantial portions of search gains to detected artifacts and extra inference, while explicitly interpreting its residual as an upper bound rather than measured generalization. [Rethinking Evaluation, Tables 3–5](https://arxiv.org/html/2607.12227v4), [HDA, Sections 3–5](https://arxiv.org/html/2610.22466v1).
+
+### Shorter reasoning need not indicate a better policy
+
+[OPSD Automatisation](../papers/2026/opsd-automatisation.md) compares teacher contexts under a fixed student-training recipe. Own-rollout contexts shorten reasoning but reduce hard-task accuracy, including on out-of-domain logic. A padded worked solution also shortens reasoning without the same loss on the held-out math panel. Report difficulty-stratified accuracy and truncation alongside token use; neither fewer tokens nor a single weight update establishes recursive progress.
 
 ### Product improvements do not establish improved improvers
 
