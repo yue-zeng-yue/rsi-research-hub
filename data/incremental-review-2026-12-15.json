@@ -1,0 +1,48 @@
+{
+  "review_date": "2026-12-15",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "7c5460a8a6464e7c29c94b2a0ddb439538f03cfd",
+  "discovery_window": "December 15 arXiv listings and substantive revision leads",
+  "search_scope": [
+    "Selective title and cross-list screening in arXiv cs.AI, cs.CL, cs.LG, cs.DC, cs.SE and cs.RO across all five research areas",
+    "Exact-title OpenReview, official venue, and author-artifact lookup; arXiv submission history and versioned full-text methods, results, and limitations"
+  ],
+  "prior_reviewed_count": 63,
+  "reviewed_count": 64,
+  "admitted": [
+    {
+      "arxiv": "2612.21771",
+      "revision": "v1",
+      "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.22670",
+      "lead": "RSI-Audit: execution-backed task-grader audit"
+    },
+    {
+      "arxiv": "2612.22689",
+      "lead": "Evaluating Recursive Self-Improvement for Agent Token Efficiency"
+    },
+    {
+      "arxiv": "2607.22688",
+      "lead": "Co-Harness v2: model and runtime alternation"
+    },
+    {
+      "arxiv": "2608.04788",
+      "lead": "Observation-Calibrated Self-Distillation v2"
+    },
+    {
+      "arxiv": "2612.19209",
+      "lead": "Mitigating Overfitting in Recursive Self-Improvement"
+    }
+  ],
+  "limits": "Selective screening. Official repository link found, but implementation and venue not verified. No independent run, realized resource matching, randomized repeated lineages, or clean-state improver swap verified.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Catalog, bibliography, review fields, scoped relative links, English prose, and staged-content inspection"
+  ]
+}

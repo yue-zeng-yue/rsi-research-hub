@@ -1,6 +1,6 @@
 # Paper Index
 
-**63 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-14**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**64 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-15**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -12,6 +12,7 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
+| 2026-12-14 | [RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?](2026/rsi-drift.md) | Harness and Meta-RSI / paired environment-drift evaluation | [Paper](https://arxiv.org/abs/2612.21771) | Fixed weights; partial recovery and stable-branch regression; no isolated improver swap |
 | 2026-12-10 | [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](2026/opsd-automatisation.md) | Model RSI comparator / on-policy self-distillation collapse | [Paper](https://arxiv.org/abs/2612.17319) | Own rollout contexts reduce hard-task accuracy; fixed teacher and one training round |
 | 2026-12-10 | [ASSAY: Testing Harness Edits Where the Agent Fails](2026/assay.md) | Harness RSI / paired intervention and admission | [Paper](https://arxiv.org/abs/2612.17171) | Activation-conditional edit tests; rollout-cap matching, not end-to-end cost parity; fixed proposer |
 | 2026-12-10 | [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](2026/errorbook-rsi.md) | Meta-RSI / same-start audit and two-ledger regression repair | [Paper](https://arxiv.org/abs/2612.16674) | Held-out Gain improves while Loss remains above replay noise; meta-transfer is a one-lineage-per-arm pilot |

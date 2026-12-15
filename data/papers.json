@@ -1,5 +1,41 @@
 [
   {
+    "id": "rsi-drift",
+    "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+    "date": "2026-12-14",
+    "submitted_at": "2026-12-14T08:45:36Z",
+    "arxiv": "2612.21771",
+    "revision": "v1",
+    "authors": [
+      "Xianyang Liu",
+      "Shangding Gu"
+    ],
+    "affiliations": [
+      "Safe AI and Robot Learning Lab, Shanghai Jiao Tong University (both authors)",
+      "Pegasus (alternate affiliation for Xianyang Liu)"
+    ],
+    "taxonomy": "Harness and Meta-RSI / paired environment-drift evaluation",
+    "evidence_boundary": "Fixed weights; partial recovery and stable-branch regression; no isolated improver swap",
+    "source_sections": [
+      "Sections 3–6; Tables 2–5 and 9–10; Appendices A–D; arXiv submission history and title page"
+    ],
+    "code_url": "https://github.com/SAIL-Research-Lab/RSI-Drift",
+    "code_status": "Paper-linked; public implementation Not verified (GitHub API 404 and no readable unauthenticated Git reference)",
+    "doi": "10.48550/arXiv.2612.21771",
+    "doi_status": "ArXiv DOI listed as pending registration; no proceedings DOI verified",
+    "venue": "arXiv preprint; ACM Web Conference 2027 front matter with placeholders; acceptance Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.21771",
+    "reviewed_version_url": "https://arxiv.org/html/2612.21771v1",
+    "note_filename": "rsi-drift.md",
+    "note_path": "papers/2026/rsi-drift.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-15",
+    "reproduction_status": "Versioned methods, experimental conditions, restrictions, and results inspected; no independently executed run",
+    "independent_replication": false
+  },
+  {
     "id": "opsd-automatisation",
     "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
     "date": "2026-12-10",

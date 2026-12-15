@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-12-14; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-15; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -27,6 +27,10 @@ The ability to write an update and the ability to benefit from it are distinct. 
 ### Search-set improvement is an unreliable proxy for transfer
 
 On the 34-task held-out Terminal-Bench 2.1 split in Rethinking Evaluation, mean pass@1 across three models remains 63.2% before and after evolution. The same paper finds harness adaptation useful in long-horizon games with richer feedback. Domain, feedback, and comparison budget therefore matter more than a blanket verdict that harness evolution works or fails. HDA attributes substantial portions of search gains to detected artifacts and extra inference, while explicitly interpreting its residual as an upper bound rather than measured generalization. [Rethinking Evaluation, Tables 3–5](https://arxiv.org/html/2607.12227v4), [HDA, Sections 3–5](https://arxiv.org/html/2610.22466v1).
+
+### Static reliability can conceal brittleness under API drift
+
+[RSI-Drift](../papers/2026/rsi-drift.md) contrasts execution on stable and changed versions of the same simulated services, starting each pair from the same state. High static accuracy coexists with incorrect results reported as done. Making the improvement procedure editable yields partial recovery for some executors and can reduce unchanged-task accuracy. Add a stable counterpart to drift evaluations and distinguish validated task success from the agent's own report. General improvement of the improver remains unestablished.
 
 ### Shorter reasoning need not indicate a better policy
 
