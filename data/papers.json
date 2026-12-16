@@ -1,5 +1,53 @@
 [
   {
+    "id": "rsi-audit",
+    "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+    "date": "2026-12-14",
+    "submitted_at": "2026-12-14T16:49:03Z",
+    "arxiv": "2612.22670",
+    "revision": "v1",
+    "authors": [
+      "Zhengyan Shi",
+      "Yixuan Su",
+      "Anqing Zheng",
+      "Billy Porter",
+      "Jeonghye Kim",
+      "Yao Lu",
+      "Hyunwoo Kim",
+      "Qiang Zhang",
+      "Xingdi Yuan"
+    ],
+    "affiliations": [
+      "Scalable Worlds",
+      "University of Colorado Boulder",
+      "KAIST",
+      "University College London",
+      "NVIDIA"
+    ],
+    "affiliation_status": "Collective title-page list; per-author mappings Not verified",
+    "taxonomy": "RSI Fundamentals / environment-grader audit",
+    "evidence_boundary": "Whole-environment exact-set grading; unequal effort and trial counts; no downstream training or RSI loop",
+    "source_sections": [
+      "Version v1 Sections 2–6; Tables 1–2; Appendices A and C; arXiv history; pinned author repository README and verifier"
+    ],
+    "code_url": "https://github.com/Scalable-Worlds/rsi-audit",
+    "code_commit": "8790948d7887e22d32ec04387e36bd37124f143b",
+    "code_status": "Author-linked Harbor packages and verifier inspected; evaluation-only materials",
+    "doi": "10.48550/arXiv.2612.22670",
+    "doi_status": "arXiv DOI listed as pending registration; proceedings DOI Not verified",
+    "venue": "arXiv technical report; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.22670",
+    "reviewed_version_url": "https://arxiv.org/html/2612.22670v1",
+    "note_filename": "rsi-audit.md",
+    "note_path": "papers/2026/rsi-audit.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-16",
+    "reproduction_status": "Paper and static verifier inspected; no independent scientific run",
+    "independent_replication": false
+  },
+  {
     "id": "rsi-drift",
     "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
     "date": "2026-12-14",

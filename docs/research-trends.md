@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-12-15; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-16; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -27,6 +27,10 @@ The ability to write an update and the ability to benefit from it are distinct. 
 ### Search-set improvement is an unreliable proxy for transfer
 
 On the 34-task held-out Terminal-Bench 2.1 split in Rethinking Evaluation, mean pass@1 across three models remains 63.2% before and after evolution. The same paper finds harness adaptation useful in long-horizon games with richer feedback. Domain, feedback, and comparison budget therefore matter more than a blanket verdict that harness evolution works or fails. HDA attributes substantial portions of search gains to detected artifacts and extra inference, while explicitly interpreting its residual as an upper bound rather than measured generalization. [Rethinking Evaluation, Tables 3–5](https://arxiv.org/html/2607.12227v4), [HDA, Sections 3–5](https://arxiv.org/html/2610.22466v1).
+
+### Passing a reference solution does not validate the grader
+
+[RSI-Audit](../papers/2026/rsi-audit.md) finds substantial missed defects and false alarms on a fixed, executable coding-audit suite. An improvement in reward is ambiguous if valid alternatives are rejected by hidden tests. Separate grader validity from task solving and improver quality; assess both clean and defective environments, and charge audit cost separately. The study measures auditing, not whether a corrected grader improves a later learner.
 
 ### Static reliability can conceal brittleness under API drift
 

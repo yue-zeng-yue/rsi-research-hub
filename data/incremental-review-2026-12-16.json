@@ -1,0 +1,52 @@
+{
+  "review_date": "2026-12-16",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "cd84a527b2c2bfc92f33b5049bb7361392fc2f39",
+  "discovery_window": "December 15–16 arXiv listings and prior revision leads",
+  "search_scope": [
+    "Selective cs.AI, cs.CL, cs.LG and cs.DC screening across foundations, harness, model, meta-improvement and co-evolution; targeted prior revision checks",
+    "Exact-title venue search, versioned arXiv methods/results/limitations, and pinned author Git repository"
+  ],
+  "prior_reviewed_count": 64,
+  "reviewed_count": 65,
+  "admitted": [
+    {
+      "arxiv": "2612.22670",
+      "revision": "v1",
+      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.22689",
+      "lead": "Evaluating Recursive Self-Improvement for Agent Token Efficiency"
+    },
+    {
+      "arxiv": "2607.22688",
+      "lead": "Co-Harness v2 (July first submission, December revision)"
+    },
+    {
+      "arxiv": "2608.04788",
+      "lead": "Observation-Calibrated Self-Distillation v2 (August first submission, December revision)"
+    },
+    {
+      "arxiv": "2612.23090",
+      "lead": "PACE (partial-rollout curriculum; adjacent post-training comparator, not a demonstrated RSI loop)"
+    },
+    {
+      "arxiv": "2612.22969",
+      "lead": "SkillRefiner (December listing; arXiv history records September first submission)"
+    },
+    {
+      "arxiv": "2612.19209",
+      "lead": "Mitigating Overfitting in Recursive Self-Improvement"
+    }
+  ],
+  "limits": "Selective screening; no verified venue or per-author affiliation mapping; no independent runs or cost-matched downstream study.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Review fields, catalog, bibliography, relative links and staged-content inspection"
+  ]
+}
