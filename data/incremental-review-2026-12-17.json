@@ -1,0 +1,44 @@
+{
+  "review_date": "2026-12-17",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "9245b26d712fbd25893053d6e018c5a6f4dd5608",
+  "discovery_window": "December 17 arXiv listings and December 14–16 backlog; selective latest-listing title screening",
+  "search_scope": [
+    "cs.AI, cs.CL, cs.LG and cs.DC latest release listings and targeted title checks across foundations, harness, model, meta-improvement and co-evolution",
+    "Exact-title venue lookup, versioned PDF methods/results/limitations, and pinned author repository"
+  ],
+  "prior_reviewed_count": 65,
+  "reviewed_count": 66,
+  "admitted": [
+    {
+      "arxiv": "2612.22689",
+      "revision": "v1",
+      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.25663",
+      "lead": "NavRSI"
+    },
+    {
+      "arxiv": "2612.25282",
+      "lead": "RoVeRSI"
+    },
+    {
+      "arxiv": "2612.25716",
+      "lead": "PinPatch"
+    },
+    {
+      "arxiv": "2612.25152",
+      "lead": "RSIGraph"
+    }
+  ],
+  "limits": "Selective listing and title screening; no verified peer-reviewed venue, raw trial archive or independent run; no equal-cost direct-edit comparison established.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Review fields, catalog, bibliography, relative links and staged-content inspection"
+  ]
+}

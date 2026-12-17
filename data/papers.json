@@ -1,5 +1,44 @@
 [
   {
+    "id": "rsi-agent-token-efficiency",
+    "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+    "date": "2026-12-14",
+    "submitted_at": "2026-12-14T16:59:41Z",
+    "arxiv": "2612.22689",
+    "revision": "v1",
+    "authors": [
+      "Junle Li",
+      "Weijian Deng",
+      "Hehe Fan"
+    ],
+    "affiliations": [
+      "College of Artificial Intelligence, Zhejiang University",
+      "Shenzhen International Graduate School, Tsinghua University"
+    ],
+    "affiliation_status": "Li and Fan: Zhejiang University; Deng: Tsinghua University; mapped on versioned title page",
+    "taxonomy": "Harness RSI / quality-constrained token efficiency",
+    "evidence_boundary": "Fixed executor and proposer; held-out token and quality estimates; no matched-budget direct-edit comparison",
+    "source_sections": [
+      "Version v1 Sections 3–6; Tables 1–5, 7–8 and 11–12; Appendices A and E; arXiv history; pinned author implementation"
+    ],
+    "code_url": "https://github.com/junle-li/RSI-Efficiency",
+    "code_commit": "785c1965b955c815619032fc0769a7d58f114504",
+    "code_status": "Author-linked experiment runner, settings, measurement and manifests inspected statically",
+    "doi": "10.48550/arXiv.2612.22689",
+    "doi_status": "ArXiv DOI pending registration; proceedings DOI Not verified",
+    "venue": "arXiv technical report; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.22689",
+    "reviewed_version_url": "https://arxiv.org/pdf/2612.22689v1",
+    "note_filename": "rsi-agent-token-efficiency.md",
+    "note_path": "papers/2026/rsi-agent-token-efficiency.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-17",
+    "reproduction_status": "Versioned paper, configuration, manifests and aggregation code inspected; no independent scientific run",
+    "independent_replication": false
+  },
+  {
     "id": "rsi-audit",
     "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
     "date": "2026-12-14",

@@ -44,7 +44,7 @@ The synthesis preserves the following distinctions: search versus held-out perfo
 
 ## Repository validation
 
-The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-12-16.json](../data/incremental-review-2026-12-16.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
+The historical initialization validation record is [data/repository-validation.json](../data/repository-validation.json); the latest incremental record is [data/incremental-review-2026-12-17.json](../data/incremental-review-2026-12-17.json). Records distinguish file and paper counts, English-script and path checks, local-link checks, review-field checks, and sensitive-content screening. The initialization URL audit is [data/link-audit.json](../data/link-audit.json); failures identify transport or source-access gaps and do not silently disappear from the record. Markdown validation is configured through the pinned npm lockfile and GitHub Actions.
 
 Initialization checked 189 public source links: 186 were reachable and three OpenReview PDF endpoints returned HTTP 403 to the automated checker. Primary metadata and alternative full-text sources were used where available; the access limitation remains in the audit. All 76 initialization files were verified against the initial remote tree by blob hash. At the November 19 inspection, hosted documentation jobs could not start because of an account-level restriction; local Markdown validation passed. The historical validation record links that inspection's hosted attempt without presenting it as a passing check.
 
@@ -155,3 +155,7 @@ The [dated update](updates/2026-12-15-literature.md) admits [RSI-Drift v1](../pa
 ## Incremental literature review: 2026-12-16
 
 The [dated update](updates/2026-12-16-literature.md) admits [RSI-Audit v1](../papers/2026/rsi-audit.md), raising the count to 65. The audit distinguishes exact-match scores on the fixed 40-environment suite from training outcomes, checks unequal per-model trial counts and list-price estimates, and pins the author repository after static verifier inspection. The evaluation-only package was not executed or copied. No official publication venue or individual affiliation mapping was verified.
+
+## Incremental literature review: 2026-12-17
+
+The [dated update](updates/2026-12-17-literature.md) admits [Agent Token Efficiency v1](../papers/2026/rsi-agent-token-efficiency.md), bringing the count to 66. The audit verifies the title-page affiliation mapping, distinguishes submission history from the date on the PDF, checks held-out point estimates and conditional bootstrap intervals, and separates execution tokens from projected search amortization. The author release was inspected at `785c1965b955c815619032fc0769a7d58f114504`; no live calls or benchmark reruns were made.

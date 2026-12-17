@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-12-16; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-17; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -27,6 +27,10 @@ The ability to write an update and the ability to benefit from it are distinct. 
 ### Search-set improvement is an unreliable proxy for transfer
 
 On the 34-task held-out Terminal-Bench 2.1 split in Rethinking Evaluation, mean pass@1 across three models remains 63.2% before and after evolution. The same paper finds harness adaptation useful in long-horizon games with richer feedback. Domain, feedback, and comparison budget therefore matter more than a blanket verdict that harness evolution works or fails. HDA attributes substantial portions of search gains to detected artifacts and extra inference, while explicitly interpreting its residual as an upper bound rather than measured generalization. [Rethinking Evaluation, Tables 3–5](https://arxiv.org/html/2607.12227v4), [HDA, Sections 3–5](https://arxiv.org/html/2610.22466v1).
+
+### Shorter responses need not reduce whole-task cost
+
+[Agent Token Efficiency](../papers/2026/rsi-agent-token-efficiency.md) finds that fixed brevity instructions can shorten individual ALFWorld responses while increasing total tokens per task. Held-out savings from selected revisions were concentrated in particular stages, and their projected recovery of search costs differed sharply by method and task. Report repeated input and auxiliary calls, then account for search and selection at a stated deployment horizon. Neither a quality floor on Selection nor several accepted generations demonstrates noninferiority on Test or an advantage over equal-budget direct edits.
 
 ### Passing a reference solution does not validate the grader
 
