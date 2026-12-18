@@ -1,0 +1,48 @@
+{
+  "review_date": "2026-12-18",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "842a2bbdbf4aecd789f4afcc17cd9a2bc9276a23",
+  "discovery_window": "December 18 arXiv listings and December 15 backlog",
+  "search_scope": [
+    "Selective title screening of cs.AI, cs.CL, cs.LG and cs.DC new, cross-listed and replacement records",
+    "Exact-title venue search, versioned primary PDF, author project and pinned code"
+  ],
+  "prior_reviewed_count": 66,
+  "reviewed_count": 67,
+  "admitted": [
+    {
+      "arxiv": "2612.25282",
+      "revision": "v1",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.29132",
+      "lead": "Recurva"
+    },
+    {
+      "arxiv": "2612.27311",
+      "lead": "EvoServe"
+    },
+    {
+      "arxiv": "2612.29131",
+      "lead": "EvoSynth"
+    },
+    {
+      "arxiv": "2612.28833",
+      "lead": "SkillZip Pro Max"
+    },
+    {
+      "arxiv": "2606.01314",
+      "lead": "SkillSmith revision"
+    }
+  ],
+  "limits": "Selective discovery, not exhaustive. Internal RCA artifacts, complete comparator traces, and peer-reviewed venue not verified. No model calls or independent reproduction.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Review fields, catalog, bibliography, relative links and staged-content inspection"
+  ]
+}

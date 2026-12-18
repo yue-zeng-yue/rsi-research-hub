@@ -1,6 +1,6 @@
 # Research Trends and Evidence Gaps in Recursive Self-Improvement
 
-**Latest incremental synthesis: 2026-12-17; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
+**Latest incremental synthesis: 2026-12-18; initial synthesis: 2026-11-19.** This is a critical synthesis of the indexed primary sources, not an exhaustive systematic review. Earlier paper versions retain their original review dates. Numerical claims below are author-reported and were checked against the cited paper version; this repository has not independently rerun them. Proposed mechanisms are labeled as hypotheses.
 
 ## November 20–25 update
 
@@ -27,6 +27,10 @@ The ability to write an update and the ability to benefit from it are distinct. 
 ### Search-set improvement is an unreliable proxy for transfer
 
 On the 34-task held-out Terminal-Bench 2.1 split in Rethinking Evaluation, mean pass@1 across three models remains 63.2% before and after evolution. The same paper finds harness adaptation useful in long-horizon games with richer feedback. Domain, feedback, and comparison budget therefore matter more than a blanket verdict that harness evolution works or fails. HDA attributes substantial portions of search gains to detected artifacts and extra inference, while explicitly interpreting its residual as an upper bound rather than measured generalization. [Rethinking Evaluation, Tables 3–5](https://arxiv.org/html/2607.12227v4), [HDA, Sections 3–5](https://arxiv.org/html/2610.22466v1).
+
+### Later evidence can improve admission under noisy feedback
+
+[RoVeRSI](../papers/2026/roversi.md) supports a distinction between screening an edit on the cases that motivated it and evaluating its effect on later cases. In the noisy Banking L1 ablation, pre-merge verification contributes more to clean-test performance than post-merge monitoring, whereas both stages are not uniformly advantageous under clean feedback. This is evidence about gate placement in a specific fixed-proposer setup. Whether the effect survives matched budgets, consistent carry-forward rules and other forms of noise remains open.
 
 ### Shorter responses need not reduce whole-task cost
 

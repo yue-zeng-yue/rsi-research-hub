@@ -16,7 +16,7 @@
 
 | Reviewed papers | Research areas | Algorithm proposals | Benchmark guides |
 | :---: | :---: | :---: | :---: |
-| **[66](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
+| **[67](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
 
 This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
 
@@ -26,7 +26,7 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
 
 **December 2 experiment.** Which edit helped more on a small classifier? The representation step alone corrected more errors than the readout step alone in both accepted rounds, and the two steps together corrected the most. [Paired results, per-seed counts, and reproduction instructions](experiments/reports/2026-12-02-weight-edit-ablation.md).
 
-**Latest literature update:** [December 17 source review](docs/updates/2026-12-17-literature.md) examines held-out harness token savings and the cost of obtaining them. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
+**Latest literature update:** [December 18 source review](docs/updates/2026-12-18-literature.md) examines delayed verification and rollback under noisy feedback. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
 
 ## Start exploring
 
@@ -39,7 +39,7 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
     </td>
     <td width="50%" valign="top">
       <h3>02 / Read the literature</h3>
-      <p>Explore 66 structured reviews with source locators, limitations, and reproduction status.</p>
+      <p>Explore 67 structured reviews with source locators, limitations, and reproduction status.</p>
       <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md">Reading routes →</a>
     </td>
   </tr>
@@ -94,12 +94,12 @@ Recent papers in the reviewed collection, ordered by **first public date**. This
 
 | Published | Paper | What to examine |
 | --- | --- | --- |
+| Dec 15, 2026 | **[RoVeRSI](papers/2026/roversi.md)** | Delayed verification, noisy feedback, and pre-merge versus post-merge checks |
 | Dec 14, 2026 | **[Agent Token Efficiency](papers/2026/rsi-agent-token-efficiency.md)** | Whole-trajectory cost, held-out quality, and search amortization |
 | Dec 14, 2026 | **[RSI-Audit](papers/2026/rsi-audit.md)** | Whole-environment grader audits, false rejections, and unequal audit costs |
 | Dec 14, 2026 | **[RSI-Drift](papers/2026/rsi-drift.md)** | Same-checkpoint environment forks, false completion, and collateral harm |
-| Dec 10, 2026 | **[OPSD Automatisation](papers/2026/opsd-automatisation.md)** | Shorter reasoning is not a reliable proxy for harder-task accuracy |
 
-**[Browse all 66 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
+**[Browse all 67 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
 
 <details>
 <summary><strong>Eight anchor papers for a deeper reading path</strong></summary>
@@ -161,7 +161,7 @@ npm run lint
 git diff --check
 ```
 
-These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [current companion audit](data/companion-audit-2026-12-01.json) and [latest literature ledger](data/incremental-review-2026-12-17.json) for their respective scopes; publication and hosted execution are recorded in Git history and Actions.
+These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [current companion audit](data/companion-audit-2026-12-01.json) and [latest literature ledger](data/incremental-review-2026-12-18.json) for their respective scopes; publication and hosted execution are recorded in Git history and Actions.
 
 </details>
 

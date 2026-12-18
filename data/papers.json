@@ -1,5 +1,50 @@
 [
   {
+    "id": "roversi",
+    "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    "date": "2026-12-15",
+    "submitted_at": "2026-12-15T18:31:32Z",
+    "arxiv": "2612.25282",
+    "revision": "v1",
+    "authors": [
+      "Hui Liu",
+      "Ziwei Wu",
+      "Ziwei Dong",
+      "Yan Han",
+      "Juanhui Li",
+      "Xing Wu",
+      "Hongye Sun",
+      "Rui Mao",
+      "Zhiji Liu",
+      "Qi He"
+    ],
+    "affiliations": [
+      "Microsoft"
+    ],
+    "affiliation_status": "Shared affiliation on v1 PDF title page",
+    "taxonomy": "Harness RSI / temporal admission and rollback under noisy feedback",
+    "evidence_boundary": "Fixed weights and proposer; clean test outcomes after noisy evolution; method-specific budgets",
+    "source_sections": [
+      "Version v1 Sections 3–5, Tables 1–2, Figure 5, Appendices A–B, arXiv history and pinned author implementation"
+    ],
+    "code_url": "https://github.com/roversi-paper/RoVeRSI",
+    "code_commit": "0e1f5e80d9265f770705e7a8d2f88038a0ad9230",
+    "code_status": "Author-linked Banking L1 implementation and public manifests statically inspected; RCA unavailable in release",
+    "doi": "10.48550/arXiv.2612.25282",
+    "doi_status": "ArXiv DOI pending registration; proceedings DOI Not verified",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.25282",
+    "reviewed_version_url": "https://arxiv.org/pdf/2612.25282v1",
+    "note_filename": "roversi.md",
+    "note_path": "papers/2026/roversi.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-18",
+    "reproduction_status": "Versioned paper and author Banking L1 implementation inspected; no independent scientific run",
+    "independent_replication": false
+  },
+  {
     "id": "rsi-agent-token-efficiency",
     "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
     "date": "2026-12-14",
