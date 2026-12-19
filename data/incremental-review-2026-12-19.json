@@ -1,0 +1,34 @@
+{
+  "review_date": "2026-12-19",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "c506f967fc62365a9e0b9934787840a3d2fe1932",
+  "discovery_window": "December 18 arXiv announcement listings and prior discovery queue, checked December 19",
+  "search_scope": [
+    "First-page title screening of cs.AI, cs.CL, cs.LG and cs.DC recent listings; targeted searches for the five catalog areas",
+    "Exact-title and author artifact searches, OpenReview venue search, and versioned arXiv primary full text"
+  ],
+  "prior_reviewed_count": 67,
+  "reviewed_count": 68,
+  "admitted": [
+    {
+      "arxiv": "2612.27311",
+      "revision": "v1",
+      "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {"arxiv": "2612.29131", "lead": "EvoSynth"},
+    {"arxiv": "2612.28290", "lead": "Cirrus"},
+    {"arxiv": "2612.28833", "lead": "SkillZip Pro Max"},
+    {"arxiv": "2612.29210", "lead": "TriLoupe"},
+    {"arxiv": "2612.29005", "lead": "SubtleLens"},
+    {"arxiv": "2606.01314", "lead": "SkillSmith revision"}
+  ],
+  "limits": "Selective discovery, not exhaustive. Expanded listing requests were unavailable; no author implementation, full trial logs, or peer-reviewed venue verified for EvoServe. No live model calls or independent reproduction.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Review headings, catalog and bibliography synchronization, relative links, and staged documentation inspection"
+  ]
+}

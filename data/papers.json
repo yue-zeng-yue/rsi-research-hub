@@ -1,5 +1,46 @@
 [
   {
+    "id": "evoserve",
+    "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
+    "date": "2026-12-16",
+    "submitted_at": "2026-12-16T15:40:32Z",
+    "arxiv": "2612.27311",
+    "revision": "v1",
+    "authors": [
+      "Daili Hua",
+      "Guoqing Jiang",
+      "Liwei Chen",
+      "Zhiheng Qin",
+      "Xuanping Li",
+      "Wentao Zhang"
+    ],
+    "affiliations": [
+      "Peking University",
+      "Kuaishou Technology"
+    ],
+    "affiliation_status": "Author-to-affiliation mapping verified on v1 title page",
+    "taxonomy": "Harness RSI comparator / human-guided serving optimization",
+    "evidence_boundary": "Two synthetic SGLang deployments; mixed-load RTX headline; no matched guidance or improver control",
+    "source_sections": [
+      "Version v1 Sections 3–5, Tables 1–2, Appendices A, B, F and G, and arXiv submission history"
+    ],
+    "code_url": null,
+    "code_status": "Not verified; no author-linked EvoServe implementation identified",
+    "doi": "10.48550/arXiv.2612.27311",
+    "doi_status": "arXiv record indicates pending registration",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.DC",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.27311",
+    "reviewed_version_url": "https://arxiv.org/html/2612.27311v1",
+    "note_filename": "evoserve.md",
+    "note_path": "papers/2026/evoserve.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-19",
+    "reproduction_status": "Versioned full text inspected; no independent scientific run",
+    "independent_replication": false
+  },
+  {
     "id": "roversi",
     "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
     "date": "2026-12-15",

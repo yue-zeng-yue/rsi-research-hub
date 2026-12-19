@@ -1,6 +1,6 @@
 # Paper Index
 
-**67 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-18**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**68 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-19**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -12,6 +12,7 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | [EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement](2026/evoserve.md) | Harness RSI comparator / serving optimization | [Paper](https://arxiv.org/abs/2612.27311) | Human-guided; two synthetic deployments; no matched improver control |
 | 2026-12-15 | [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](2026/roversi.md) | Harness RSI / rolling verification | [Paper](https://arxiv.org/abs/2612.25282) | Noisy evolution, clean test panels, unmatched search budgets |
 | 2026-12-14 | [Evaluating Recursive Self-Improvement for Agent Token Efficiency](2026/rsi-agent-token-efficiency.md) | Harness RSI / token efficiency | [Paper](https://arxiv.org/abs/2612.22689) | Frozen executor; held-out quality and token costs; no equal-budget direct-edit arm |
 | 2026-12-14 | [RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](2026/rsi-audit.md) | RSI Fundamentals / environment-grader audit | [Paper](https://arxiv.org/abs/2612.22670) | Exact-set audit; unmatched model/CLI costs; no trained successor |

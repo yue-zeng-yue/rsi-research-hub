@@ -163,3 +163,7 @@ The [dated update](updates/2026-12-17-literature.md) admits [Agent Token Efficie
 ## Incremental literature review: 2026-12-18
 
 The [dated update](updates/2026-12-18-literature.md) admits [RoVeRSI v1](../papers/2026/roversi.md), bringing the count to 67. The audit separates later noisy verification from the clean test panels, checks the ablations and budget differences, and records the scope and limitations of the pinned public Banking L1 release. No scientific experiment was rerun.
+
+## Incremental literature review: 2026-12-19
+
+The [dated update](updates/2026-12-19-literature.md) admits [EvoServe v1](../papers/2026/evoserve.md), bringing the count to 68. The review distinguishes offered load from completed throughput, records the separate H20 latency load, and distinguishes human-guided deployment search and auxiliary draft-head training from improvement of the optimizing agent. No dedicated public implementation, peer-reviewed venue, or independent run was verified.
