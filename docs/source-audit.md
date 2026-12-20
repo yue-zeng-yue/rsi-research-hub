@@ -167,3 +167,7 @@ The [dated update](updates/2026-12-18-literature.md) admits [RoVeRSI v1](../pape
 ## Incremental literature review: 2026-12-19
 
 The [dated update](updates/2026-12-19-literature.md) admits [EvoServe v1](../papers/2026/evoserve.md), bringing the count to 68. The review distinguishes offered load from completed throughput, records the separate H20 latency load, and distinguishes human-guided deployment search and auxiliary draft-head training from improvement of the optimizing agent. No dedicated public implementation, peer-reviewed venue, or independent run was verified.
+
+## Incremental literature review: 2026-12-20
+
+The [dated update](updates/2026-12-20-literature.md) admits [EvoSynth v1](../papers/2026/evosynth.md), raising the count to 69. The audit checks the PDF affiliation mapping, fixed external improver, base-checkpoint restarts, same-count first-increment ablations, transfer protocol, and the scope of the pinned author release. No scientific experiment was rerun.

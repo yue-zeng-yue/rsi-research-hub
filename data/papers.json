@@ -1,5 +1,50 @@
 [
   {
+    "id": "evosynth",
+    "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+    "date": "2026-12-17",
+    "submitted_at": "2026-12-17T16:56:28Z",
+    "arxiv": "2612.29131",
+    "revision": "v1",
+    "authors": [
+      "Yifan Zhou",
+      "Wenhao Wang",
+      "Ruiwen Hu",
+      "Yaxin Du",
+      "Yijun Lu",
+      "Lifeng Fan",
+      "Siheng Chen"
+    ],
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Zhejiang University",
+      "Tsinghua University",
+      "State Key Laboratory of General Artificial Intelligence, BIGAI"
+    ],
+    "affiliation_status": "Verified on v1 PDF title page",
+    "taxonomy": "Model RSI comparator / failure-directed synthetic curriculum",
+    "evidence_boundary": "Base checkpoint restarted per round; fixed external improver; target benchmark informs curriculum",
+    "source_sections": [
+      "v1 PDF title page, Sections 3–5, Tables 1–3, Figure 4, Appendix A.1–A.3; arXiv history; pinned author code"
+    ],
+    "code_url": "https://github.com/justLittleWhite/EvoSynth",
+    "code_commit": "aaf4e397eacf3664b7c416ffad260956b9a1fc2f",
+    "code_status": "Author-linked feedback, world and rollout code inspected; exact paper checkpoints and full traces Not verified",
+    "doi": "10.48550/arXiv.2612.29131",
+    "doi_status": "arXiv record indicates pending registration",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.29131",
+    "reviewed_version_url": "https://arxiv.org/pdf/2612.29131v1",
+    "note_filename": "evosynth.md",
+    "note_path": "papers/2026/evosynth.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-20",
+    "reproduction_status": "Versioned full text and author code statically inspected; no independent scientific run",
+    "independent_replication": false
+  },
+  {
     "id": "evoserve",
     "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
     "date": "2026-12-16",

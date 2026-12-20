@@ -1,0 +1,33 @@
+{
+  "review_date": "2026-12-20",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "3eae19abfb1ace40aa1b225edb0e9ebf7370d846",
+  "discovery_window": "December 18 arXiv announcement listings and prior backlog, checked December 20",
+  "search_scope": [
+    "First-page title screening of recent cs.AI, cs.CL, cs.LG and cs.DC lists plus targeted searches across the five research areas",
+    "Exact-title venue search, versioned arXiv PDF and HTML, and static inspection of paper-linked source code"
+  ],
+  "prior_reviewed_count": 68,
+  "reviewed_count": 69,
+  "admitted": [
+    {
+      "arxiv": "2612.29131",
+      "revision": "v1",
+      "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {"arxiv": "2612.28290", "lead": "Cirrus"},
+    {"arxiv": "2612.28833", "lead": "SkillZip Pro Max"},
+    {"arxiv": "2612.29210", "lead": "TriLoupe"},
+    {"arxiv": "2612.29005", "lead": "SubtleLens"},
+    {"arxiv": "2606.01314", "lead": "SkillSmith revision"}
+  ],
+  "limits": "Selective discovery, not exhaustive. Exact EvoSynth paper-run checkpoints, full trajectory logs, and peer-reviewed venue not verified. No live calls or independent reproduction.",
+  "validation_scope": [
+    "npm ci with lifecycle scripts disabled; Markdown lint; Git whitespace",
+    "Review headings, catalog and bibliography synchronization, relative links, and staged-content inspection"
+  ]
+}
