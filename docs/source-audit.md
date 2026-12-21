@@ -171,3 +171,7 @@ The [dated update](updates/2026-12-19-literature.md) admits [EvoServe v1](../pap
 ## Incremental literature review: 2026-12-20
 
 The [dated update](updates/2026-12-20-literature.md) admits [EvoSynth v1](../papers/2026/evosynth.md), raising the count to 69. The audit checks the PDF affiliation mapping, fixed external improver, base-checkpoint restarts, same-count first-increment ablations, transfer protocol, and the scope of the pinned author release. No scientific experiment was rerun.
+
+## Incremental literature review: 2026-12-21
+
+The [dated update](updates/2026-12-21-literature.md) admits [Cirrus-Search v1](../papers/2026/cirrus-search.md), raising the count to 70. It distinguishes policy feedback from external task generation, verifies sequential checkpoint continuation and unequal round configurations, and identifies teacher-prompt access to the internal panel. The project repository is not evidence of an implemented release. No independent execution was performed.

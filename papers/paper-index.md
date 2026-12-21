@@ -1,6 +1,6 @@
 # Paper Index
 
-**69 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-20**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+**70 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-21**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 
@@ -13,6 +13,7 @@ Canonical metadata: [papers.json](../data/papers.json). Citation export: [refere
 | First public date | Paper and review | Area | Primary source | Evidence boundary |
 | --- | --- | --- | --- | --- |
 | 2026-12-17 | [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](2026/evosynth.md) | Model RSI comparator / failure-directed curriculum | [Paper](https://arxiv.org/abs/2612.29131) | Fixed external improver; restarts from base; target feedback and separate transfer suites |
+| 2026-12-17 | [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](2026/cirrus-search.md) | Model RSI comparator / adaptive search curriculum | [Paper](https://arxiv.org/abs/2612.28290) | Successive weights and policy feedback; no budget-matched frozen-curriculum control |
 | 2026-12-16 | [EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement](2026/evoserve.md) | Harness RSI comparator / serving optimization | [Paper](https://arxiv.org/abs/2612.27311) | Human-guided; two synthetic deployments; no matched improver control |
 | 2026-12-15 | [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](2026/roversi.md) | Harness RSI / rolling verification | [Paper](https://arxiv.org/abs/2612.25282) | Noisy evolution, clean test panels, unmatched search budgets |
 | 2026-12-14 | [Evaluating Recursive Self-Improvement for Agent Token Efficiency](2026/rsi-agent-token-efficiency.md) | Harness RSI / token efficiency | [Paper](https://arxiv.org/abs/2612.22689) | Frozen executor; held-out quality and token costs; no equal-budget direct-edit arm |

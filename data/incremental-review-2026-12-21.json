@@ -1,0 +1,47 @@
+{
+  "review_date": "2026-12-21",
+  "review_timezone": "Asia/Shanghai",
+  "baseline_commit": "69acf35f729f34860642227c5db760cd2b36b9ec",
+  "discovery_window": "December 18 and 21 arXiv announcement listings plus prior backlog, checked December 21",
+  "search_scope": [
+    "Selective cs.AI, cs.CL, cs.LG and cs.DC listing and keyword checks, plus targeted RSI foundations, harness, model, meta and co-evolution searches",
+    "Versioned arXiv full text and history, exact-title venue search, and pinned author-project README"
+  ],
+  "prior_reviewed_count": 69,
+  "reviewed_count": 70,
+  "admitted": [
+    {
+      "arxiv": "2612.28290",
+      "revision": "v1",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis"
+    }
+  ],
+  "revised": [],
+  "metadata_corrections": [],
+  "discovery_only": [
+    {
+      "arxiv": "2612.28888",
+      "lead": "History-aware scoped skill evolution"
+    },
+    {
+      "arxiv": "2612.29081",
+      "lead": "Trajectory-grounded memory valuation"
+    },
+    {
+      "arxiv": "2612.29210",
+      "lead": "TriLoupe"
+    },
+    {
+      "arxiv": "2612.28833",
+      "lead": "SkillZip Pro Max"
+    },
+    {
+      "arxiv": "2606.01314",
+      "lead": "SkillSmith v3; revision confirmed, substantive changes not fully reviewed"
+    }
+  ],
+  "limits": "Selective discovery, not exhaustive. Cirrus deployment artifacts, venue, task manifests, total resource accounting, and matching of continuation budgets were not verified. No experiments or paid calls.",
+  "validation_scope": [
+    "Dependency install with lifecycle scripts disabled, Markdown lint, Git whitespace, metadata, local links and staged-content review"
+  ]
+}

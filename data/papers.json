@@ -45,6 +45,50 @@
     "independent_replication": false
   },
   {
+    "id": "cirrus-search",
+    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "date": "2026-12-17",
+    "submitted_at": "2026-12-17T09:52:55Z",
+    "arxiv": "2612.28290",
+    "revision": "v1",
+    "authors": [
+      "Siqi Miao",
+      "Xuehan Xiong",
+      "Youbao Tang",
+      "Bo Wu",
+      "Pan Li",
+      "Ting Yu"
+    ],
+    "affiliations": [
+      "Georgia Institute of Technology",
+      "Google Cloud AI",
+      "Google Research"
+    ],
+    "affiliation_status": "Verified on v1 title page",
+    "taxonomy": "Model RSI comparator / policy-guided synthetic curriculum",
+    "evidence_boundary": "Sequential checkpoint continuation; externally generated tasks; unequal RL rounds; no frozen-curriculum continuation control verified",
+    "source_sections": [
+      "v1 title page and Sections 2–7; Figure 9; Tables 1–2 and 7; Appendices D–F; arXiv history and pinned project README"
+    ],
+    "code_url": null,
+    "project_url": "https://cirrus-agents.github.io/cirrus-search/",
+    "project_repo_url": "https://github.com/cirrus-agents/cirrus-search/tree/392f6a2e81f3676a5afaf1cd6b35d5ee315cf5e2",
+    "code_status": "Project README lists artifact releases as planned; runnable implementation Not verified",
+    "doi": "10.48550/arXiv.2612.28290",
+    "doi_status": "arXiv record indicates pending registration",
+    "venue": "arXiv preprint; peer-reviewed venue Not verified",
+    "primary_class": "cs.AI",
+    "year": 2026,
+    "paper_url": "https://arxiv.org/abs/2612.28290",
+    "reviewed_version_url": "https://arxiv.org/html/2612.28290v1",
+    "note_filename": "cirrus-search.md",
+    "note_path": "papers/2026/cirrus-search.md",
+    "status": "primary-full-text-reviewed",
+    "review_date": "2026-12-21",
+    "reproduction_status": "Versioned full text and project README inspected; no independent scientific run",
+    "independent_replication": false
+  },
+  {
     "id": "evoserve",
     "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
     "date": "2026-12-16",

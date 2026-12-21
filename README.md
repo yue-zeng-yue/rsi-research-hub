@@ -16,17 +16,17 @@
 
 | Reviewed papers | Research areas | Algorithm proposals | Benchmark guides |
 | :---: | :---: | :---: | :---: |
-| **[69](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
+| **[70](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
 
 This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
 
-> **Research snapshot · December 20, 2026**
+> **Research snapshot · December 21, 2026**
 >
-> Latest literature increment: December 20. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
+> Latest literature increment: December 21. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
 
 **December 2 experiment.** Which edit helped more on a small classifier? The representation step alone corrected more errors than the readout step alone in both accepted rounds, and the two steps together corrected the most. [Paired results, per-seed counts, and reproduction instructions](experiments/reports/2026-12-02-weight-edit-ablation.md).
 
-**Latest literature update:** [December 20 source review](docs/updates/2026-12-20-literature.md) examines failure-guided synthetic supervision and distinguishes target, transfer, and improver evidence. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
+**Latest literature update:** [December 21 source review](docs/updates/2026-12-21-literature.md) distinguishes policy-guided training data from evidence of a better improver. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
 
 ## Start exploring
 
@@ -39,7 +39,7 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
     </td>
     <td width="50%" valign="top">
       <h3>02 / Read the literature</h3>
-      <p>Explore 69 structured reviews with source locators, limitations, and reproduction status.</p>
+      <p>Explore 70 structured reviews with source locators, limitations, and reproduction status.</p>
       <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md">Reading routes →</a>
     </td>
   </tr>
@@ -95,11 +95,11 @@ Recent papers in the reviewed collection, ordered by **first public date**. This
 | Published | Paper | What to examine |
 | --- | --- | --- |
 | Dec 17, 2026 | **[EvoSynth](papers/2026/evosynth.md)** | Failure-directed curricula, matched first-increment data counts, and limited stateful transfer |
+| Dec 17, 2026 | **[Cirrus-Search](papers/2026/cirrus-search.md)** | Policy-guided curricula, continuing checkpoints, and unmatched additional training |
 | Dec 16, 2026 | **[EvoServe](papers/2026/evoserve.md)** | Human-guided serving updates, fixed-load comparisons, and negative interactions |
 | Dec 15, 2026 | **[RoVeRSI](papers/2026/roversi.md)** | Delayed verification, noisy feedback, and pre-merge versus post-merge checks |
-| Dec 14, 2026 | **[Agent Token Efficiency](papers/2026/rsi-agent-token-efficiency.md)** | Whole-trajectory cost, held-out quality, and search amortization |
 
-**[Browse all 69 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
+**[Browse all 70 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
 
 <details>
 <summary><strong>Eight anchor papers for a deeper reading path</strong></summary>
@@ -161,7 +161,7 @@ npm run lint
 git diff --check
 ```
 
-These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [current companion audit](data/companion-audit-2026-12-01.json) and [latest literature ledger](data/incremental-review-2026-12-20.json) for their respective scopes; publication and hosted execution are recorded in Git history and Actions.
+These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [current companion audit](data/companion-audit-2026-12-01.json) and [latest literature ledger](data/incremental-review-2026-12-21.json) for their respective scopes; publication and hosted execution are recorded in Git history and Actions.
 
 </details>
 
