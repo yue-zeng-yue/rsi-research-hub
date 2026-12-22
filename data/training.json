@@ -87,7 +87,7 @@
         "Group baseline": "openrlhf/trainer/ppo_utils/experience_maker.py#L266-L306",
         "Sample guard": "openrlhf/cli/train_ppo_ray.py#L668-L675"
       },
-      "finding": "Use `group_norm` with multiple samples per prompt. Ties are zeroed before KL shaping. RLOO excludes the current response from the baseline."
+      "finding": "Use `group_norm` with multiple samples per prompt. All-equal groups are zeroed before KL shaping. RLOO excludes the current response from the baseline."
     },
     {
       "method": "OPD", "paper": "gkd", "snapshot": "verl", "status": "Native",
@@ -196,11 +196,12 @@
     {
       "method": "Self-rewarding", "paper": "srm", "snapshot": "srm", "status": "Third-party",
       "code": {
+        "Score parser": "rank_responses.py#L34-L69",
         "Generate and rank": "rank_responses.py#L106-L166",
         "DPO": "reward_train.py#L9-L117",
         "Iteration": "run_srm.sh#L21-L32"
       },
-      "finding": "One model generates and judges responses. This variant pairs the winner with a random remaining response. The paper uses the lowest score and discards ties. The TRL dependency version is unverified."
+      "finding": "One model generates and judges responses. This variant pairs the winner with a random remaining response. The paper uses the lowest score and discards ties. The single-digit parser can read a score of 10 as 1. The TRL dependency version is unverified."
     },
     {
       "method": "Co-evolution", "paper": "harness", "snapshot": "harness", "status": "Third-party",
