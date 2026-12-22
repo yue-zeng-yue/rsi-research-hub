@@ -4,7 +4,7 @@
 
 The index uses the first public date. Each title opens a review with the study design, numerical conditions and limitations. The source column links to the exact version inspected. Coverage is selective.
 
-[Catalog](../data/papers.json) · [BibTeX](../references.bib) · [Source audit](../docs/source-audit.md)
+[Search and compare](README.md#search-and-compare) · [Offline library](library.html) · [Catalog](../data/papers.json) · [BibTeX](../references.bib) · [Source audit](../docs/source-audit.md)
 
 <details>
 <summary><strong>Collection statistics</strong></summary>
@@ -34,10 +34,10 @@ Each paper counts once per label. Research areas and methods overlap. A zero mea
 | Method | Co-evolution | 12 |
 | Method | Evaluation | 22 |
 | Method | Theory | 3 |
-| Code status | Inspected | 21 |
+| Code status | Inspected | 20 |
 | Code status | Partial | 10 |
 | Code status | Placeholder | 3 |
-| Code status | Linked | 11 |
+| Code status | Linked | 12 |
 | Code status | Not verified | 25 |
 | Evidence | Author-reported | 69 |
 | Evidence | Formal argument | 1 |

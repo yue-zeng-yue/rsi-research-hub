@@ -4,6 +4,17 @@ The [paper index](paper-index.md) links the admitted primary reviews and their c
 
 Each admitted paper has 15 fields: full title; authors/affiliations; publication date; venue; paper URL/DOI; official code; problem; method; contributions; setup; benchmarks/baselines; quantitative results; limitations; reproducibility; and open questions. Reviews summarize original sources in independent academic prose and add clearly identified critical analysis.
 
+## Search and compare
+
+Open the [offline paper library](library.html) in a browser. On GitHub, choose **Download raw file** and open the saved HTML file. The catalog, review excerpts and citations work offline with JavaScript enabled. Links to complete reviews, papers and artifacts require a connection. The [Markdown index](paper-index.md) works directly on GitHub.
+
+1. Search by author, title, citation key, arXiv identifier or indexed term. All search terms and filters must match. Dates refer to the first public record, with inclusive endpoints.
+2. Try **Self-OPD** and **AIME 2025**. Select [OPSD Automatisation](2026/opsd-automatisation.md) and [TT-RSI](2026/tt-rsi.md). Under **Compare**, check which inputs the teacher sees, when the model adapts and how the authors account for tokens. The same benchmark name can conceal different evaluation conditions.
+3. Select two to four papers across searches. Model and benchmark links open a review section mentioning the label. **Evidence** shows the reviewed revision, source locators, implementation status and limitations. Follow **Results and conditions** for the original review's numerical comparisons.
+4. **Collection statistics** and **Export BibTeX** apply to the filtered results. **Compare** exports only the selected records. **Cite** copies or downloads one entry. The URL fragment preserves filters and selections on reload. Clear the selection separately to start a new comparison.
+
+The [bibliography](../references.bib) uses stable keys, canonical paper URLs and the first public year. Its notes identify the reviewed version and venue status. An arXiv DOI alone cannot establish conference acceptance. For a specific claim, include the source revision and the relevant table, section or page.
+
 ## How to interpret the collection
 
 All indexed scientific results are **author-reported** unless a review explicitly links an independent reproduction. No independent experiment was run during initialization. Full-text review means methods and experiments were inspected; it does not imply that every table was recomputed, every code path audited, or every source claim verified experimentally.
@@ -11,6 +22,22 @@ All indexed scientific results are **author-reported** unless a review explicitl
 First-publication year determines the folder. A 2025 paper revised in 2026 remains under `2025/`; older foundations live under `foundations/`. Venue status is independent of first arXiv date. Author-reported acceptance is labeled separately from an official proceedings record.
 
 Missing metadata or official code is recorded as `Not verified`, with a reason. A verified paper can still have an unavailable implementation. A claimed release can be a placeholder. Source revisions, mutable APIs, missing trajectories, and incomplete benchmark splits affect reproduction feasibility.
+
+### Filters and evidence
+
+Research areas and methods are editorial classifications grounded in the reviews. A paper may have several labels. A training method can be a component of the system under study. Its inclusion does not establish recursion. Model tags can refer to students, teachers or evaluators. Both model and benchmark tags are selective. **Not indexed** means the review has no curated tag for that field.
+
+**Author-reported** identifies empirical findings attributed to the paper. **Formal argument** marks theory under stated assumptions. **Independently reproduced** requires separate run evidence. **Research hypothesis** identifies an untested prediction and **Not verified** marks unresolved evidence. A zero count describes this collection only.
+
+| Code status | What the review establishes |
+| --- | --- |
+| Inspected | The reviewer examined substantive implementation or evaluation code. Historical logs or checkpoints may still be unavailable. |
+| Partial | The release covers only part of the method or study, such as inference without training or a subset of the experimental environments. |
+| Linked | The review connects the paper to a release or project. The record does not establish implementation coverage. |
+| Placeholder | The identified release lacked a substantive implementation at inspection. |
+| Not verified | The review could not verify the relevant public implementation. |
+
+Code status is separate from scientific reproduction. An unpinned link may change. See the [framework matrix](../resources/training-support.md) for algorithm-specific checks at fixed commits.
 
 ## Recommended reading routes
 

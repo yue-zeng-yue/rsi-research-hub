@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { checkFacets, statistics } from './facets.mjs'
+import { library } from './library/build.mjs'
 import { bibliography, indexTables } from './publications.mjs'
 
 const read = file => readFileSync(file, 'utf8')
@@ -20,6 +21,9 @@ function unique(values, label) {
 for (const key of ['id', 'paper_url', 'reviewed_version_url', 'note_path', 'citation_key']) {
   unique(papers.map(p => p[key]), key)
 }
+unique(papers.filter(p => p.doi).map(p => p.doi.toLowerCase()), 'DOI')
+// Some reviews preserve typeset names alongside the arXiv transcription.
+const titleKey = s => s.toLowerCase().replaceAll('ö', 'oe').replace(/[^\p{L}\p{N}]/gu, '')
 assert.equal(fields.length, 15)
 assert.equal(latest, `incremental-review-${date}.json`)
 assert.equal(ledger.reviewed_count, count, 'Latest ledger count')
@@ -32,18 +36,26 @@ for (const p of papers) {
   assert.match(id, /^[a-z0-9-]+$/)
   assert.equal(p.status, 'primary-full-text-reviewed', id)
   assert.equal(typeof p.independent_replication, 'boolean', id)
-  assert(p.reproduction_status && p.source_sections.length && p.evidence_boundary && p.taxonomy, id)
+  assert(p.reproduction_status && Array.isArray(p.source_sections) && p.source_sections.length &&
+    p.source_sections.every(s => s.trim()) && p.evidence_boundary && p.taxonomy, id)
   for (const day of [p.date, p.review_date]) assert.equal(new Date(day).toISOString().slice(0, 10), day, id)
   assert(p.date <= p.review_date && p.year === Number(p.date.slice(0, 4)), id)
   assert.equal(p.note_filename, id + '.md', id)
   assert.equal(p.note_path, `papers/${p.year < 2025 ? 'foundations' : p.year}/${p.note_filename}`, id)
   const note = read(p.note_path)
   assert.deepEqual(headings(note), fields, id)
-  checkFacets(p, note.split(/^## .+$/gm))
-  for (const url of [p.paper_url, p.reviewed_version_url, p.code_url, p.project_repo_url, p.artifact_url].filter(Boolean)) {
+  const sections = note.split(/^## .+$/gm)
+  assert(titleKey(sections[1]).includes(titleKey(p.title)), `Title differs from review in ${id}`)
+  checkFacets(p, sections)
+  for (const url of [p.paper_url, p.reviewed_version_url, p.code_url, p.project_repo_url, p.artifact_url, p.replication_url].filter(Boolean)) {
     assert.equal(new URL(url).protocol, 'https:', id)
   }
+  if (p.artifact_commit) {
+    assert.match(p.artifact_commit, /^[a-f0-9]{40}$/, id)
+    assert(p.artifact_url, id)
+  }
   const arxiv = p.paper_url.split('/abs/')[1]
+  if (arxiv && p.doi?.startsWith('10.48550/arXiv.')) assert.equal(p.doi, '10.48550/arXiv.' + arxiv, id)
   if (p.arxiv) assert.equal(p.arxiv, arxiv, id)
   if (p.paper_url.startsWith('https://arxiv.org/abs/') && p.revision !== 'Official proceedings version') {
     assert.match(p.revision, /^v[1-9]\d*$/, id)
@@ -66,13 +78,14 @@ function output(file, text) {
 }
 
 output('references.bib', bibliography(papers))
+output('papers/library.html', library(papers, date))
 output('papers/paper-index.md', `# Paper Index
 
 **${count} primary-full-text-reviewed papers** · Latest literature inspection **${date}** · Independent scientific reproductions **${reproduced}**.
 
 The index uses the first public date. Each title opens a review with the study design, numerical conditions and limitations. The source column links to the exact version inspected. Coverage is selective.
 
-[Catalog](../data/papers.json) · [BibTeX](../references.bib) · [Source audit](../docs/source-audit.md)
+[Search and compare](README.md#search-and-compare) · [Offline library](library.html) · [Catalog](../data/papers.json) · [BibTeX](../references.bib) · [Source audit](../docs/source-audit.md)
 
 ${statistics(papers)}
 
@@ -119,6 +132,6 @@ Paper results are **author-reported** unless a review documents independent repr
 | --- | --- | --- |
 ${rows.join('\n')}
 
-**[Browse all reviews →](papers/paper-index.md)** · [Machine-readable catalog](data/papers.json) · [BibTeX](references.bib)`
+**[Browse all reviews →](papers/paper-index.md)** · [Search and compare](papers/README.md#search-and-compare) · [Machine-readable catalog](data/papers.json) · [BibTeX](references.bib)`
 })
-console.log(`Checked ${count} reviews, index entries and citations against the catalog.`)
+console.log(`Checked ${count} reviews, library records, index entries and citations against the catalog.`)

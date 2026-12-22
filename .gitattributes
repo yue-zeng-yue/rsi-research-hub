@@ -3,3 +3,4 @@
 *.json text
 *.yml text
 *.bib text
+papers/library.html text linguist-generated=true

@@ -10,7 +10,7 @@
 <p align="center">
   <a href="docs/training-landscape.md"><strong>Training landscape</strong></a> &nbsp; · &nbsp;
   <a href="resources/training-support.md"><strong>Framework matrix</strong></a> &nbsp; · &nbsp;
-  <a href="papers/paper-index.md"><strong>Paper library</strong></a> &nbsp; · &nbsp;
+  <a href="papers/README.md#search-and-compare"><strong>Search and compare</strong></a> &nbsp; · &nbsp;
   <a href="experiments/evaluation-protocol.md"><strong>Evaluation protocol</strong></a>
 </p>
 
@@ -39,8 +39,8 @@ Paper results are **author-reported** unless a review documents independent repr
     </td>
     <td width="50%" valign="top">
       <h3>02 / Read the literature</h3>
-      <p>Explore structured reviews with source locators, limitations, and reproduction status.</p>
-      <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md">Reading routes →</a>
+      <p>Download <a href="papers/library.html">library.html</a> and open it locally to filter papers, compare study designs and export citations.</p>
+      <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md#recommended-reading-routes">Reading routes →</a>
     </td>
   </tr>
   <tr>
@@ -101,7 +101,7 @@ Latest literature review · [2026-12-21](docs/updates/2026-12-21-literature.md) 
 | 2026-12-16 | [EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement](papers/2026/evoserve.md) | Two synthetic SGLang deployments; mixed-load RTX headline; no matched guidance or improver control |
 | 2026-12-15 | [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](papers/2026/roversi.md) | Fixed weights and proposer; clean test outcomes after noisy evolution; method-specific budgets |
 
-**[Browse all reviews →](papers/paper-index.md)** · [Machine-readable catalog](data/papers.json) · [BibTeX](references.bib)
+**[Browse all reviews →](papers/paper-index.md)** · [Search and compare](papers/README.md#search-and-compare) · [Machine-readable catalog](data/papers.json) · [BibTeX](references.bib)
 
 <!-- /catalog:recent -->
 

@@ -27,6 +27,7 @@ checkpoints/
 trajectories/
 wandb/
 outputs/
+output/playwright/
 *.pdf
 *.zip
 *.tar.gz

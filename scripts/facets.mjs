@@ -13,6 +13,12 @@ export const vocabulary = {
 
 // Permit spelling variants such as Qwen3 8B and Qwen3-8B. Keep version digits and decimals.
 const normalize = s => s.toLowerCase().replace(/[ -]/g, '')
+  .replace(/claude(?=opus|sonnet|fable)/g, '').replace(/terminalbenchv(?=\d)/g, 'terminalbench')
+
+// Prefer the experimental setup and baseline descriptions over incidental mentions.
+export function labelSection(sections, label) {
+  return [10, 11, 8, 12, 9, 1].find(i => normalize(sections[i]).includes(normalize(label)))
+}
 
 export function checkFacets(p, sections) {
   const f = p.facets
@@ -29,13 +35,15 @@ export function checkFacets(p, sections) {
   if (f.methods.includes('Self-OPD')) assert(f.methods.includes('OPD') && f.methods.includes('Self-distillation'), p.id)
   if (f.code !== 'Not verified') assert(p.code_url || p.project_repo_url || p.artifact_url, `Missing artifact for ${p.id}`)
   assert.equal(f.evidence === 'Independently reproduced', p.independent_replication, p.id)
-  if (p.independent_replication) assert.match(p.replication_url, /^https:\/\//, p.id)
+  if (p.independent_replication) {
+    assert.match(p.replication_url, /^https:\/\//, p.id)
+    assert.notEqual(p.reproduction_status, 'Not run', p.id)
+  }
 
   // Search the full title, method, contributions, setup, baselines and results.
   // Whether the name belongs to a focal experiment still requires editorial review.
   for (const label of [...f.models, ...f.benchmarks]) {
-    const found = [1, 8, 9, 10, 11, 12].some(i => normalize(sections[i]).includes(normalize(label)))
-    assert(found, `Missing review support for ${label} in ${p.note_path}`)
+    assert(labelSection(sections, label), `Missing review support for ${label} in ${p.note_path}`)
   }
 }
 

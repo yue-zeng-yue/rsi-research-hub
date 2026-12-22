@@ -38,3 +38,19 @@ for (const [file, html] of documents) {
   }
 }
 console.log(`Checked ${count} local links in ${documents.size} Markdown files.`)
+
+// The portable library uses absolute GitHub links even when opened from a local file.
+const library = readFileSync('papers/library.html', 'utf8')
+const catalog = JSON.parse(library.match(/<script id="catalog" type="application\/json">([\s\S]*?)<\/script>/)[1])
+const prefix = 'https://github.com/yue-zeng-yue/rsi-research-hub/blob/main/'
+let pointers = 0
+for (const p of catalog.papers) {
+  assert(p.review.startsWith(prefix), p.id)
+  const path = p.review.slice(prefix.length)
+  const targets = [p.resultsAnchor, ...Object.values(p.mentions), ...Object.values(p.sections).map(s => s.anchor)]
+  for (const anchor of targets) {
+    assert(anchors.get(path)?.has(anchor), `Missing review section ${path}#${anchor}`)
+    pointers++
+  }
+}
+console.log(`Checked ${pointers} review section links in the offline library.`)

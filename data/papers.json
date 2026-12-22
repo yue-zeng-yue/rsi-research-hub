@@ -570,7 +570,7 @@
     "facets": {
       "areas": ["RSI Fundamentals"],
       "methods": ["Evaluation"],
-      "models": ["Fable 5.2", "Opus 5.5", "gpt-6-2-astra", "GPT-6 Astra", "GPT-6.1 Sol", "Gemini 4 Carbon", "Gemini 3.8 Flash", "Grok 4.7", "Qwen3.5-9B"],
+      "models": ["Claude Fable 5.2", "Claude Opus 5.5", "gpt-6-2-astra", "GPT-6 Astra", "GPT-6.1 Sol", "Gemini 4 Carbon", "Gemini 3.8 Flash", "Grok 4.7", "Qwen3.5-9B"],
       "benchmarks": ["Mini-Frontier-Lab", "Banking", "AutomationBench", "Terminal", "SWE-bench Verified"],
       "code": "Inspected",
       "evidence": "Author-reported"
@@ -1827,7 +1827,7 @@
       "areas": ["Harness RSI", "RSI Fundamentals"],
       "methods": ["Evaluation"],
       "models": ["GPT-5.4 nano", "GPT-5.6 Luna", "DeepSeek-V4-Flash", "Kimi-K3", "GLM-5.2"],
-      "benchmarks": ["ALFWorld", "SpreadsheetBench Verified-400", "OfficeQA", "Terminal-Bench v2.1"],
+      "benchmarks": ["ALFWorld", "SpreadsheetBench Verified-400", "OfficeQA", "Terminal-Bench 2.1"],
       "code": "Not verified",
       "evidence": "Author-reported"
     },
@@ -2442,7 +2442,7 @@
     "facets": {
       "areas": ["Harness RSI", "RSI Fundamentals"],
       "methods": ["Evaluation"],
-      "models": ["Opus 4.8", "Qwen3.5-0.8B", "Haiku 4.5"],
+      "models": ["Claude Opus 4.8", "Qwen3.5-0.8B", "Haiku 4.5"],
       "benchmarks": ["LiveMath", "SWE-bench Verified", "CREATE", "ALFWorld"],
       "code": "Inspected",
       "evidence": "Author-reported"
@@ -2876,7 +2876,7 @@
     "facets": {
       "areas": ["Harness RSI"],
       "methods": ["Harness optimization"],
-      "models": ["Opus 5", "Sonnet 4.6"],
+      "models": ["Opus 5", "Claude Sonnet 4.6"],
       "benchmarks": ["Terminal-Bench 2.1", "OSWorld-Verified", "CL-Bench", "SWE-bench Pro", "GAIA"],
       "code": "Linked",
       "evidence": "Author-reported"
@@ -3023,7 +3023,7 @@
     "facets": {
       "areas": ["Harness RSI", "RSI Fundamentals"],
       "methods": ["Evaluation", "Harness optimization"],
-      "models": ["Opus 4.6", "Sonnet 4.6", "Qwen3-235B"],
+      "models": ["Claude Opus 4.6", "Claude Sonnet 4.6", "Qwen3-235B"],
       "benchmarks": ["SWE-bench Verified", "MCP-Atlas", "SkillsBench"],
       "code": "Linked",
       "evidence": "Author-reported"
@@ -3181,7 +3181,7 @@
     "facets": {
       "areas": ["Harness RSI"],
       "methods": ["Harness optimization"],
-      "models": ["GPT-OSS-120B", "GPT-OSS-20B", "Opus 4.6"],
+      "models": ["GPT-OSS-120B", "GPT-OSS-20B", "Claude Opus 4.6"],
       "benchmarks": ["LawBench", "Symptom2Disease", "USPTO-50k", "IMO-AnswerBench", "IMO-ProofBench", "ArXivMath", "Terminal-Bench 2"],
       "code": "Partial",
       "evidence": "Author-reported"
@@ -3362,7 +3362,7 @@
       "methods": ["Harness optimization", "Meta-optimization"],
       "models": ["Claude 3.5 Sonnet (New)", "o3-mini"],
       "benchmarks": ["SWE-bench Verified", "Aider Polyglot"],
-      "code": "Inspected",
+      "code": "Linked",
       "evidence": "Author-reported"
     },
     "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
