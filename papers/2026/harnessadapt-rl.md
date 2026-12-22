@@ -28,6 +28,8 @@ arXiv preprint; no conference acceptance independently verified.
 
 [Official HarnessAdapt-RL repository](https://github.com/lingxiaotang/HarnessAdapt-RL); primary paper and README link training code, evolved harness, data, and model weights.
 
+**Code inspection on 2026-12-22.** The [framework matrix](../../resources/training-support.md#co-evolution) links the selection controller, custom driver and pinned slime dependency at [af164428](https://github.com/lingxiaotang/HarnessAdapt-RL/tree/af16442807005b83ea8ccab9ec465f73bd62bb70). Static inspection establishes the integration only.
+
 ## Research Problem
 
 Policy-only reinforcement learning leaves recurring interaction failures in the runtime. The study asks which guidance should support training, how tools should change with the policy, and which learned runtime components must remain at deployment.
@@ -46,7 +48,7 @@ Qwen3.5-9B with mini-swe-agent trains on 1,058 R2E-Gym-Lite tasks disjoint from 
 
 ## Benchmarks and Baselines
 
-SWE-bench Verified, Multilingual, and Pro report mean pass@1. Baselines include GRPO under the base harness, OpenHands-GRPO, skill variants, pre-evolved harness, and a frozen first-epoch harness. Evaluations contain no further evolution or teacher help.
+SWE-bench Verified, SWE-bench Multilingual, and SWE-bench Pro report mean pass@1. Baselines include GRPO under the base harness, OpenHands-GRPO, skill variants, pre-evolved harness, and a frozen first-epoch harness. Evaluations contain no further evolution or teacher help.
 
 ## Quantitative Results
 

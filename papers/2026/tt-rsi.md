@@ -32,7 +32,7 @@ Use answer refinement, rather than majority agreement alone, as test-time superv
 
 ## Methodology and Algorithm
 
-In-Context RSI re-solves using the previous visible solution. In-Weight RSI distills answering and refinement with a frozen initial teacher conditioned on evolving references. Main experiments adapt to the benchmark's unlabeled questions; labels are reserved for scoring. See Sections 3–4.
+In-Context RSI re-solves using the previous visible solution. In-Weight RSI uses on-policy self-distillation (OPSD) for answering and refinement. The student generates the references that condition a frozen initial teacher on the student's own rollouts ([v1, Eq. 1 and Section 3.3](https://arxiv.org/html/2611.30965v1)). Main experiments adapt to the benchmark's unlabeled questions; labels are reserved for scoring. See Sections 3–4.
 
 ## Key Contributions
 
@@ -40,11 +40,11 @@ In-Context RSI re-solves using the previous visible solution. In-Weight RSI dist
 
 ## Experimental Setup
 
-Qwen3-1.7B/4B/8B; 100 adaptation updates; rank-64 LoRA; 11 inference attempts; avg@12 evaluation. Appendix C reports seed 42, not multiple independent adaptation seeds.
+Qwen3-1.7B, Qwen3-4B and Qwen3-8B; 100 adaptation updates; rank-64 LoRA; 11 inference attempts; avg@12 evaluation. Appendix C reports seed 42, not multiple independent adaptation seeds.
 
 ## Benchmarks and Baselines
 
-Five mathematics benchmarks: AIME 2025/2026, HMMT 2025/2026, and BRUMO 2025. Controls include TTRL, TTPO, OPSD-TTT, CANON, and U-OPSD. Appendix D matches TTPO plus self-consistency by **generated tokens**, excluding reference-input cost.
+Five mathematics benchmarks: AIME 2025, AIME 2026, HMMT 2025, HMMT 2026, and BRUMO 2025. Controls include TTRL, TTPO, OPSD-TTT, CANON, and U-OPSD. Appendix D matches TTPO plus self-consistency by **generated tokens**, excluding reference-input cost.
 
 ## Quantitative Results
 

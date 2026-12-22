@@ -40,7 +40,7 @@ An agent revises teacher skills and selects demonstrations using rollout and stu
 
 ## Experimental Setup
 
-GPT-6 Astra proposes interventions; DeepSeek-V4-Pro-Preview teaches Qwen3.5-4B/9B students. Five outer rounds; each SFT run uses 512 trajectories. Three repeated evaluations per checkpoint measure evaluation variability, not independent optimization seeds. See Section 4 and Appendix A.
+GPT-6 Astra proposes interventions; DeepSeek-V4-Pro-Preview teaches Qwen3.5-4B and Qwen3.5-9B students. Five outer rounds; each SFT run uses 512 trajectories. Three repeated evaluations per checkpoint measure evaluation variability, not independent optimization seeds. See Section 4 and Appendix A.
 
 ## Benchmarks and Baselines
 

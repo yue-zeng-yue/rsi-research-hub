@@ -46,7 +46,7 @@ Qwen3.5-2B handles search QA and mathematics; Qwen3.5-4B handles chess. Each har
 
 ## Benchmarks and Baselines
 
-Seven QA test sets total 700 questions; AIME 2024/2025 contribute 60 problems; Lichess contributes 256 disjoint puzzles. Baselines are weight-only, harness-only, stagewise optimization, and an adapted Fast–Slow Training control using the same schedule/operators but restricting edits to prompts.
+Seven QA test sets total 700 questions; AIME 2024 and AIME 2025 contribute 60 problems; Lichess contributes 256 disjoint puzzles. Baselines are weight-only, harness-only, stagewise optimization, and an adapted Fast–Slow Training control using the same schedule/operators but restricting edits to prompts.
 
 ## Quantitative Results
 

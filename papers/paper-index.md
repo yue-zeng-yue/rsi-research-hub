@@ -6,6 +6,53 @@ The index uses the first public date. Each title opens a review with the study d
 
 [Catalog](../data/papers.json) · [BibTeX](../references.bib) · [Source audit](../docs/source-audit.md)
 
+<details>
+<summary><strong>Collection statistics</strong></summary>
+
+Each paper counts once per label. Research areas and methods overlap. A zero means no admitted record has that label in this collection.
+
+| Dimension | Label | Papers |
+| --- | --- | ---: |
+| Research area | RSI Fundamentals | 14 |
+| Research area | Harness RSI | 40 |
+| Research area | Model RSI | 15 |
+| Research area | Meta-RSI | 15 |
+| Research area | Model–Harness Co-Evolution | 12 |
+| Method | Self-distillation | 3 |
+| Method | OPD | 3 |
+| Method | Self-OPD | 3 |
+| Method | Self-generated data | 4 |
+| Method | Self-rewarding | 0 |
+| Method | Preference learning | 1 |
+| Method | SFT | 13 |
+| Method | RL | 9 |
+| Method | GRPO | 7 |
+| Method | Adaptive curriculum | 3 |
+| Method | Direct weight editing | 3 |
+| Method | Harness optimization | 43 |
+| Method | Meta-optimization | 12 |
+| Method | Co-evolution | 12 |
+| Method | Evaluation | 22 |
+| Method | Theory | 3 |
+| Code status | Inspected | 21 |
+| Code status | Partial | 10 |
+| Code status | Placeholder | 3 |
+| Code status | Linked | 11 |
+| Code status | Not verified | 25 |
+| Evidence | Author-reported | 69 |
+| Evidence | Formal argument | 1 |
+| Evidence | Independently reproduced | 0 |
+| Evidence | Research hypothesis | 0 |
+| Evidence | Not verified | 0 |
+| First public year | 2026 | 63 |
+| First public year | 2025 | 3 |
+| First public year | 2024 | 1 |
+| First public year | 2023 | 1 |
+| First public year | 2022 | 1 |
+| First public year | 2003 | 1 |
+
+</details>
+
 **Jump to** · [2026](#2026) · [2025](#2025) · [Historical Foundations](#historical-foundations) · [Reading routes](README.md) · [Hub home](../README.md)
 
 ## 2026

@@ -42,7 +42,7 @@ Section 3.1 and Appendix A: Qwen3-8B and Gemma-4-E4B, with thinking enabled, tra
 
 ## Benchmarks and Baselines
 
-BASE is the corresponding released checkpoint. Off-policy SFT learns from the same correct traces used as context in the correct-self-rollout condition, but changes both the training objective and whether the student samples on policy. AIME 2024 and 2025 each have 30 problems, 50 sampled rollouts per problem, and a 32,768-token cap. ZebraLogic uses 1,000 total puzzles across difficulty strata, one rollout per puzzle, and the same cap. MBPP+ uses 378 coding problems, 100 rollouts each, and a 16,384-token cap. Accuracy uses answer exact match, exact grids, or execution respectively (Appendix A, Table 3). No new matched GRPO comparison is reported.
+BASE is the corresponding released checkpoint. Off-policy SFT learns from the same correct traces used as context in the correct-self-rollout condition, but changes both the training objective and whether the student samples on policy. AIME 2024 and AIME 2025 each have 30 problems, 50 sampled rollouts per problem, and a 32,768-token cap. ZebraLogic uses 1,000 total puzzles across difficulty strata, one rollout per puzzle, and the same cap. MBPP+ uses 378 coding problems, 100 rollouts each, and a 16,384-token cap. Accuracy uses answer exact match, exact grids, or execution respectively (Appendix A, Table 3). No new matched GRPO comparison is reported.
 
 ## Quantitative Results
 

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { checkFacets, statistics } from './facets.mjs'
 import { bibliography, indexTables } from './publications.mjs'
 
 const read = file => readFileSync(file, 'utf8')
@@ -38,6 +39,10 @@ for (const p of papers) {
   assert.equal(p.note_path, `papers/${p.year < 2025 ? 'foundations' : p.year}/${p.note_filename}`, id)
   const note = read(p.note_path)
   assert.deepEqual(headings(note), fields, id)
+  checkFacets(p, note.split(/^## .+$/gm))
+  for (const url of [p.paper_url, p.reviewed_version_url, p.code_url, p.project_repo_url, p.artifact_url].filter(Boolean)) {
+    assert.equal(new URL(url).protocol, 'https:', id)
+  }
   const arxiv = p.paper_url.split('/abs/')[1]
   if (p.arxiv) assert.equal(p.arxiv, arxiv, id)
   if (p.paper_url.startsWith('https://arxiv.org/abs/') && p.revision !== 'Official proceedings version') {
@@ -68,6 +73,8 @@ output('papers/paper-index.md', `# Paper Index
 The index uses the first public date. Each title opens a review with the study design, numerical conditions and limitations. The source column links to the exact version inspected. Coverage is selective.
 
 [Catalog](../data/papers.json) · [BibTeX](../references.bib) · [Source audit](../docs/source-audit.md)
+
+${statistics(papers)}
 
 ${indexTables(papers)}
 
