@@ -1,6 +1,7 @@
 [
   {
     "id": "evosynth",
+    "citation_key": "zhou2026evosynth",
     "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
     "date": "2026-12-17",
     "submitted_at": "2026-12-17T16:56:28Z",
@@ -46,6 +47,7 @@
   },
   {
     "id": "cirrus-search",
+    "citation_key": "miao2026cirrussearch",
     "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
     "date": "2026-12-17",
     "submitted_at": "2026-12-17T09:52:55Z",
@@ -90,6 +92,7 @@
   },
   {
     "id": "evoserve",
+    "citation_key": "hua2026evoserve",
     "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
     "date": "2026-12-16",
     "submitted_at": "2026-12-16T15:40:32Z",
@@ -131,6 +134,7 @@
   },
   {
     "id": "roversi",
+    "citation_key": "liu2026roversi",
     "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
     "date": "2026-12-15",
     "submitted_at": "2026-12-15T18:31:32Z",
@@ -176,6 +180,7 @@
   },
   {
     "id": "rsi-agent-token-efficiency",
+    "citation_key": "li2026rsiagentefficiency",
     "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
     "date": "2026-12-14",
     "submitted_at": "2026-12-14T16:59:41Z",
@@ -215,6 +220,7 @@
   },
   {
     "id": "rsi-audit",
+    "citation_key": "shi2026rsiaudit",
     "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
     "date": "2026-12-14",
     "submitted_at": "2026-12-14T16:49:03Z",
@@ -263,6 +269,7 @@
   },
   {
     "id": "rsi-drift",
+    "citation_key": "liu2026rsidrift",
     "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
     "date": "2026-12-14",
     "submitted_at": "2026-12-14T08:45:36Z",
@@ -299,6 +306,7 @@
   },
   {
     "id": "opsd-automatisation",
+    "citation_key": "green2026opsdautomatisation",
     "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
     "date": "2026-12-10",
     "submitted_at": "2026-12-10T18:57:36Z",
@@ -338,6 +346,7 @@
   },
   {
     "id": "assay",
+    "citation_key": "rsi-assay",
     "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
     "date": "2026-12-10",
     "submitted_at": "2026-12-10T17:37:56Z",
@@ -380,6 +389,7 @@
   },
   {
     "id": "errorbook-rsi",
+    "citation_key": "rsi-errorbook-rsi",
     "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
     "date": "2026-12-10",
     "submitted_at": "2026-12-10T12:46:28Z",
@@ -424,6 +434,7 @@
   },
   {
     "id": "retrospective-verifier-distillation",
+    "citation_key": "rsi-retrospective-verifier-distillation",
     "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
     "date": "2026-12-08",
     "submitted_at": "2026-12-08T10:40:34Z",
@@ -467,6 +478,7 @@
   },
   {
     "id": "mini-frontier-lab",
+    "citation_key": "rsi-mini-frontier-lab",
     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
     "date": "2026-12-06",
     "submitted_at": "2026-12-10T18:59:30Z",
@@ -532,6 +544,7 @@
   },
   {
     "id": "embrsi-bench",
+    "citation_key": "rsi-embrsi-bench",
     "title": "What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents",
     "date": "2026-12-04",
     "submitted_at": "2026-12-04T22:34:09Z",
@@ -572,6 +585,7 @@
   },
   {
     "id": "her-bench",
+    "citation_key": "rsi-her-bench",
     "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
     "date": "2026-12-06",
     "submitted_at": "2026-12-06T17:31:30Z",
@@ -608,6 +622,7 @@
   },
   {
     "id": "minrsi",
+    "citation_key": "rsi-minrsi",
     "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
     "date": "2026-12-04",
     "submitted_at": "2026-12-04T15:41:47Z",
@@ -651,6 +666,7 @@
   },
   {
     "id": "waiting-for-godel",
+    "citation_key": "rsi-waiting-for-godel",
     "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
     "date": "2026-12-03",
     "submitted_at": "2026-12-03T17:55:15Z",
@@ -689,6 +705,7 @@
   },
   {
     "id": "seg-rsi",
+    "citation_key": "qian2026segrsi",
     "title": "Seg-RSI: Harness–Tool Co-Evolution for Reasoning Segmentation",
     "date": "2026-12-03",
     "submitted_at": "2026-12-03T13:09:17Z",
@@ -731,6 +748,7 @@
   },
   {
     "id": "self-modification-matched-budgets",
+    "citation_key": "rsi-self-modification-matched-budgets",
     "title": "Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design",
     "date": "2026-12-03",
     "submitted_at": "2026-12-03T00:45:14Z",
@@ -767,6 +785,7 @@
   },
   {
     "id": "spatialdarwin",
+    "citation_key": "rsi-spatialdarwin",
     "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
     "date": "2026-12-02",
     "submitted_at": "2026-12-02T18:55:16Z",
@@ -804,6 +823,7 @@
   },
   {
     "id": "sc2se",
+    "citation_key": "rsi-sc2se",
     "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
     "date": "2026-12-02",
     "submitted_at": "2026-12-02T03:27:36Z",
@@ -844,6 +864,7 @@
   },
   {
     "id": "frontiersd",
+    "citation_key": "rsi-frontiersd",
     "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
     "date": "2026-11-30",
     "submitted_at": "2026-11-30T04:23:32Z",
@@ -889,6 +910,7 @@
   },
   {
     "id": "mash",
+    "citation_key": "rsi-mash",
     "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
     "date": "2026-11-28",
     "submitted_at": "2026-11-28T17:35:46Z",
@@ -933,6 +955,7 @@
   },
   {
     "id": "harness-tax-gui",
+    "citation_key": "rsi-harness-tax-gui",
     "title": "Harness Tax for GUI Agents",
     "date": "2026-11-26",
     "submitted_at": "2026-11-26T16:52:13Z",
@@ -1002,6 +1025,7 @@
   },
   {
     "id": "memrsi",
+    "citation_key": "rsi-memrsi",
     "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
     "date": "2026-11-26",
     "submitted_at": "2026-11-26T22:43:57Z",
@@ -1060,6 +1084,7 @@
   },
   {
     "id": "roboevo2",
+    "citation_key": "rsi-roboevo2",
     "title": "RoboEvo²: Recursive Robot Self-Improvement via Harness–Policy Co-Evolution",
     "date": "2026-11-25",
     "submitted_at": "2026-11-25T16:39:10Z",
@@ -1110,6 +1135,7 @@
   },
   {
     "id": "home",
+    "citation_key": "rsi-home",
     "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
     "date": "2026-11-25",
     "submitted_at": "2026-11-25T16:11:53Z",
@@ -1155,6 +1181,7 @@
   },
   {
     "id": "evolink-bench",
+    "citation_key": "rsi-evolink-bench",
     "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
     "date": "2026-11-25",
     "submitted_at": "2026-11-25T14:00:22Z",
@@ -1201,6 +1228,7 @@
   },
   {
     "id": "transharness",
+    "citation_key": "rsi-transharness",
     "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
     "date": "2026-11-25",
     "submitted_at": "2026-11-25T04:15:25Z",
@@ -1246,6 +1274,7 @@
   },
   {
     "id": "self-upgrading-embodied-agents",
+    "citation_key": "rsi-self-upgrading-embodied-agents",
     "title": "Self-Upgrading Embodied Agents",
     "date": "2026-11-23",
     "submitted_at": "2026-11-23T17:53:12Z",
@@ -1314,6 +1343,7 @@
   },
   {
     "id": "tt-rsi",
+    "citation_key": "rsi-tt-rsi",
     "title": "Beyond Self-Consistency: Recursive Self-Improvement at Test Time",
     "date": "2026-11-23",
     "submitted_at": "2026-11-23T16:33:00Z",
@@ -1357,6 +1387,7 @@
   },
   {
     "id": "selfwrite",
+    "citation_key": "rsi-selfwrite",
     "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
     "date": "2026-11-22",
     "submitted_at": "2026-11-22T14:30:51Z",
@@ -1392,6 +1423,7 @@
   },
   {
     "id": "coevobench",
+    "citation_key": "rsi-coevobench",
     "title": "CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?",
     "date": "2026-11-20",
     "submitted_at": "2026-11-20T04:40:59Z",
@@ -1432,6 +1464,7 @@
   },
   {
     "id": "automaster",
+    "citation_key": "rsi-automaster",
     "title": "AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher",
     "date": "2026-11-19",
     "submitted_at": "2026-11-19T17:57:59Z",
@@ -1474,6 +1507,7 @@
   },
   {
     "id": "ahe-beta",
+    "citation_key": "rsi-ahe-beta",
     "title": "Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses",
     "year": 2026,
     "date": "2026-11-18",
@@ -1516,6 +1550,8 @@
   },
   {
     "id": "resolution-hypothesis",
+    "citation_key": "rsi-resolution-hypothesis",
+    "primary_class": "cs.AI",
     "title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
     "year": 2026,
     "date": "2026-11-17",
@@ -1559,6 +1595,7 @@
   },
   {
     "id": "evaluation-free-rsi-elite",
+    "citation_key": "rsi-evaluation-free-rsi-elite",
     "title": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
     "year": 2026,
     "date": "2026-11-16",
@@ -1602,6 +1639,7 @@
   },
   {
     "id": "self-rewriting",
+    "citation_key": "rsi-self-rewriting",
     "title": "Language Models Can Rewrite Their Own Weights",
     "date": "2026-11-16",
     "submitted_at": "2026-11-16T20:55:08Z",
@@ -1652,6 +1690,7 @@
   },
   {
     "id": "sim",
+    "citation_key": "rsi-sim",
     "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
     "year": 2026,
     "date": "2026-11-13",
@@ -1690,6 +1729,7 @@
   },
   {
     "id": "knowledge-harness-reliability-weights",
+    "citation_key": "rsi-knowledge-harness-reliability-weights",
     "title": "Knowledge in the Harness, Reliability in the Weights: Teacher-Free Co-Evolution of an LLM Agent",
     "year": 2026,
     "date": "2026-11-11",
@@ -1729,6 +1769,7 @@
   },
   {
     "id": "rsi-tax",
+    "citation_key": "rsi-rsi-tax",
     "title": "The RSI Tax: When Recursive Self-Improvement Is Not Worth the Cost",
     "year": 2026,
     "date": "2026-11-10",
@@ -1760,6 +1801,7 @@
   },
   {
     "id": "jomoha",
+    "citation_key": "rsi-jomoha",
     "title": "JoMoHa: Joint Model–Harness Optimization with Reinforcement Learning",
     "year": 2026,
     "date": "2026-11-08",
@@ -1792,6 +1834,7 @@
   },
   {
     "id": "trust",
+    "citation_key": "rsi-trust",
     "title": "Trustworthy Recursive Self-Improvement with Statistical Guarantees",
     "year": 2026,
     "date": "2026-11-07",
@@ -1823,6 +1866,7 @@
   },
   {
     "id": "selfimprove-bench",
+    "citation_key": "rsi-selfimprove-bench",
     "title": "SelfImprove-Bench: Evaluating Generalization in Self-Improving Agents",
     "year": 2026,
     "date": "2026-11-02",
@@ -1872,6 +1916,7 @@
   },
   {
     "id": "rsi-env",
+    "citation_key": "rsi-rsi-env",
     "title": "RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents",
     "year": 2026,
     "date": "2026-11-01",
@@ -1907,6 +1952,7 @@
   },
   {
     "id": "skill-infinity",
+    "citation_key": "rsi-skill-infinity",
     "title": "Skill∞: Recursive Self-Improvement for Agent Skill Optimization",
     "year": 2026,
     "date": "2026-10-26",
@@ -1939,6 +1985,7 @@
   },
   {
     "id": "harnessadapt-rl",
+    "citation_key": "rsi-harnessadapt-rl",
     "title": "Training the Whole Agent, Not Just the Model",
     "year": 2026,
     "date": "2026-10-20",
@@ -1971,6 +2018,7 @@
   },
   {
     "id": "auditing-product-recursion",
+    "citation_key": "rsi-auditing-product-recursion",
     "title": "Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims",
     "year": 2026,
     "date": "2026-10-20",
@@ -2012,6 +2060,7 @@
   },
   {
     "id": "harness-delta-attribution",
+    "citation_key": "rsi-harness-delta-attribution",
     "title": "Harness-Delta Attribution: Dissecting Gains From Harness Evolution",
     "year": 2026,
     "date": "2026-10-15",
@@ -2060,6 +2109,7 @@
   },
   {
     "id": "harness2",
+    "citation_key": "rsi-harness2",
     "title": "Harness²: Recursive Agent Harnessing for an Open World",
     "year": 2026,
     "date": "2026-10-09",
@@ -2108,6 +2158,7 @@
   },
   {
     "id": "hmed",
+    "citation_key": "rsi-hmed",
     "title": "Learning from Revision Consequences: Hindsight Meta-Experience Distillation for Self-Improving Agents",
     "year": 2026,
     "date": "2026-10-06",
@@ -2141,6 +2192,7 @@
   },
   {
     "id": "rrsi",
+    "citation_key": "rsi-rrsi",
     "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
     "year": 2026,
     "date": "2026-09-21",
@@ -2195,6 +2247,7 @@
   },
   {
     "id": "sol-pi",
+    "citation_key": "rsi-sol-pi",
     "title": "SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness",
     "year": 2026,
     "date": "2026-09-17",
@@ -2249,6 +2302,7 @@
   },
   {
     "id": "co-evolving-harnesses-models",
+    "citation_key": "rsi-co-evolving-harnesses-models",
     "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
     "year": 2026,
     "date": "2026-09-08",
@@ -2296,6 +2350,7 @@
   },
   {
     "id": "whale",
+    "citation_key": "rsi-whale",
     "title": "WHALE: A Simple Recipe for Joint Harness-Weight Optimization",
     "year": 2026,
     "date": "2026-08-31",
@@ -2329,6 +2384,7 @@
   },
   {
     "id": "evo-harness",
+    "citation_key": "rsi-evo-harness",
     "title": "Evo-Harness: Context-to-Harness Skill Compilation for Self-Evolving Agents",
     "year": 2026,
     "date": "2026-08-15",
@@ -2374,6 +2430,7 @@
   },
   {
     "id": "ouroboros",
+    "citation_key": "rsi-ouroboros",
     "title": "Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution",
     "year": 2026,
     "date": "2026-08-08",
@@ -2408,6 +2465,7 @@
   },
   {
     "id": "rethinking-evaluation",
+    "citation_key": "rsi-rethinking-evaluation",
     "title": "Rethinking the Evaluation of Harness Evolution for Agents",
     "year": 2026,
     "date": "2026-07-14",
@@ -2461,6 +2519,7 @@
   },
   {
     "id": "harnessforge",
+    "citation_key": "rsi-harnessforge",
     "title": "HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems",
     "year": 2026,
     "date": "2026-06-01",
@@ -2494,6 +2553,7 @@
   },
   {
     "id": "harness-updating-not-benefit",
+    "citation_key": "rsi-harness-updating-not-benefit",
     "title": "Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents",
     "year": 2026,
     "date": "2026-05-28",
@@ -2539,6 +2599,7 @@
   },
   {
     "id": "sia",
+    "citation_key": "rsi-sia",
     "title": "SIA: Self Improving AI with Harness & Weight Updates",
     "year": 2026,
     "date": "2026-05-26",
@@ -2574,6 +2635,7 @@
   },
   {
     "id": "ahe",
+    "citation_key": "rsi-ahe",
     "title": "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses",
     "year": 2026,
     "date": "2026-04-28",
@@ -2625,6 +2687,7 @@
   },
   {
     "id": "meta-harness",
+    "citation_key": "rsi-meta-harness",
     "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
     "year": 2026,
     "date": "2026-03-30",
@@ -2674,6 +2737,7 @@
   },
   {
     "id": "hyperagents",
+    "citation_key": "rsi-hyperagents",
     "title": "Hyperagents",
     "year": 2026,
     "date": "2026-03-19",
@@ -2727,6 +2791,7 @@
   },
   {
     "id": "gepa",
+    "citation_key": "rsi-gepa",
     "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
     "year": 2025,
     "date": "2025-07-25",
@@ -2777,6 +2842,7 @@
   },
   {
     "id": "dgm",
+    "citation_key": "rsi-dgm",
     "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
     "year": 2025,
     "date": "2025-05-29",
@@ -2822,6 +2888,7 @@
   },
   {
     "id": "sica",
+    "citation_key": "rsi-sica",
     "title": "A Self-Improving Coding Agent",
     "year": 2025,
     "date": "2025-04-21",
@@ -2865,6 +2932,7 @@
   },
   {
     "id": "deepseekmath-grpo",
+    "citation_key": "rsi-deepseekmath-grpo",
     "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
     "year": 2024,
     "date": "2024-02-05",
@@ -2906,6 +2974,7 @@
   },
   {
     "id": "stop",
+    "citation_key": "rsi-stop",
     "title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
     "year": 2023,
     "date": "2023-10-03",
@@ -2940,6 +3009,7 @@
   },
   {
     "id": "star",
+    "citation_key": "rsi-star",
     "title": "STaR: Bootstrapping Reasoning With Reasoning",
     "year": 2022,
     "date": "2022-03-28",
@@ -2973,6 +3043,7 @@
   },
   {
     "id": "godel-machines",
+    "citation_key": "rsi-godel-machines",
     "title": "Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
     "year": 2003,
     "date": "2003-09-25",

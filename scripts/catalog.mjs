@@ -1,13 +1,11 @@
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { bibliography, indexTables } from './publications.mjs'
 
 const read = file => readFileSync(file, 'utf8')
-const papers = JSON.parse(read('data/papers.json'))
-const index = read('papers/paper-index.md').split('\n').filter(line => /^\| \d{4}-/.test(line))
-const bib = read('references.bib').split(/^@/m).slice(1)
+const papers = JSON.parse(read('data/papers.json')).sort((a, b) => b.date.localeCompare(a.date))
 const headings = text => [...text.matchAll(/^## (?:\d+\. )?(.+)$/gm)].map(m => m[1])
 const fields = headings(read('templates/paper-review.md'))
-const normalize = text => text.normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
 const latest = readdirSync('data').filter(f => /^incremental-review-\d{4}-\d\d-\d\d\.json$/.test(f)).sort().at(-1)
 const ledger = JSON.parse(read('data/' + latest))
 const date = ledger.review_date
@@ -18,17 +16,18 @@ function unique(values, label) {
   assert.equal(new Set(values).size, values.length, 'Duplicate ' + label)
 }
 
-for (const key of ['id', 'paper_url', 'note_path']) unique(papers.map(p => p[key]), key)
-unique(bib.map(entry => entry.match(/^[^{]+\{([^,]+),/)[1]), 'citation key')
+for (const key of ['id', 'paper_url', 'reviewed_version_url', 'note_path', 'citation_key']) {
+  unique(papers.map(p => p[key]), key)
+}
 assert.equal(fields.length, 15)
-assert.equal(index.length, count, 'Index count')
-assert.equal(bib.length, count, 'Bibliography count')
 assert.equal(latest, `incremental-review-${date}.json`)
 assert.equal(ledger.reviewed_count, count, 'Latest ledger count')
 assert(date >= papers.map(p => p.review_date).sort().at(-1), 'Missing review ledger')
 
 for (const p of papers) {
   const id = p.id
+  assert.match(p.citation_key, /^[a-zA-Z][a-zA-Z0-9_.:-]*$/, id)
+  assert(p.title && p.venue && p.authors.length && p.authors.every(a => a.trim()), id)
   assert.match(id, /^[a-z0-9-]+$/)
   assert.equal(p.status, 'primary-full-text-reviewed', id)
   assert.equal(typeof p.independent_replication, 'boolean', id)
@@ -54,20 +53,28 @@ for (const p of papers) {
     const embedded = p.code_status?.match(/\b[a-f0-9]{40}\b/)
     if (embedded) assert.equal(embedded[0], p.code_commit, id)
   }
-
-  const row = index.find(line => line.includes(`](${p.note_path.slice(7)})`))
-  assert(row?.startsWith('| ' + p.date + ' | ') && row.includes(`](${p.paper_url})`), `Index mismatch for ${id}`)
-  assert.equal(normalize(row.match(/\[(.+?)\]/)[1]), normalize(p.title), id)
-  const entry = bib.find(text => text.includes('url = {' + p.paper_url + '}'))
-  assert(entry, `Missing citation for ${id}`)
-  const value = field => entry.match(new RegExp('^  ' + field + ' = [{](.+)[}]', 'm'))?.[1]
-  assert.equal(normalize(value('title')), normalize(p.title), id)
-  const authors = value('author').split(' and ').map(name => name.split(', ').reverse().join(' '))
-  assert.deepEqual(authors.map(normalize), p.authors.map(normalize), id)
-  assert.equal(value('year'), String(p.year), id)
-  if (arxiv) assert.equal(value('eprint'), arxiv, id)
-  assert.equal(value('doi'), p.doi ?? undefined, id)
 }
+
+function output(file, text) {
+  if (process.argv.includes('--write')) writeFileSync(file, text)
+  else assert.equal(read(file) === text, true, `Stale ${file}. Run npm run generate.`)
+}
+
+output('references.bib', bibliography(papers))
+output('papers/paper-index.md', `# Paper Index
+
+**${count} primary-full-text-reviewed papers** · Latest literature inspection **${date}** · Independent scientific reproductions **${reproduced}**.
+
+The index uses the first public date. Each title opens a review with the study design, numerical conditions and limitations. The source column links to the exact version inspected. Coverage is selective.
+
+[Catalog](../data/papers.json) · [BibTeX](../references.bib) · [Source audit](../docs/source-audit.md)
+
+${indexTables(papers)}
+
+## Reading the evidence
+
+A primary review checks the source and analyzes its methods and experiments. Code availability is recorded separately. A placeholder or an unavailable repository is never counted as a reproduced algorithm. See the [review guide](README.md) for reading routes and admission rules.
+`)
 
 // Leave editorial prose and historical records untouched.
 function update(file, blocks) {
@@ -91,7 +98,7 @@ function tableSize(heading) {
   const section = home.split('## ' + heading + '\n')[1].split('\n## ')[0]
   return section.split('\n').filter(line => line.startsWith('| **')).length
 }
-const recent = papers.toSorted((a, b) => b.date.localeCompare(a.date)).slice(0, 4)
+const recent = papers.slice(0, 4)
 const rows = recent.map(p => `| ${p.date} | [${p.title}](${p.note_path}) | ${p.evidence_boundary} |`)
 update('README.md', {
   summary: `| Reviewed papers | Research areas | Algorithm proposals | Independent paper reproductions |
@@ -106,8 +113,5 @@ Paper results are **author-reported** unless a review documents independent repr
 ${rows.join('\n')}
 
 **[Browse all reviews →](papers/paper-index.md)** · [Machine-readable catalog](data/papers.json) · [BibTeX](references.bib)`
-})
-update('papers/paper-index.md', {
-  index: `**${count} primary-full-text-reviewed papers** · Latest literature inspection **${date}** · Independent scientific reproductions **${reproduced}**.`
 })
 console.log(`Checked ${count} reviews, index entries and citations against the catalog.`)
