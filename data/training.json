@@ -62,7 +62,7 @@
     {
       "method": "GRPO", "paper": "grpo", "snapshot": "swift", "status": "Native",
       "code": {"Advantages": "swift/rl_core/advantage.py#L20-L99"},
-      "finding": "Combines reward channels before computing the prompt baseline. Record the reward weights, group size and normalization mode."
+      "finding": "The standard path combines reward channels before computing the prompt baseline. The `gdpo` branch normalizes each channel separately."
     },
     {
       "method": "GRPO", "paper": "grpo", "snapshot": "slime", "status": "Native",
@@ -143,10 +143,11 @@
       "code": {
         "Prompt alignment": "swift/rlhf_trainers/gkd_helpers.py#L23-L80",
         "Recipe": "examples/train/rlhf/opsd/opsd.sh#L34-L53",
+        "Loss restriction": "swift/rlhf_trainers/gkd_trainer.py#L282-L285",
         "Plugin": "examples/train/rlhf/opsd/opsd_plugin.py#L31-L53",
         "Teacher selection": "swift/arguments/rlhf_args.py#L395-L434"
       },
-      "finding": "Upstream GKD plus a bundled plugin supplies a solution only to the teacher. The LoRA recipe uses a fixed base teacher, `lmbda=1` and `beta=0.5`. Distinguish this from live self-teaching."
+      "finding": "Upstream GKD plus a bundled plugin supplies a solution only to the teacher. The LoRA recipe uses a fixed base teacher, `lmbda=1` and `beta=0.5`. The trainer rejects the Liger GKD loss for OPSD."
     },
     {
       "method": "Self-OPD", "paper": "opsd", "snapshot": "open-opd", "status": "Third-party",
@@ -173,7 +174,8 @@
       "code": {
         "Dependency": "environment.yml#L10-L15",
         "Prompts": "data_collator.py#L54-L101",
-        "Scoring": "opsd_trainer.py#L1358-L1394",
+        "Completion reuse": "opsd_trainer.py#L1358-L1394",
+        "Teacher scoring": "opsd_trainer.py#L658-L694",
         "Fixed teacher": "opsd_trainer.py#L189-L198"
       },
       "finding": "The external trainer pins TRL 0.26.0 and reuses the student completion under a reference-solution prompt. Its fixed-teacher option requires parameter-efficient adaptation. Compatibility with newer TRL is unverified."
