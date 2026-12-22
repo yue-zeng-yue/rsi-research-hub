@@ -13,5 +13,6 @@ List source versions and method/experiment locators. State which results are aut
 - [ ] Repository content is professional academic English.
 - [ ] Citations, venue claims, numerical conditions, and code relationships are checked.
 - [ ] No credentials, private data, raw paper collections, or unapproved artifacts are included.
+- [ ] For training changes, the paper locator, source commit, relevant configuration and merge status have been checked. Generated views are current.
 - [ ] Markdown passes `npm run lint`, and local links resolve.
 - [ ] Paper index, machine-readable catalog, bibliography, and affected synthesis documents are consistent.

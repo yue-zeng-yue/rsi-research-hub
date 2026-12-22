@@ -1,5 +1,7 @@
 # Frameworks and infrastructure
 
+For GRPO, distillation and multi-stage training loops, consult the [versioned support matrix](training-support.md) and [training landscape](../docs/training-landscape.md). The historical survey below covers the wider infrastructure stack.
+
 Inspected **2026-11-19**. These components serve different parts of a research loop; inclusion does not mean they implement recursive self-improvement. Repository licenses below were checked against official repository metadata or files. They do not automatically license model weights, task assets, or third-party services. No installation or training was performed.
 
 | Framework | Verified role | Appropriate research use | Setup / integration boundary | Code license and observed status |

@@ -26,6 +26,13 @@ Add the review under the first-publication year, or `papers/foundations/` for pr
 
 Update [paper-index.md](papers/paper-index.md), [references.bib](references.bib), and affected synthesis documents. Do not silently replace a reviewed version with a newer one. Identify changes to title, authors, experimental setup, or conclusions. Explain consequential corrections in the pull request.
 
+## Training implementation evidence
+
+1. Identify the exact claim in the [support matrix](resources/training-support.md). Check the primary paper method and the upstream source at a full commit. Follow the call from input construction through scoring or reduction. Record the flags that change the interpretation.
+2. Edit [training.json](data/training.json). Use a catalog ID and its inspected revision where available. A versioned method reference outside the catalog requires a locator and does not count as a full paper review. Give each new source snapshot a separate key. Updating a shared snapshot requires rechecking every dependent row.
+3. Record the repository, commit and UTC inspection date. Use the upstream repository for native paths, a distinct repository for third-party code, and the head commit, number and observed state for unmerged proposals. Check the merge field as well as open or closed state. A merged change requires a new upstream inspection. Describe the missing evidence for any unverified route.
+4. Link concrete file and line ranges, include limitations and run `npm run generate`. Inspect the rendered changes and run `npm run lint`. These offline checks cannot confirm a live PR state or execution. For a correction alone, use the [existing evidence form](.github/ISSUE_TEMPLATE/evidence-correction.yml).
+
 ## Homepage and visual maintenance
 
 Keep the homepage concise and preserve its navigation, research map, and evidence labels. When admitting papers, update the reviewed-paper count in the homepage, paper index, and review guide together. Refresh the homepage's four recent entries from admitted records in `data/papers.json`, ordered by first publication date; do not present an old paper's revision date as a new publication. Advance the review cutoff only after completing the corresponding source review. Discovery-only leads do not belong in the recent-reviewed table.

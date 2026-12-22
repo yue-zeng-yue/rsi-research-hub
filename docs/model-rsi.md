@@ -1,5 +1,7 @@
 # Model RSI: Training the Policy and the Training Process
 
+Start with the [training landscape](training-landscape.md) for a comparison of learning signals and retained state. Use the [implementation matrix](../resources/training-support.md) to check individual trainer paths and defaults.
+
 For a compact comparison of who proposes changes, how numerical weights are updated, and what state persists, read [Parameter Updates in RSI](parameter-update-routes.md). The [executed teaching case](../experiments/reports/2026-11-27-llm-weight-editing.md) supplies a versioned example of an external LLM writing low-rank factors for a tiny classifier; it is not a language-model training or SelfWrite reproduction result.
 
 ## Self-training and synthetic supervision

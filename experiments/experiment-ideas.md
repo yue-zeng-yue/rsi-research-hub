@@ -26,6 +26,10 @@ Compare uniform evaluation, multi-fidelity allocation, RRSI-style regularization
 
 **Discriminating result:** A lower total-cost frontier at a declared quality margin, including proposer/teacher costs. A cheaper deployment artifact with prohibitive discovery cost is a horizon-dependent tradeoff. Source context: [RSI Tax](https://arxiv.org/abs/2611.13524), [ELITE](https://arxiv.org/abs/2611.21056).
 
+## Frozen teacher diagnostic
+
+Before funding a distillation comparison, [test the information supplied to the teacher](teacher-context.md) on a synthetic two-operation panel. The proposed screen separates useful guidance from the effects of a misleading hint and requires no parameter update.
+
 ## Common launch gate
 
 Before any expensive run, finish the split manifest, fixed baseline, cost ledger, analysis plan, and evaluator validation. Pilot measurements determine the number of full-loop seeds and resource cap. Record the measured budget and exact environment in the study preregistration.

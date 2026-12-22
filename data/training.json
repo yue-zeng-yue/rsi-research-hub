@@ -1,0 +1,216 @@
+{
+  "frameworks": {
+    "VERL": "verl-project/verl",
+    "ms-swift": "modelscope/ms-swift",
+    "slime": "THUDM/slime",
+    "TRL": "huggingface/trl",
+    "OpenRLHF": "OpenRLHF/OpenRLHF"
+  },
+  "papers": {
+    "grpo": {"name": "DeepSeekMath", "catalog": "deepseekmath-grpo", "revision": "v3", "locator": "§§4.1.1–2"},
+    "gkd": {"name": "GKD", "url": "https://arxiv.org/html/2306.13649v3", "locator": "Eq. 4, Alg. 1"},
+    "opsd": {"name": "Self-Distilled Reasoner", "url": "https://arxiv.org/html/2601.18734v3", "locator": "§3.2, Fig. 2"},
+    "sdft": {"name": "SDFT", "url": "https://arxiv.org/html/2601.19897v2", "locator": "§3, App. A.3"},
+    "azr": {"name": "Absolute Zero", "url": "https://arxiv.org/html/2505.03335v3", "locator": "§§3.1, 3.3.2, Alg. 1"},
+    "srm": {"name": "Self-Rewarding LMs", "url": "https://arxiv.org/html/2401.10020v3", "locator": "§§2.2–2.4"},
+    "harness": {"name": "HarnessAdapt-RL", "catalog": "harnessadapt-rl", "revision": "v1", "locator": "§§3.2–3.3, Fig. 1"}
+  },
+  "snapshots": {
+    "verl": {
+      "framework": "VERL", "tag": "v0.10.0", "commit": "769b3e600203af5257caad7b7cdb4588b75e4e2e", "checked": "2026-12-22"
+    },
+    "swift": {
+      "framework": "ms-swift", "tag": "v4.6.2", "commit": "4e79e7c131db1a17cd56b1bfc931c9b52e29f635", "checked": "2026-12-22"
+    },
+    "slime": {
+      "framework": "slime", "commit": "7acc88139631af1678dddb2abf7430c29135d26e", "checked": "2026-12-22"
+    },
+    "trl": {
+      "framework": "TRL", "tag": "v1.20.0", "commit": "dd872e1bc0a1adae06d3629913d112ba23f679e2", "checked": "2026-12-22"
+    },
+    "openrlhf": {
+      "framework": "OpenRLHF", "commit": "69686e5d108af8dfa7f8bcdbd9b5f741b1591a71", "checked": "2026-12-22"
+    },
+    "verl-6833": {
+      "framework": "VERL", "pr": 6833, "state": "open", "commit": "9268aad322df93cc61e9c168d66d395256dbe87a", "checked": "2026-12-22"
+    },
+    "openrlhf-1276": {
+      "framework": "OpenRLHF", "pr": 1276, "state": "open", "commit": "1ee8ee6e9f6b605b62125b4d069bfb6808933d92", "checked": "2026-12-22"
+    },
+    "open-opd": {
+      "framework": "slime", "repo": "ulab-uiuc/Open-On-Policy-Distillation", "commit": "3e5e6b36b5b33871d2acd9019721f188efebcd30", "checked": "2026-12-22"
+    },
+    "opsd": {
+      "framework": "TRL", "repo": "thinkingmanyangyang/OPSD", "commit": "0622e0ae62eadfa869ad1397a960b40044ab7388", "checked": "2026-12-22"
+    },
+    "azr": {
+      "framework": "VERL", "repo": "LeapLabTHU/Absolute-Zero-Reasoner", "commit": "41ed983cdf541cfcd2f963f33c055d50074f3c90", "checked": "2026-12-22"
+    },
+    "srm": {
+      "framework": "TRL", "repo": "gagan3012/self_rewarding_models", "commit": "955748f646b6ea5677e111dbae8f4d5adf4ef5de", "checked": "2026-12-22"
+    },
+    "harness": {
+      "framework": "slime", "repo": "lingxiaotang/HarnessAdapt-RL", "commit": "af16442807005b83ea8ccab9ec465f73bd62bb70", "checked": "2026-12-22"
+    }
+  },
+  "records": [
+    {
+      "method": "GRPO", "paper": "grpo", "snapshot": "verl", "status": "Native",
+      "code": {"Outcome estimator": "verl/trainer/ppo/core_algos.py#L266-L331"},
+      "finding": "Centers scalar returns by prompt group. Standard deviation scaling is optional. Singleton groups take a separate fallback path."
+    },
+    {
+      "method": "GRPO", "paper": "grpo", "snapshot": "swift", "status": "Native",
+      "code": {"Advantages": "swift/rl_core/advantage.py#L20-L99"},
+      "finding": "Combines reward channels before computing the prompt baseline. Record the reward weights, group size and normalization mode."
+    },
+    {
+      "method": "GRPO", "paper": "grpo", "snapshot": "slime", "status": "Native",
+      "code": {
+        "Grouping": "slime/data/batch_builder.py#L207-L254",
+        "Returns": "slime/backends/megatron_utils/loss.py#L784-L788"
+      },
+      "finding": "The built-in path groups unique rollouts and can disable standardization. A custom reward postprocessor can bypass this path."
+    },
+    {
+      "method": "GRPO", "paper": "grpo", "snapshot": "trl", "status": "Native",
+      "code": {
+        "Advantages": "trl/trainer/grpo_trainer.py#L2980-L3003",
+        "Reduction": "trl/trainer/grpo_trainer.py#L3388-L3405",
+        "Default": "trl/trainer/grpo_config.py#L815-L837"
+      },
+      "finding": "Set `loss_type=\"grpo\"` for per-sequence averaging. The default `dapo` reduction normalizes by active tokens and changes the weighting of long responses."
+    },
+    {
+      "method": "GRPO", "paper": "grpo", "snapshot": "openrlhf", "status": "Native",
+      "code": {
+        "Group baseline": "openrlhf/trainer/ppo_utils/experience_maker.py#L266-L306",
+        "Sample guard": "openrlhf/cli/train_ppo_ray.py#L668-L675"
+      },
+      "finding": "Use `group_norm` with multiple samples per prompt. Ties are zeroed before KL shaping. RLOO excludes the current response from the baseline."
+    },
+    {
+      "method": "OPD", "paper": "gkd", "snapshot": "verl", "status": "Native",
+      "code": {
+        "Teacher input": "verl/experimental/agent_loop/agent_loop.py#L1152-L1176",
+        "Loss": "verl/trainer/distillation/losses.py#L352-L386"
+      },
+      "finding": "The agent loop scores the prompt plus student response. Direct `forward_kl_topk` uses truncated teacher support. Full-vocabulary equivalence is unverified."
+    },
+    {
+      "method": "OPD", "paper": "gkd", "snapshot": "swift", "status": "Native",
+      "code": {
+        "Rollout": "swift/rlhf_trainers/gkd_trainer.py#L299-L314",
+        "Teacher loss": "swift/rlhf_trainers/gkd_trainer.py#L157-L192"
+      },
+      "finding": "Set `lmbda=1` for student-only GKD batches. Lower values allow dataset trajectories. Record whether teacher scores are local or truncated by a server."
+    },
+    {
+      "method": "OPD", "paper": "gkd", "snapshot": "slime", "status": "Native",
+      "code": {
+        "Advantage correction": "slime/backends/megatron_utils/loss.py#L684-L722",
+        "Teacher modes": "docs/en/advanced/on-policy-distillation.md#L43-L86"
+      },
+      "finding": "Subtracts a scaled student minus teacher log probability on sampled tokens from advantages. GKD identifies the sampling regime only. This estimator differs from full-distribution matching. Check token alignment and teacher compatibility."
+    },
+    {
+      "method": "OPD", "paper": "gkd", "snapshot": "trl", "status": "Native",
+      "code": {
+        "Generation": "trl/trainer/distillation_trainer.py#L1939-L1948",
+        "Teacher loss": "trl/trainer/distillation_trainer.py#L2307-L2358",
+        "Vocabulary": "trl/trainer/distillation_trainer.py#L918-L929"
+      },
+      "finding": "`DistillationTrainer` evaluates teacher logits without gradients on student completions and computes a chunked divergence. Identical vocabulary sizes do not guarantee identical token IDs."
+    },
+    {
+      "method": "OPD", "paper": "gkd", "snapshot": "openrlhf-1276", "status": "Unmerged PR",
+      "code": {
+        "Generation and scoring": "openrlhf/trainer/opd_trainer.py#L168-L256",
+        "Restrictions": "openrlhf/cli/train_opd.py#L356-L377"
+      },
+      "finding": "Student responses are rescored by a teacher with sampled or student top-k targets. The proposed CLI excludes ZeRO-3 and tensor parallelism. Upstream availability remains unverified."
+    },
+    {
+      "method": "Self-OPD", "paper": "opsd", "snapshot": "verl-6833", "status": "Unmerged PR",
+      "code": {
+        "Teacher context": "verl/experimental/agent_loop/agent_loop.py#L1056-L1103",
+        "Configuration": "verl/workers/config/distillation.py#L267-L278"
+      },
+      "finding": "Adds a solution to the teacher input and realigns response positions. Loading the same checkpoint as a frozen teacher differs from sharing live parameters. A ground-truth field may contain only the final answer."
+    },
+    {
+      "method": "Self-OPD", "paper": "opsd", "snapshot": "swift", "status": "Native",
+      "code": {
+        "Prompt alignment": "swift/rlhf_trainers/gkd_helpers.py#L23-L80",
+        "Recipe": "examples/train/rlhf/opsd/opsd.sh#L34-L53",
+        "Plugin": "examples/train/rlhf/opsd/opsd_plugin.py#L31-L53",
+        "Teacher selection": "swift/arguments/rlhf_args.py#L395-L434"
+      },
+      "finding": "Upstream GKD plus a bundled plugin supplies a solution only to the teacher. The LoRA recipe uses a fixed base teacher, `lmbda=1` and `beta=0.5`. Distinguish this from live self-teaching."
+    },
+    {
+      "method": "Self-OPD", "paper": "opsd", "snapshot": "open-opd", "status": "Third-party",
+      "code": {
+        "Teacher prompt": "examples/on_policy_distillation/on_policy_self_distillation.py#L503-L541",
+        "Teacher weights": "slime/backends/megatron_utils/model.py#L690-L715",
+        "Loss": "slime/backends/megatron_utils/loss.py#L1337-L1379",
+        "Parallelism": "slime/utils/arguments.py#L2202-L2215"
+      },
+      "finding": "A modified slime tree scores student completions under privileged prompts with a detached self-teacher or a fixed reference. Pipeline and context parallel sizes must both be one."
+    },
+    {
+      "method": "Self-OPD", "paper": "sdft", "snapshot": "trl", "status": "Native",
+      "code": {
+        "Teacher prompt": "trl/experimental/sdft/sdft_trainer.py#L187-L217",
+        "Generation": "trl/experimental/sdft/sdft_trainer.py#L670-L689",
+        "Scoring": "trl/experimental/sdft/sdft_trainer.py#L1058-L1106",
+        "Defaults": "trl/experimental/sdft/sdft_config.py#L33-L60"
+      },
+      "finding": "Experimental SDFT with `generate_from_teacher=False` keeps student rollouts. Defaults use the base teacher and top-k logits. Select live or moving-average weights explicitly. Compare the teacher ablation in Fig. 8."
+    },
+    {
+      "method": "Self-OPD", "paper": "opsd", "snapshot": "opsd", "status": "Third-party",
+      "code": {
+        "Dependency": "environment.yml#L10-L15",
+        "Prompts": "data_collator.py#L54-L101",
+        "Scoring": "opsd_trainer.py#L1358-L1394",
+        "Fixed teacher": "opsd_trainer.py#L189-L198"
+      },
+      "finding": "The external trainer pins TRL 0.26.0 and reuses the student completion under a reference-solution prompt. Its fixed-teacher option requires parameter-efficient adaptation. Compatibility with newer TRL is unverified."
+    },
+    {
+      "method": "Self-OPD", "paper": "opsd", "snapshot": "openrlhf", "status": "Not verified",
+      "code": {"Inspected reference path": "openrlhf/trainer/ppo_utils/experience_maker.py#L130-L207"},
+      "finding": "The inspected experience builder uses a reference policy. It does not establish privileged teacher inputs aligned to student continuations. The separate OPD proposal does not establish this capability either."
+    },
+    {
+      "method": "Adaptive task generation", "paper": "azr", "snapshot": "azr", "status": "Third-party",
+      "code": {
+        "VERL integration": "absolute_zero_reasoner/trainer/ppo/azr_ray_trainer.py#L19-L28",
+        "Difficulty": "absolute_zero_reasoner/trainer/ppo/azr_ray_trainer.py#L849-L871",
+        "Buffer": "absolute_zero_reasoner/trainer/ppo/azr_ray_trainer.py#L918-L935",
+        "Updates": "absolute_zero_reasoner/trainer/ppo/azr_ray_trainer.py#L1636-L1658"
+      },
+      "finding": "Absolute Zero uses a VERL derivative. The executor checks generated programs and actor rollouts estimate difficulty. Proposer batches depend on `train_propose`. Charge verification and difficulty sampling separately."
+    },
+    {
+      "method": "Self-rewarding", "paper": "srm", "snapshot": "srm", "status": "Third-party",
+      "code": {
+        "Generate and rank": "rank_responses.py#L106-L166",
+        "DPO": "reward_train.py#L9-L117",
+        "Iteration": "run_srm.sh#L21-L32"
+      },
+      "finding": "One model generates and judges responses. This variant pairs the winner with a random remaining response. The paper uses the lowest score and discards ties. The TRL dependency version is unverified."
+    },
+    {
+      "method": "Co-evolution", "paper": "harness", "snapshot": "harness", "status": "Third-party",
+      "code": {
+        "Pinned dependencies": "integrations/training/sources.json#L1-L7",
+        "Harness selection": "src/harnessadapt/evolution/controller.py#L208-L241",
+        "Driver": "src/harnessadapt/training/driver.py#L1-L35",
+        "GRPO options": "src/harnessadapt/training/runtime/train.sh#L160-L169"
+      },
+      "finding": "HarnessAdapt-RL selects tool and hook changes and trains with a custom driver on patched slime `20c6dbe0`. It disables GRPO standard deviation scaling. The upstream snapshot above is not a substitute."
+    }
+  ]
+}
