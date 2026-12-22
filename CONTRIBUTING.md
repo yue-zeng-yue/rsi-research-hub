@@ -35,7 +35,7 @@ Update [paper-index.md](papers/paper-index.md), [references.bib](references.bib)
 
 ## Homepage and visual maintenance
 
-Keep the homepage concise and preserve its navigation, research map, and evidence labels. When admitting papers, update the reviewed-paper count in the homepage, paper index, and review guide together. Refresh the homepage's four recent entries from admitted records in `data/papers.json`, ordered by first publication date; do not present an old paper's revision date as a new publication. Advance the review cutoff only after completing the corresponding source review. Discovery-only leads do not belong in the recent-reviewed table.
+Keep the homepage concise and preserve its navigation, research map, and evidence labels. Add the dated literature update and incremental ledger, then run `npm run generate`. It derives the counts, latest review links and four most recent publications from the catalog, home page tables and ledger. Preserve the generated block markers. The index rows and BibTeX entries retain editorial wording and stable citation keys. The checks compare their metadata to the catalog. A revised paper retains its original publication date. Advance the review cutoff only after completing the corresponding source review. Discovery-only leads do not belong in the recent-reviewed table.
 
 The banners in `assets/` are self-contained SVGs with a dark navy, cyan, blue, and violet palette. Keep changing paper counts and dates in selectable Markdown rather than in illustrations. Preserve image descriptions and text equivalents for diagrams. Use GitHub-supported Markdown and HTML; avoid external font, script, and image-service dependencies. Check image paths, heading anchors, collapsed sections, and the rendered homepage when changing layout.
 
@@ -56,7 +56,7 @@ git diff --check
 git status --short
 ```
 
-Then inspect relative links and heading anchors, compare metadata with primary sources, audit all reported numbers, and review staged filenames and content. Do not commit credentials, private datasets, API responses containing secrets, model weights, raw paper downloads, or machine-specific paths. Prefer a source link and artifact hash when redistribution is not established.
+Stage new files before linting so the local-link check can resolve them. Inspect relative links and heading anchors, compare metadata with primary sources, audit all reported numbers, and review staged filenames and content. Do not commit credentials, private datasets, API responses containing secrets, model weights, raw paper downloads, or machine-specific paths. Prefer a source link and artifact hash when redistribution is not established.
 
 Use focused English commits, such as `docs: review a new harness-evolution paper` or `docs: correct evaluation split interpretation`. The issue templates support paper submissions, evidence corrections, and experiment proposals. Include a source locator and explain the effect of every substantive correction.
 

@@ -362,6 +362,7 @@
       "Sections 3–5; Figures 5–7; Tables 1–3; Appendices A–C"
     ],
     "code_url": "https://github.com/ymeng3/assay",
+    "code_commit": "40679631bfad0e740c14ff6bfc6bb67387ab825a",
     "code_status": "Author-linked README-only placeholder at 40679631bfad0e740c14ff6bfc6bb67387ab825a, checked 2026-12-12; no implementation released in the inspected tree",
     "doi": "10.48550/arXiv.2612.17171",
     "doi_status": "arXiv-issued DOI; source record labels registration pending",
@@ -405,6 +406,7 @@
       "Sections 3–5; Limitations; Tables 1–6; Algorithm 1; Appendices A–E"
     ],
     "code_url": "https://github.com/zampttt/rsi-recursion-audit",
+    "code_commit": "d90efd26bbaa27fe97d58e01ce9d7a8afa548edd",
     "code_status": "Author-linked partial implementation at d90efd26bbaa27fe97d58e01ce9d7a8afa548edd; generated agents, datasets, logs, and results are not included",
     "doi": "10.48550/arXiv.2612.16674",
     "doi_status": "arXiv-issued DOI; source record labels registration pending",
@@ -511,6 +513,7 @@
       "Sections 2–4 and 6; Tables 1–3 and 11; Figure 8; Appendices G–H"
     ],
     "code_url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+    "code_commit": "25de3af9be9063bb77c331ea509b99431908ed85",
     "code_status": "Substantive benchmark code inspected at 25de3af9be9063bb77c331ea509b99431908ed85; original graded artifacts not verified",
     "doi": "10.48550/arXiv.2612.17333",
     "doi_status": "arXiv-issued DOI; source record labels registration pending",
@@ -1561,7 +1564,7 @@
     "date": "2026-11-16",
     "paper_url": "https://arxiv.org/abs/2611.21056",
     "code_url": null,
-    "note_filename": "notes/evaluation-free-rsi-elite.md",
+    "note_filename": "evaluation-free-rsi-elite.md",
     "status": "primary-full-text-reviewed",
     "source_sections": [
       "arXiv submission history and v1 title block",
@@ -1692,7 +1695,7 @@
     "date": "2026-11-11",
     "paper_url": "https://arxiv.org/abs/2611.15268",
     "code_url": "https://github.com/Brightendata/knowledge-in-the-harness",
-    "note_filename": "notes/knowledge-harness-reliability-weights.md",
+    "note_filename": "knowledge-harness-reliability-weights.md",
     "status": "primary-full-text-reviewed",
     "source_sections": [
       "arXiv submission history and v1 title block",
@@ -2251,7 +2254,7 @@
     "date": "2026-09-08",
     "paper_url": "https://arxiv.org/abs/2609.09134",
     "code_url": null,
-    "note_filename": "notes/co-evolving-harnesses-models.md",
+    "note_filename": "co-evolving-harnesses-models.md",
     "status": "primary-full-text-reviewed",
     "source_sections": [
       "arXiv submission history and v1 title block",

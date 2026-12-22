@@ -8,25 +8,25 @@
 </p>
 
 <p align="center">
+  <a href="docs/training-landscape.md"><strong>Training landscape</strong></a> &nbsp; · &nbsp;
+  <a href="resources/training-support.md"><strong>Framework matrix</strong></a> &nbsp; · &nbsp;
   <a href="papers/paper-index.md"><strong>Paper library</strong></a> &nbsp; · &nbsp;
-  <a href="docs/research-trends.md"><strong>Research trends</strong></a> &nbsp; · &nbsp;
-  <a href="experiments/benchmarks.md"><strong>Benchmarks</strong></a> &nbsp; · &nbsp;
-  <a href="ROADMAP.md"><strong>Roadmap</strong></a>
+  <a href="experiments/evaluation-protocol.md"><strong>Evaluation protocol</strong></a>
 </p>
 
-| Reviewed papers | Research areas | Algorithm proposals | Benchmark guides |
+**What improves, and what survives the next round?** Recursive self-improvement (RSI) occurs when a retained change helps produce subsequent changes. To show that the *improver* got better, compare early and late versions on the same fresh starting system with the same budget.
+
+**Try one question.** Can a model teach itself from a worked solution? [Compare OPD with Self-OPD](docs/training-landscape.md#compare-the-learning-signals), [inspect teacher defaults and unmerged proposals](resources/training-support.md#self-opd), then [test whether the hint changes teacher scores](experiments/teacher-context.md).
+
+<!-- catalog:summary -->
+
+| Reviewed papers | Research areas | Algorithm proposals | Independent paper reproductions |
 | :---: | :---: | :---: | :---: |
-| **[70](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[6](experiments/benchmarks.md)** |
+| **[70](papers/paper-index.md)** | **[5](#research-map)** | **[4](#from-evidence-to-experiments)** | **[0](docs/source-audit.md)** |
 
-This hub connects the RSI literature to critical synthesis, algorithm design, and controlled evaluation. We ask **what improves, why it improves, what the evidence supports, and which experiments could establish a new contribution**.
+Paper results are **author-reported** unless a review documents independent reproduction. The [research proposals](#from-evidence-to-experiments) remain unvalidated.
 
-> **Research snapshot · December 21, 2026**
->
-> Latest literature increment: December 21. Paper results remain author-reported; **no paper result has been independently reproduced**. A separate [LLM weight-editing teaching experiment](experiments/reports/2026-11-27-llm-weight-editing.md) has been executed and replay-checked. The four algorithm proposals remain unvalidated hypotheses. See the [source audit](docs/source-audit.md) for scope and limitations.
-
-**December 2 experiment.** Which edit helped more on a small classifier? The representation step alone corrected more errors than the readout step alone in both accepted rounds, and the two steps together corrected the most. [Paired results, per-seed counts, and reproduction instructions](experiments/reports/2026-12-02-weight-edit-ablation.md).
-
-**Latest literature update:** [December 21 source review](docs/updates/2026-12-21-literature.md) distinguishes policy-guided training data from evidence of a better improver. A separate [December 1 synthesis and companion audit](docs/updates/2026-12-01.md) compares RL, SFT, and direct weight edits.
+<!-- /catalog:summary -->
 
 ## Start exploring
 
@@ -39,15 +39,15 @@ This hub connects the RSI literature to critical synthesis, algorithm design, an
     </td>
     <td width="50%" valign="top">
       <h3>02 / Read the literature</h3>
-      <p>Explore 70 structured reviews with source locators, limitations, and reproduction status.</p>
+      <p>Explore structured reviews with source locators, limitations, and reproduction status.</p>
       <a href="papers/paper-index.md">Paper index →</a> &nbsp; <a href="papers/README.md">Reading routes →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 / Develop a hypothesis</h3>
-      <p>Connect unresolved questions to baselines, falsifiable predictions, and novelty checks.</p>
-      <a href="research/research-gaps.md">Research gaps →</a> &nbsp; <a href="research/model-harness-compatibility.md">Co-evolution proposal →</a>
+      <h3>03 / Choose an implementation</h3>
+      <p>Trace a training signal to its paper, source commit, configuration and limitations.</p>
+      <a href="docs/training-landscape.md">Training methods →</a> &nbsp; <a href="resources/training-support.md">Framework support →</a>
     </td>
     <td width="50%" valign="top">
       <h3>04 / Design an experiment</h3>
@@ -65,11 +65,11 @@ The diagram is a conceptual loop. Its presence does not establish that a system 
 
 | Track | What changes | The question to answer |
 | --- | --- | --- |
-| **[Foundations](docs/rsi-fundamentals.md)** | Definitions and evidence | What distinguishes adaptation, recursion, and a better improver? |
+| **[RSI Fundamentals](docs/rsi-fundamentals.md)** | Definitions and evidence | What distinguishes adaptation, recursion, and a better improver? |
 | **[Harness RSI](docs/harness-rsi.md)** | Prompts, skills, tools, memory, workflows | Does a persistent update benefit the executor and transfer? |
 | **[Model RSI](docs/model-rsi.md)** | Weights, synthetic data, RL, post-training | Does capability improve under a fixed or changing interface? |
 | **[Meta-RSI](docs/meta-rsi.md)** | Improvement policies, meta-skills, search | Can a better improver transfer from a clean starting state? |
-| **[Co-evolution](docs/model-harness-coevolution.md)** | Model–harness pairs | Can coupled updates improve utility without harmful regression? |
+| **[Model–Harness Co-Evolution](docs/model-harness-coevolution.md)** | Model–harness pairs | Can coupled updates improve utility without harmful regression? |
 
 <details>
 <summary><strong>The recursive loop, formally</strong></summary>
@@ -90,16 +90,20 @@ Agent performance depends on the surrounding software as well as model parameter
 
 ## Recently reviewed
 
-Recent papers in the reviewed collection, ordered by **first public date**. This is a curated snapshot; dates below are publication dates, not review dates.
+<!-- catalog:recent -->
 
-| Published | Paper | What to examine |
+Latest literature review · [2026-12-21](docs/updates/2026-12-21-literature.md) · [Review ledger](data/incremental-review-2026-12-21.json). The table is ordered by first public date. Individual reviews retain their own inspection dates.
+
+| First public | Paper and review | Evidence boundary |
 | --- | --- | --- |
-| Dec 17, 2026 | **[EvoSynth](papers/2026/evosynth.md)** | Failure-directed curricula, matched first-increment data counts, and limited stateful transfer |
-| Dec 17, 2026 | **[Cirrus-Search](papers/2026/cirrus-search.md)** | Policy-guided curricula, continuing checkpoints, and unmatched additional training |
-| Dec 16, 2026 | **[EvoServe](papers/2026/evoserve.md)** | Human-guided serving updates, fixed-load comparisons, and negative interactions |
-| Dec 15, 2026 | **[RoVeRSI](papers/2026/roversi.md)** | Delayed verification, noisy feedback, and pre-merge versus post-merge checks |
+| 2026-12-17 | [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](papers/2026/evosynth.md) | Base checkpoint restarted per round; fixed external improver; target benchmark informs curriculum |
+| 2026-12-17 | [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](papers/2026/cirrus-search.md) | Sequential checkpoint continuation; externally generated tasks; unequal RL rounds; no frozen-curriculum continuation control verified |
+| 2026-12-16 | [EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement](papers/2026/evoserve.md) | Two synthetic SGLang deployments; mixed-load RTX headline; no matched guidance or improver control |
+| 2026-12-15 | [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](papers/2026/roversi.md) | Fixed weights and proposer; clean test outcomes after noisy evolution; method-specific budgets |
 
-**[Browse all 70 reviews →](papers/paper-index.md)** &nbsp; · &nbsp; [Machine-readable catalog](data/papers.json) &nbsp; · &nbsp; [BibTeX](references.bib)
+**[Browse all reviews →](papers/paper-index.md)** · [Machine-readable catalog](data/papers.json) · [BibTeX](references.bib)
+
+<!-- /catalog:recent -->
 
 <details>
 <summary><strong>Eight anchor papers for a deeper reading path</strong></summary>
@@ -120,6 +124,8 @@ For earlier foundations, read [Gödel Machines](papers/foundations/godel-machine
 </details>
 
 ## From evidence to experiments
+
+**Start with the [research gaps and decision criteria](research/research-gaps.md).** For an executed example, the [paired weight-edit study](experiments/reports/2026-12-02-weight-edit-ablation.md) measures how readout and representation edits interact in a small classifier. This teaching case is separate from paper reproduction.
 
 The reviewed work supports useful **bounded** harness and model adaptation. Development gains, held-out gains, and improved-improver evidence can diverge. Generalization, stable co-evolution, reliable update admission, and whole-loop cost remain central problems. The [trend report](docs/research-trends.md) separates findings, open questions, and hypotheses.
 
@@ -144,7 +150,7 @@ These are **research hypotheses**, not original results. HMED, SIM, TRUST, and r
 | Weight-update mechanisms | [RL, SFT, and direct editing](docs/parameter-update-routes.md) · [Executed teaching case](experiments/reports/2026-11-27-llm-weight-editing.md) |
 | Review and experiment formats | [Paper review template](templates/paper-review.md) · [Experiment report template](templates/experiment-report.md) |
 | Provenance and citations | [Source audit](docs/source-audit.md) · [Paper metadata](data/papers.json) · [Bibliography](references.bib) · [CITATION.cff](CITATION.cff) |
-| Maintenance | [Contribution guidelines](CONTRIBUTING.md) · [Companion audit](data/companion-audit-2026-12-01.json) · [Latest literature ledger](data/incremental-review-2026-12-14.json) · [Roadmap](ROADMAP.md) |
+| Maintenance | [Contribution guidelines](CONTRIBUTING.md) · [Companion audit](data/companion-audit-2026-12-01.json) · [Infrastructure audit](docs/hub-audit.md) · [Roadmap](ROADMAP.md) |
 
 ## Contribute
 
@@ -161,7 +167,7 @@ npm run lint
 git diff --check
 ```
 
-These commands check documentation, not scientific correctness. Citation review, local-link checks, data provenance, and sensitive-file inspection are additional requirements. The pinned GitHub Actions workflow runs on pushes and pull requests. See the [current companion audit](data/companion-audit-2026-12-01.json) and [latest literature ledger](data/incremental-review-2026-12-21.json) for their respective scopes; publication and hosted execution are recorded in Git history and Actions.
+The existing workflow runs these npm checks on pull requests and pushes to main. They verify Markdown, local links, catalog consistency and generated views. Scientific interpretation and upstream merge decisions require a separate source review. See the [source audit](docs/source-audit.md) and [contribution guide](CONTRIBUTING.md#training-implementation-evidence).
 
 </details>
 

@@ -1,6 +1,6 @@
 # Paper Review Guide
 
-The [paper index](paper-index.md) links **70 primary-full-text-reviewed papers** and canonical sources. The [machine-readable catalog](../data/papers.json) preserves metadata and inspected sections; the [bibliography](../references.bib) supports manuscript preparation. The latest incremental review is dated 2026-12-21; earlier records retain their own inspection dates. This is a selective update, not exhaustive coverage through that date.
+The [paper index](paper-index.md) links the admitted primary reviews and their canonical sources. The [machine-readable catalog](../data/papers.json) preserves inspection dates, versions and source locators. See the [latest literature increment](../README.md#recently-reviewed) and [bibliography](../references.bib). Coverage is selective.
 
 Each admitted paper has 15 fields: full title; authors/affiliations; publication date; venue; paper URL/DOI; official code; problem; method; contributions; setup; benchmarks/baselines; quantitative results; limitations; reproducibility; and open questions. Reviews summarize original sources in independent academic prose and add clearly identified critical analysis.
 
@@ -19,6 +19,12 @@ Missing metadata or official code is recorded as `Not verified`, with a reason. 
 [Gödel Machines](foundations/godel-machines.md) → [STaR](foundations/star.md) → [STOP](foundations/stop.md) → [SICA](2025/sica.md) → [DGM](2025/dgm.md) → [Hyperagents](2026/hyperagents.md).
 
 Distinguish formal self-rewriting, self-training, persistent code modification, and editable improvement mechanisms.
+
+### Model training
+
+[STaR](foundations/star.md) → [DeepSeekMath](foundations/deepseekmath-grpo.md) → [OPSD Automatisation](2026/opsd-automatisation.md) → [FrontierSD](2026/frontiersd.md) → [Cirrus-Search](2026/cirrus-search.md).
+
+Compare the [training signals](../docs/training-landscape.md), then check the [framework defaults](../resources/training-support.md) before selecting a baseline.
 
 ### Harness methods
 

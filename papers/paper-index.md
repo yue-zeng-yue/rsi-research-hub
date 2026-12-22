@@ -1,6 +1,10 @@
 # Paper Index
 
-**70 primary-full-text-reviewed papers**, with the latest incremental inspection on **2026-12-21**. Earlier records retain their own review dates. All results are author-reported; **0 independent scientific reproductions** have been performed. All 19 requested seed candidates are resolved and reviewed.
+<!-- catalog:index -->
+
+**70 primary-full-text-reviewed papers** · Latest literature inspection **2026-12-21** · Independent scientific reproductions **0**.
+
+<!-- /catalog:index -->
 
 First-publication year determines placement. Exact author lists, affiliations, venue status, reviewed versions, setup, numerical conditions, and code availability appear in each 15-field review. This is a curated collection, not an exhaustive systematic review.
 

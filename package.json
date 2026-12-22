@@ -4,10 +4,11 @@
   "private": true,
   "description": "Documentation validation for the RSI Research Hub",
   "scripts": {
-    "generate": "node scripts/training.mjs --write",
-    "lint": "node scripts/training.mjs && markdownlint-cli2 '**/*.md' '#node_modules'"
+    "generate": "node scripts/training.mjs --write && node scripts/catalog.mjs --write",
+    "lint": "node scripts/training.mjs && node scripts/catalog.mjs && node scripts/links.mjs && markdownlint-cli2 '**/*.md' '#node_modules'"
   },
   "devDependencies": {
+    "markdown-it": "15.0.3",
     "markdownlint-cli2": "0.24.1"
   },
   "engines": {
