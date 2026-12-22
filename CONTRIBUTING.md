@@ -24,7 +24,10 @@ Repository initialization contains no independently reproduced scientific result
 
 Add the review under the first-publication year, or `papers/foundations/` for pre-2025 work. Add a unique stable ID to `data/papers.json`, including title, authors, affiliations, first date, venue status, paper URL, reviewed-version URL, official code or null, note path, inspected sections, review date, and reproduction status. Preserve source-specific metadata such as repository commits or venue-verification caveats.
 
-Update [paper-index.md](papers/paper-index.md), [references.bib](references.bib), and affected synthesis documents. Do not silently replace a reviewed version with a newer one. Identify changes to title, authors, experimental setup, or conclusions. Explain consequential corrections in the pull request.
+1. Assign a unique `citation_key` that will remain stable across revisions. Keep authors in source order. Record DOI registration caveats and the exact `reviewed_version_url`. Explain any revision change and its effect on the study design or conclusions.
+2. Use the [controlled vocabulary](scripts/facets.mjs) for `facets.areas`, `methods`, `code` and `evidence`. Apply the [evidence definitions](papers/README.md#filters-and-evidence). Include both RL and GRPO for a GRPO update. For Self-OPD, include OPD and self-distillation. Classify the studied method from the paper and review. A baseline mentioned in passing is insufficient.
+3. Reuse precise model and benchmark names, including versions or years. Each label must occur in the title or sections 8–12 of the review. Check its role in context. Leave `models` or `benchmarks` as an empty array when there is no verified label. Document code status in section 6 and reproducibility in section 14. Independent reproduction requires a linked `replication_url` and matching status fields.
+4. For a new literature inspection, add the dated update and incremental ledger. Update affected synthesis documents. Run `npm run generate` and inspect the changes to the [index](papers/paper-index.md), [library](papers/library.html), [bibliography](references.bib) and homepage. These views are generated. Edit their source records and review sections. Check a filter, open the corresponding review and compare the exported citation against the source.
 
 ## Training implementation evidence
 
@@ -35,7 +38,7 @@ Update [paper-index.md](papers/paper-index.md), [references.bib](references.bib)
 
 ## Homepage and visual maintenance
 
-Keep the homepage concise and preserve its navigation, research map, and evidence labels. Add the dated literature update and incremental ledger, then run `npm run generate`. It derives the counts, latest review links and four most recent publications from the catalog, home page tables and ledger. Preserve the generated block markers. The index rows and BibTeX entries retain editorial wording and stable citation keys. The checks compare their metadata to the catalog. A revised paper retains its original publication date. Advance the review cutoff only after completing the corresponding source review. Discovery-only leads do not belong in the recent-reviewed table.
+Keep the homepage concise and preserve its navigation, research map, evidence labels and generated block markers. The generator derives the counts, latest review links and four most recent publications from the catalog, homepage tables and ledger. Edit the [library source](scripts/library/page.html) for interface changes. A revised paper retains its original publication date. Advance the review cutoff only after completing the corresponding source review. Discovery-only leads do not belong in the recent-reviewed table.
 
 The banners in `assets/` are self-contained SVGs with a dark navy, cyan, blue, and violet palette. Keep changing paper counts and dates in selectable Markdown rather than in illustrations. Preserve image descriptions and text equivalents for diagrams. Use GitHub-supported Markdown and HTML; avoid external font, script, and image-service dependencies. Check image paths, heading anchors, collapsed sections, and the rendered homepage when changing layout.
 
@@ -51,6 +54,7 @@ Run:
 
 ```bash
 npm ci --ignore-scripts
+npm run generate
 npm run lint
 git diff --check
 git status --short

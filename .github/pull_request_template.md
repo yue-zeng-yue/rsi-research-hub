@@ -15,4 +15,4 @@ List source versions and method/experiment locators. State which results are aut
 - [ ] No credentials, private data, raw paper collections, or unapproved artifacts are included.
 - [ ] For training changes, the paper locator, source commit, relevant configuration and merge status have been checked. Generated views are current.
 - [ ] Markdown passes `npm run lint`, and local links resolve.
-- [ ] Paper index, machine-readable catalog, bibliography, and affected synthesis documents are consistent.
+- [ ] For paper changes, filter labels are supported by the review, citation keys are stable and `npm run generate` produces the submitted index, library, statistics and bibliography.
